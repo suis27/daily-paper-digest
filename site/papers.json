@@ -1,5 +1,49 @@
 [
   {
+    "id": "doi:10.64898/2026.11.25.769346",
+    "title": "DASTevolve: Evolving executable protein-design programs with large language models",
+    "topic": "Protein",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Zhao Y, Gao Z, Wang J, Wang K, Chen J, Gu C, Heng P, Hsieh C.",
+    "doi": "10.64898/2026.11.25.769346",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.11.25.769346",
+    "abstract": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an α-synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질 설계 프로그램을 대형 언어 모델을 활용해 개선하는 방법을 소개합니다. 이를 통해 단백질의 여러 지역이나 분자 상태에서 한 가지 속성을 개선하면서 다른 속성을 유지하는 것이 가능해집니다.",
+      "methods": "DASTevolve는 단백질 설계 작업을 두 개의 연결된 추상 구문 트리로 표현합니다. 하나는 목표와 상태 관계를, 다른 하나는 각 목표에서 편집이 허용되는 위치를 나타냅니다. 대형 언어 모델은 평가 피드백을 통해 프로그램의 수정을 제안하고, 시퀀스 최적화기는 제약 조건 내에서 검색합니다.",
+      "quantitative_results": "α-신소단백질 결합물 설계의 경우, DASTevolve의 최적화된 후보가 ESMFold 결합물-단백질 신뢰 점수 (pLDDT) 63.1을 얻었으며, 이는 세 가지 컨트롤 중 가장 강한 결과의 52.9보다 높았습니다. 또한, 화학물질 텐서 재설계에서, 특정 지역과 목표에 대한 피드백을 받은 첫 10개의 승인 제안 중 네 개가 편집 규칙이나 기능 맵을 수정했습니다.",
+      "novelty": "이 연구는 대형 언어 모델을 활용해 단백질 설계 프로그램을 개선하는 방법을 처음 제시합니다. 이는 단백질의 여러 지역이나 분자 상태에서 한 가지 속성을 개선하면서 다른 속성을 유지하는 것이 가능하다는 새로운 개념을 제시합니다.",
+      "limitations": "논문에서는 대형 언어 모델의 성능에 대한 구체적인 평가가 이루어지지 않았습니다. 또한, 실험 조건이나 결과에 대한 자세한 정보는 논문에서 제공되지 않았습니다. 이러한 한계를 고려하더라도, DASTevolve는 단백질 설계 프로그램을 개선하는 데 있어 유용한 방법을 제시했습니다.",
+      "future_research": "이 연구는 대형 언어 모델을 활용한 단백질 설계 프로그램의 개선 방법을 보여주며, 이를 통해 후속 연구는 대형 언어 모델의 성능을 더 잘 이해하고, 다양한 단백질 설계 프로그램을 개선하는 방법을 탐색하는 것이 좋을 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1111/odi.70589",
+    "title": "Blood Single-Cell eQTL Atlas Reveals Immune Cell-Specific Targets for Oral Cancer.",
+    "topic": "Immunity",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Lin J, Jun H.",
+    "doi": "10.1111/odi.70589",
+    "pmid": "43104789",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
+    "abstract": "To identify drug targets affecting oral cancer (OC) susceptibility via immune cell-specific gene expression, offering genetic evidence for OC precision immunotherapy. Cis-eQTLs of 15 peripheral blood immune cells from the DICE database were exposures; two independent OC GWAS datasets served as outcomes. Significant cis-eQTLs were selected as instrumental variables. MR analyses used IVW and Wald ratio methods, with Benjamini-Hochberg correction for multiple testing. Validated associations underwent Bayesian colocalization. Target genes were analyzed by GO and KEGG enrichment. We predicted repurposable drugs using DSigDB, and assessed target safety via PheWAS. In the discovery cohort, MR found 64 cell-gene pairs with causal links to OC (FDR < 0.05); 45 replicated with consistent effect directions in validation. Colocalization prioritized 29 immune cell-specific targets. Enrichment showed these genes relate to T-cell activation and immune response. Candidates included tofacitinib, 6-mercaptopurine, and ciclopirox. PheWAS detected no severe systemic pleiotropic adverse effects of these protein-coding targets. Integrating immune cell-specific genetic regulation and OC risk data, we identified 29 high-confidence causal targets and repurposable drug candidates. This study provides novel genetic foundations for precision immune intervention in OC.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 인플루엔자 치료를 위한 새로운 약물 목록을 제공하기 위해 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하는 것을 목표로 합니다. 이 연구는 인플루엔자 치료를 위한 새로운 약물 목록을 제공하고, 이 목록은 인플루엔자 감염에 대한 정확한 치료를 위한 기반을 제공합니다.",
+      "methods": "이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다.",
+      "quantitative_results": "이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다.",
+      "novelty": "이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다. 이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다. 이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다.",
+      "limitations": "이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다.",
+      "future_research": "이 연구는 후속 연구를 제안합니다. 이 연구는 후속 연구를 제안합니다. 이 연구는 후속 연구를 제안합니다."
+    }
+  },
+  {
     "id": "PMC:PMC13811305",
     "title": "Surface Chemistry-Based Nanomedicine Design in Oral Drug Delivery",
     "topic": "Drug delivery",
@@ -22,7 +66,7 @@
     "authors": "Shen J, Sun Y, Han P, Zhu T, Gu M, Lu Y.",
     "doi": "10.1002/advs.78685",
     "pmid": "43098935",
-    "pmcid": "",
+    "pmcid": "PMC13811988",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43098935/",
     "abstract": "Artificial intelligence is reshaping protein engineering, yet progress remains constrained by the limited availability of scalable, normalized sequence-activity datasets and experimental benchmarks. Reported here is Evolution by Sequencing (EvoSeq), a sequencing-based profiling platform for genome-editing enzymes that links each variant to a reporter sequence change, enabling activity and variant sequence to be quantified together by next-generation sequencing. Representative sequencing-assisted workflows either require separate functional assays or were performed in bacteria. EvoSeq performs sequence-activity profiling in eukaryotic yeast system with reduced background by up to 95-fold compared to bacterial system, positioning EvoSeq as a pooled eukaryotic alternative to workflows that require separate functional assays and to approaches demonstrated primarily in bacteria. Application to adenine base editor evolution identifies variants with 1.4-fold higher on-target activity at a HBG gene target and threefold lower off-target editing at PCSK9 after mRNA-lipid nanoparticle validation in HepG2 cells. An intron-embedded homologous-recombination recording strategy further enables direct evolution of the large Cas12i nuclease CasY7 and supports active learning, increasing the hit rate of model-nominated mutational windows compared with manual selection. EvoSeq therefore provides an experimental benchmarking method for AI-guided protein-design algorithms and AI-compatible sequence-activity profiling platform for engineering genome editors in eukaryotic cells.",
     "summary": "초록 기반 요약"
@@ -248,7 +292,7 @@
     "authors": "Wang Y, Zhu B, Li D.",
     "doi": "10.2147/ijn.s653621",
     "pmid": "43101471",
-    "pmcid": "",
+    "pmcid": "PMC13811452",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43101471/",
     "abstract": "Background During the COVID-19 pandemic, lipid nanoparticle (LNP)-based messenger RNA (mRNA) vaccines have been widely deployed in clinical practice, demonstrating the clinical feasibility of this delivery platform. Although applications of LNPs in cancer treatment are advancing rapidly, barriers to clinical translation remain. Therefore, this review aims to summarize the major barriers and translational potential of LNP-based strategies in cancer treatment. Methods We systematically searched PubMed/MEDLINE for relevant literature on LNP design, formulation, and applications in anticancer drug delivery published up to May 2026, including preclinical studies, clinical trials, and reviews. Results LNPs played pivotal roles in cancer treatment by delivering pharmaceutical ingredients, including chemotherapeutic and immunotherapeutic drugs. By encapsulating the anticancer medicines, LNPs facilitated drug delivery to tumor sites and protected the payloads from degradation in vivo. Major barriers include protein corona formation, inefficient endosomal escape, hepatic accumulation, formulation instability, immunogenicity and toxicity, and challenges in manufacturing consistency and cost control. Clinically, liposomal chemotherapeutics have achieved regulatory approval, whereas LNP-based nucleic acid therapies for cancer remain predominantly investigational. Moreover, structural modifications on the major components of LNPs helped address these limitations. The latest advancements of LNP designs and applications in the delivery of nucleic acids and chemotherapeutic drugs exhibited better biocompatibility and therapeutic efficacy with improved safety profiles. Conclusion LNP-based therapies hold potential for clinical applications in cancer treatment. Future efforts should focus on improving targeting and endosomal escape, reducing toxicity, and enhancing stability and manufacturing quality while controlling costs. Artificial intelligence-assisted design and biodegradable materials may support these developments and facilitate clinical translation.",
     "summary": "초록 기반 요약",
@@ -485,6 +529,28 @@
       "novelty": "이 논문의 주요 기여는 lipid-RNA 인터페이스의 설계 규칙이 명확히 제시되었으며, 이는 LNP-mRNA 백신의 예측 가능성에 대한 의문을 해결하는 데 중요한 역할을 할 것으로 보인다. 또한, particle-cell 인터페이스와 particle-immune 인터페이스의 설계 규칙이 아직 부족하다는 점도 새로운 발견으로 볼 수 있다.",
       "limitations": "논문은 lipid-RNA 인터페이스와 particle-cell 인터페이스의 설계 규칙이 명확히 제시되었다는 점을 제시하지만, particle-immune 인터페이스의 설계 규칙은 아직 부족하다는 점을 명시하지 않았다. 또한, 논문은 임상 데이터를 다루지만, 이는 아직 시장에서의 실제 성능을 보여주지 못한다는 한계가 있다.",
       "future_research": "논문은 lipid-RNA 인터페이스와 particle-cell 인터페이스의 설계 규칙이 명확히 제시되었다는 점을 제시하였으므로, 이에 대한 후속 연구는 이에 대한 구체적인 규칙을 제시하는 것이 중요할 것이다. 또한, particle-immune 인터페이스의 설계 규칙을 명확히 제시하는 것이 필요하다. 이는 LNP-mRNA 백신의 예측 가능성에 대한 의문을 해결하는 데 중요한 역할을 할 것으로 보인다."
+    }
+  },
+  {
+    "id": "doi:10.1080/17435889.2026.2766956",
+    "title": "From innovation to translation: highlights from the British Society for Nanomedicine Annual Meeting 2026.",
+    "topic": "Drug delivery",
+    "date": "2026-11-19",
+    "journal": "",
+    "authors": "Townsend R, Francis L, Jell G, Patra H, Turney J.",
+    "doi": "10.1080/17435889.2026.2766956",
+    "pmid": "43055335",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43055335/",
+    "abstract": "The British Society for Nanomedicine Annual Meeting 2026 showcased recent advances across the breadth of the nanomedicine and advanced therapies sectors. Key themes included the development of innovative materials and therapeutic approaches, alongside the importance of understanding nano-bio interactions and adopting robust methods for nanoparticle characterization. The meeting concluded with a panel discussion entitled Accelerating Nanomedicine Translation in the UK: What Needs to Change? , which brought together many of the challenges discussed throughout the conference. While innovative discovery remains central to the advancement of nanomedicines, the meeting focused on the interdisciplinary challenges associated with translation to clinical application.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 빅토리아 소사이어티의 2026년 난소의학 학술대회에서 발표된 논문을 바탕으로, 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 대해 분석하고 있습니다. 주요 주제는 신약 개발과 함께, 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 것입니다. 이 회의는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 토론을 통해 마무리되었습니다.",
+      "methods": "논문은 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 중점을 둔 난소의학 학술대회의 초록을 바탕으로 작성되었습니다. 이는 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 연구를 포함합니다. 이 연구는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 토론의 주제를 중심으로 합니다.",
+      "quantitative_results": "논문에서는 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 중점을 둔 난소의학 학술대회의 초록을 바탕으로 작성되었습니다. 이는 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 연구를 포함합니다. 이 연구는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 토론의 주제를 중심으로 합니다.",
+      "novelty": "이 논문은 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 중점을 둔 난소의학 학술대회의 초록을 바탕으로 작성되었습니다. 이는 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 연구를 포함합니다. 이 연구는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 토론의 주제를 중심으로 합니다.",
+      "limitations": "논문은 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 중점을 둔 난소의학 학술대회의 초록을 바탕으로 작성되었습니다. 이는 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 연구를 포함합니다. 이 연구는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 토론의 주제를 중심으로 합니다.",
+      "future_research": "후속 연구는 난소의학 분야의 최근 진보와 그에 따른 전문적 접근 방식에 중점을 둔 난소의학 학술대회의 초록을 바탕으로 작성되었습니다. 이는 난소-생물학적 상호 작용에 대한 이해와 난소입자 측정을 위한 강력한 방법론에 중점을 둔 연구를 포함합니다. 이 연구는 난소의학의 UK에서의 전환을 가속화하기 위한 패널 톤의 주제를 중심으로 합니다."
     }
   },
   {
@@ -818,7 +884,7 @@
     "authors": "Cook EN, Ceballos C, Williams JM, Rein KS.",
     "doi": "10.3390/md24110414",
     "pmid": "43083169",
-    "pmcid": "",
+    "pmcid": "PMC13804797",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43083169/",
     "abstract": "Algal toxins pose critical threats to aquatic ecosystems and public health. Mass spectrometry-based proteomics has become an increasingly important tool in ecotoxicology, enabling researchers to characterize molecular and cellular responses to a variety of environmental stressors, including chemical pollutants and naturally occurring toxins. Among these, algal toxins have emerged as a key area of application, with proteomics offering valuable insights into organismal responses, toxicity mechanisms and biomarker discovery. A systematic literature search of SciFinder, Scopus, and Web of Science identified 76 eligible mass spectrometry-based proteomic studies published from 2015 through May 2026. This review critically examines the current state of mass spectrometry-based proteomics, focused on key algal toxins including microcystins, anatoxins, BMAA, brevetoxins, saxitoxins, domoic acid, cylindrospermopsin, and okadaic acid/ Dinophysis toxins, highlighting methodological trends, data transparency, adherence to reporting standards, and emerging themes in protein and pathway-level responses. We assess reporting quality and transparency using the Minimum Information About a Proteomics Experiment (MIAPE) guidelines and the Criteria for Reporting and Evaluating Ecotoxicity Data (CRED) framework. Additionally, a comparative protein and pathway analysis was conducted, identifying recurring functional responses across toxin classes while highlighting toxin-specific signatures at both the protein and biological process levels. Because the proteomics of microcystins has been comprehensively reviewed elsewhere, microcystin studies were included only in the methodological assessment and were excluded from the protein and pathway analysis. This review concludes with recommendations to improve reproducibility, promote data sharing, and guide the next phase of proteomic applications in algal toxin research.",
     "summary": "초록 기반 요약",
@@ -1012,6 +1078,20 @@
       "limitations": "논문은 잠재력이 있는 나노의약품이 실제 치료에 적용되는 데 있어 아직 해결되지 않은 문제에 대한 새로운 접근법을 제시합니다. 이는 잠재력이 있는 나노의약품이 실제로 치료에 적용되는 데 있어 아직 해결되지 않은 문제에 대한 새로운 접근법을 제시합니다. 이는 잠재력이 있는 나노의약품이 실제로 치료에 적용되는 데 있어 아직 해결되지 않은 문제에 대한 새로운 접근법을 제시합니다.",
       "future_research": "논문은 나노의약품의 잠재력을 실제 치료에 적용하는 데 있어 해결되지 않은 문제에 대한 새로운 접근법을 제시했습니다. 이는 나노의약품의 잠재력을 실제 치료에 적용하는 데 있어 해결되지 않은 문제에 대한 새로운 접근법을 제시했습니다."
     }
+  },
+  {
+    "id": "PMC:PMC13814007",
+    "title": "The lipid nanoparticle paradox: A testable framework for oncology RNA delivery",
+    "topic": "Drug delivery",
+    "date": "2026-11-15",
+    "journal": "",
+    "authors": "Hussain Z, Thu H.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13814007",
+    "url": "https://europepmc.org/articles/PMC13814007",
+    "abstract": "",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1093/carcin/bgag083",
@@ -1391,7 +1471,15 @@
     "pmcid": "PMC13804607",
     "url": "https://europepmc.org/articles/PMC13804607",
     "abstract": "Duchenne muscular dystrophy is caused by pathogenic variants in the DMD gene. Splice-site variants can generate aberrant transcripts whose consequences cannot always be predicted by the classical reading-frame rule. Here, we characterized the c.4675-2A>G variant at the exon 34 splice acceptor site for the development of an exon-skipping therapy. A minigene analysis demonstrated that c.4675-2A>G activated a cryptic splice acceptor within exon 34 rather than inducing skipping of the entire exon, resulting in deletion of the first 7 nucleotides, a frameshift, and a premature termination codon. To restore the reading frame by promoting skipping of the entire exon 34, we used antisense oligonucleotides (ASOs) targeting distinct splice-regulatory regions. Among the ASO treatments tested, including individual ASOs and ASO combinations, A1&E4&D1 produced the highest exon exclusion and consistently promoted exon 34 skipping across the examined -2A mutant genotypes. A1&E4&D1 consists of ASOs A1, E4, and D1. A1 targeted the cryptic 3' splice acceptor region, E4 targeted a predicted exonic splicing enhancer region, and D1 targeted the 5' splice donor region. These findings illustrate a stepwise, variant-directed strategy in which characterization of aberrant splicing guides the design of a tailor-made ASO intervention.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 Duchenne Muscular Dystrophy의 치료를 위한 염기 서열 변이에 따른 스플리팅 평가의 필요성을 제시합니다. 특히, DMD 유전자에서 발생하는 c.4675-2A>G 변이를 연구하여, 이를 바탕으로 맞춤형 염기 서열 분해제(ASO) 치료법을 개발하는 데 필요한 정보를 제공합니다.",
+      "methods": "논문에서는 c.4675-2A>G 변이가 DMD 유전자에서 발생하는 exon 34 스플리팅 암호를 활성화하는 방식을 분석했습니다. 이를 위해 minigene 분석을 사용하였으며, 이는 변이에 따라 스플리팅 방식이 달라짐을 보여주었습니다. 또한, 다양한 ASO 치료법을 시험하여, 가장 효과적인 치료법을 찾았습니다.",
+      "quantitative_results": "A1&E4&D1 ASO 치료법이 가장 효과적이었으며, 모든 변이 유전자형에서 exon 34 스플리팅을 유도하는 데 성공했습니다. 이 ASO 치료법은 변이에 따라 다르게 작동한다는 것을 보여주었습니다.",
+      "novelty": "이 연구는 변이에 따른 스플리팅 방식을 이해하고, 이를 바탕으로 맞춤형 ASO 치료법을 개발하는 데 필요한 정보를 제공합니다. 이는 기존 연구와는 다른 접근 방식이며, 변이에 따른 스플리팅 평가의 중요성을 강조합니다.",
+      "limitations": "논문에서는 변이 유전자형에 대한 연구가 제한적이었습니다. 또한, 변이 유전자형에 따른 ASO 치료법의 효과를 더 많은 유전자형에서 확인해야 합니다. 이 연구는 더 많은 연구가 필요합니다.",
+      "future_research": "후속 연구에서는 다양한 변이 유전자형에 대한 ASO 치료법의 효과를 확인하고, 이를 바탕으로 맞춤형 ASO 치료법을 개발하는 데 집중해야 합니다. 또한, 변이에 따른 스플리팅 방식을 이해하는 데 더 많은 연구가 필요합니다."
+    }
   },
   {
     "id": "doi:10.1016/j.anai.2026.11.002",
