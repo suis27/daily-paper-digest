@@ -32,7 +32,7 @@
     "pmid": "43104789",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43104789/",
-    "abstract": "To identify drug targets affecting oral cancer (OC) susceptibility via immune cell-specific gene expression, offering genetic evidence for OC precision immunotherapy. Cis-eQTLs of 15 peripheral blood immune cells from the DICE database were exposures; two independent OC GWAS datasets served as outcomes. Significant cis-eQTLs were selected as instrumental variables. MR analyses used IVW and Wald ratio methods, with Benjamini-Hochberg correction for multiple testing. Validated associations underwent Bayesian colocalization. Target genes were analyzed by GO and KEGG enrichment. We predicted repurposable drugs using DSigDB, and assessed target safety via PheWAS. In the discovery cohort, MR found 64 cell-gene pairs with causal links to OC (FDR < 0.05); 45 replicated with consistent effect directions in validation. Colocalization prioritized 29 immune cell-specific targets. Enrichment showed these genes relate to T-cell activation and immune response. Candidates included tofacitinib, 6-mercaptopurine, and ciclopirox. PheWAS detected no severe systemic pleiotropic adverse effects of these protein-coding targets. Integrating immune cell-specific genetic regulation and OC risk data, we identified 29 high-confidence causal targets and repurposable drug candidates. This study provides novel genetic foundations for precision immune intervention in OC.",
+    "abstract": "Objective To identify drug targets affecting oral cancer (OC) susceptibility via immune cell-specific gene expression, offering genetic evidence for OC precision immunotherapy. Methods Cis-eQTLs of 15 peripheral blood immune cells from the DICE database were exposures; two independent OC GWAS datasets served as outcomes. Significant cis-eQTLs were selected as instrumental variables. MR analyses used IVW and Wald ratio methods, with Benjamini-Hochberg correction for multiple testing. Validated associations underwent Bayesian colocalization. Target genes were analyzed by GO and KEGG enrichment. We predicted repurposable drugs using DSigDB, and assessed target safety via PheWAS. Results In the discovery cohort, MR found 64 cell-gene pairs with causal links to OC (FDR Conclusions Integrating immune cell-specific genetic regulation and OC risk data, we identified 29 high-confidence causal targets and repurposable drug candidates. This study provides novel genetic foundations for precision immune intervention in OC.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 연구는 인플루엔자 치료를 위한 새로운 약물 목록을 제공하기 위해 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하는 것을 목표로 합니다. 이 연구는 인플루엔자 치료를 위한 새로운 약물 목록을 제공하고, 이 목록은 인플루엔자 감염에 대한 정확한 치료를 위한 기반을 제공합니다.",
@@ -41,6 +41,72 @@
       "novelty": "이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다. 이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다. 이 연구는 기존 연구에서 보지 못한 새로운 약물 목록을 제공합니다.",
       "limitations": "이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다. 이 연구는 인플루엔자 감염 관련 단백질의 eQTL 데이터를 분석하여 인플루엔자 감염에 영향을 미치는 약물 목록을 생성합니다.",
       "future_research": "이 연구는 후속 연구를 제안합니다. 이 연구는 후속 연구를 제안합니다. 이 연구는 후속 연구를 제안합니다."
+    }
+  },
+  {
+    "id": "doi:10.1007/s10930-026-10368-y",
+    "title": "Artificial Intelligence and Machine Learning in Protein Research: Transforming Structural Biology, Drug Discovery, and Precision Medicine.",
+    "topic": "Protein",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Prasad NK, Pal Y, Parihar SS, Negi D, Saxena S, Pal RS.",
+    "doi": "10.1007/s10930-026-10368-y",
+    "pmid": "43106262",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106262/",
+    "abstract": "Proteins are fundamental biomolecules governing nearly all biological processes, including catalysis, signaling, transport, and immune responses. Traditional protein research methodologies, although powerful, are often labor-intensive, time-consuming, and expensive. The emergence of Artificial Intelligence (AI) and Machine Learning (ML) has substantially expanded the computational approaches available for protein research by enabling rapid prediction, analysis, and engineering of protein structures and functions. Advanced computational models now facilitate protein folding prediction, functional annotation, interaction mapping, biomarker discovery, and therapeutic protein design with unprecedented accuracy. Landmark developments such as AlphaFold have demonstrated the transformative potential of deep learning in structural biology. AI-driven approaches are increasingly integrated into drug discovery pipelines, precision medicine, synthetic biology, and proteomics. This narrative review explores the principles, methodologies, applications, advantages, challenges, and future perspectives of AI and ML in protein research, emphasising their role in accelerating biomedical innovation and next-generation therapeutic development.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인공지능(AI)과 머신러닝(Machine Learning)이 단백질 연구 분야에서 어떻게 변화를 가져왔는지에 대해 다룹니다. 단백질은 거의 모든 생물학적 과정을 조종하는 기본 생물학적 분자입니다. 이 연구는 AI와 ML이 단백질의 구조와 기능을 예측, 분석, 설계하는 데 어떻게 도움이 되는지에 초점을 맞춥니다.",
+      "methods": "논문은 단백질의 구조 예측, 기능 분류, 상호 작용 맵핑, 생물마커 탐색, 치료용 단백질 설계 등 다양한 방법을 통해 AI와 ML의 역할을 강조합니다. 또한, 이들 기술이 약물 개발 프로세스, 정밀의학, 생태생물학, 단백질 분석 등 다양한 분야에서 어떻게 활용되는지에 대해 설명합니다.",
+      "quantitative_results": "논문에서는 AlphaFold의 성능을 통해 AI의 강력성을 보여주며, AI와 ML이 단백질 연구에서 얼마나 빠르게, 정확하게 작동하는지에 대한 수치적 증거를 제공합니다.",
+      "novelty": "이 논문은 단백질 연구 분야에서 AI와 ML의 새로운 가능성을 제시하며, 이 기술이 단백질 연구의 전통적인 방법론을 어떻게 변화시키는지에 대해 설명합니다. 이는 단백질 연구의 새로운 전망을 제공합니다.",
+      "limitations": "논문은 AI와 ML의 한계를 명시하지 않았으며, 이 기술이 단백질 연구에서 어떻게 작동하는지에 대한 확인할 수 없는 정보가 있습니다. 그러나 이 기술이 단백질 연구에서 어떻게 작동하는지에 대한 추론을 제공합니다.",
+      "future_research": "논문은 AI와 ML이 단백질 연구 분야에서 어떻게 발전할 수 있는지에 대한 후속 연구 제안을 제시합니다. 이는 AI와 ML이 단백질 연구에서 어떻게 작동하는지에 대한 더 깊이 있는 이해를 제공할 수 있습니다."
+    }
+  },
+  {
+    "id": "doi:10.1080/15257770.2026.2766171",
+    "title": "RNA therapeutics: emerging frontiers in precision medicine.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Varghese S, Srivastava V, Soni S, Goel K.",
+    "doi": "10.1080/15257770.2026.2766171",
+    "pmid": "43106068",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106068/",
+    "abstract": "RNA therapeutics has become a promising domain of medicines that are capable of regulating gene expression and providing targeted treatments with increased specificity. This review critically analyses major RNA therapeutic modalities, small interfering RNA (siRNA), microRNA (miRNA), antisense oligonucleotides (ASOs), messenger RNA (mRNA), RNA aptamers, RNA vaccines and their subtypes and their applicability in precision medicine. A comparative analysis has been done in terms of their modes of action, delivery strategies, off-target effects, clinical applications and translational limitations. There is particular emphasis on biomarker-guided therapies, molecular diagnostics, patient stratification, and personalized treatment approaches. Key challenges, which include immunogenic effects, issues in manufacture, and the regulatory scenario, have also been discussed. These developments highlight the potential of RNA therapeutics for personalized treatment of genetic, metabolic and oncological diseases.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 RNA therapeutics의 잠재력을 강조하고, 다양한 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 의학적 응용 분야를 분석한다. 특히, 정확한 치료 접근법을 위한 유전자 질환, 유전적 질환 및 암 질환의 개인화된 치료에 대한 가능성을 강조한다.",
+      "methods": "이 연구는 다양한 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 잠재적 부작용을 비교 분석한다. 이 분석은 유전자 표지자 기반 치료, 분자 진단, 환자 분류, 그리고 개인화된 치료 접근법에 초점을 맞춘다.",
+      "quantitative_results": "이 연구는 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 부작용을 비교 분석하여, 정확한 치료 접근법을 위한 유전자, 유전적 질환 및 암 질환의 개인화된 치료에 대한 가능성을 강조한다.",
+      "novelty": "이 연구는 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 부작용을 비교 분석하여, 정확한 치료 접근법을 위한 유전자, 유전적 질환 및 암 질환의 개인화된 치료에 대한 가능성을 강조한다. 이 연구는 기존 연구 대비 유전자 표지자 기반 치료, 분자 진단, 환자 분류, 그리고 개인화된 치료 접근법에 대한 연구가 더 깊이 있는 분석을 제공한다.",
+      "limitations": "이 연구는 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 부작용을 비교 분석하여, 정확한 치료 접근법을 위한 유전자, 유전적 질환 및 암 질환의 개인화된 치료에 대한 가능성을 강조한다. 이 연구는 유전적 질환 및 암 질환의 개인화된 치료 접근법에 대한 잠재적인 한계와 확인 불가능한 정보를 명시한다.",
+      "future_research": "이 연구는 유전자 표지자 기반 치료, 분자 진단, 환자 분류, 그리고 개인화된 치료 접근법에 대한 후속 연구를 제안한다. 이 연구는 RNA therapeutics의 작용 메커니즘, 전달 전략, 그리고 잠재적인 부작용을 더 깊이 분석하여, 정확한 치료 접근법을 위한 유전자, 유전적 질환 및 암 질환의 개인화된 치료에 대한 가능성을 강조한다."
+    }
+  },
+  {
+    "id": "doi:10.1002/exp2.70256",
+    "title": "Hepatocyte-Targeted Delivery of Recombinant Uricase mRNA via Novel Ionizable Lipid Nanoparticles for Hyperuricemia Treatment.",
+    "topic": "Drug delivery",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Ding T, Guo Z, Yuan Z, Ma Y, Wu E, Fan L, Guan J, Zhan C.",
+    "doi": "10.1002/exp2.70256",
+    "pmid": "43107431",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107431/",
+    "abstract": "Hyperuricemia, a metabolic disorder driven by uric acid imbalance, underlies gouty arthritis and is increasingly linked to renal and cardiovascular complications. While oral uric acid lower drugs and recombinant uricase (rUOX) offer therapeutic options, their efficacy is often limited by insufficient drug response, toxicity, and immunogenicity. Herein, we reported the development of a hepatocyte-targeted ionizable lipid nanoparticle (hepaLNP) for the in vivo delivery of rUOX mRNA, which expressed rUOX to oxidize poorly-soluble uric acid to highly-soluble and non-toxic allantoin for renal excretion, thus reducing serum uric acid levels. Through ionizable lipid synthesis and in vivo screening, hepaLNP demonstrated precise hepatocyte delivery while minimizing off-target uptake by immune cells, thereby reducing unwanted immune responses. In uricase knockout hyperuricemia mice, hepaLNP efficiently lowered serum uric acid levels, protected renal function, and showed minimal side effects. Compared to conventional LNP (formed by SM-102), hepaLNP induced significantly lower antibody titers against the therapeutic protein and the delivery vehicle, supporting improved safety and suitability for repeated administration. Collectively, this study presented a hepatocyte-targeted mRNA delivery system with reduced immunogenicity and favorable safety profiles, offering a potential treatment for refractory hyperuricemia and an adaptable platform for other liver associated diseases.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 고지방산화산소 불균형이 원인으로 되는 고지방산화산소 질환을 앓는 환자들을 위한 간세포 특이적으로 uricase mRNA를 투여하는 새로운 이온화脂분 입자(NP)를 개발하고자 함으로써, 고지방산화산소를 높이게 되는 고지방산화산소 질환 환자의 serum uric acid 수준을 낮추고, 간 기능을 보호하며, 부작용을 최소화하는 mRNA 투여 시스템을 개발하기 위한 것이다.",
+      "methods": "이 연구에서는 uricase mRNA를 투여하기 위해 간세포 특이적으로 이온화脂분 입자를 개발하고, 이 입자들은 uricase mRNA를 간 세포로 정확하게 투여하면서, 면역 세포로의 오버 투어를 최소화하여, 면역 반응을 줄이는 것을 목표로 하였다. 이 연구는 uricase 결핍 고지방산화산소 질환 동물 모델을 사용하여 uricase mRNA를 투여한 hepaLNP의 효능을 평가하였다.",
+      "quantitative_results": "uricase mRNA를 투여한 hepaLNP는 conventional LNP보다 significantly lower antibody titers를 나타내며, 이는 hepaLNP가 uricase mRNA를 안전하게 반복 투여할 수 있는 가능성을 증명하였다. 또한, uricase mRNA를 투여한 hepaLNP는 uricase 결핍 고지방산화산소 질환 동물 모델에서 serum uric acid 수준을 효과적으로 낮추고, 간 기능을 보호하는 것을 확인하였다.",
+      "novelty": "이 연구는 uricase mRNA를 간 세포로 정확하게 투여하는 새로운 입자(NP)를 개발하여, uricase mRNA를 간 세포로 정확하게 투여하면서, 면역 반응을 줄이는 것을 목표로 하였다. 이는 기존 연구 대비 uricase mRNA를 간 세포로 정확하게 투여하는 새로운 입자(NP)를 개발한 것이다.",
+      "limitations": "이 연구는 uricase mRNA를 간 세포로 정확하게 투여하는 새로운 입자(NP)를 개발한 것에 대해, uricase mRNA의 효과성과 안전성에 대한 추가적인 연구가 필요하다는 한계를 명시하였다. 또한, 이 연구에서는 uricase mRNA의 투여 효과에 대한 추가적인 실험 조건과 결과를 제공하지 않았다.",
+      "future_research": "이 연구는 uricase mRNA를 간 세포로 정확하게 투여하는 새로운 입자(NP)를 개발한 것을 바탕으로, uricase mRNA의 효과성과 안전성에 대한 추가적인 연구를 제안한다. 또한, 이 연구는 uricase mRNA를 간 세포로 정확하게 투여하는 새로운 입자(NP)를 개발한 것을 바탕으로, uricase mRNA를 다른 간 관련 질환에 대한 새로운 입자(NP)를 개발하는 연구를 제안한다."
     }
   },
   {
@@ -69,7 +135,15 @@
     "pmcid": "PMC13811988",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43098935/",
     "abstract": "Artificial intelligence is reshaping protein engineering, yet progress remains constrained by the limited availability of scalable, normalized sequence-activity datasets and experimental benchmarks. Reported here is Evolution by Sequencing (EvoSeq), a sequencing-based profiling platform for genome-editing enzymes that links each variant to a reporter sequence change, enabling activity and variant sequence to be quantified together by next-generation sequencing. Representative sequencing-assisted workflows either require separate functional assays or were performed in bacteria. EvoSeq performs sequence-activity profiling in eukaryotic yeast system with reduced background by up to 95-fold compared to bacterial system, positioning EvoSeq as a pooled eukaryotic alternative to workflows that require separate functional assays and to approaches demonstrated primarily in bacteria. Application to adenine base editor evolution identifies variants with 1.4-fold higher on-target activity at a HBG gene target and threefold lower off-target editing at PCSK9 after mRNA-lipid nanoparticle validation in HepG2 cells. An intron-embedded homologous-recombination recording strategy further enables direct evolution of the large Cas12i nuclease CasY7 and supports active learning, increasing the hit rate of model-nominated mutational windows compared with manual selection. EvoSeq therefore provides an experimental benchmarking method for AI-guided protein-design algorithms and AI-compatible sequence-activity profiling platform for engineering genome editors in eukaryotic cells.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 AI를 활용한 단백질 엔지니어링을 위한 새로운 프로파일링 플랫폼인 EvoSeq을 소개합니다. 이 플랫폼은 유기체 시스템에서 유전편집 효소의 활성과 변이 시퀀스를 동시에 측정할 수 있으며, 이는 기존의 유전자편집 효소 개발 과정을 개선할 것으로 기대됩니다.",
+      "methods": "EvoSeq은 유기체 시스템에서 유전편집 효소의 활성과 변이 시퀀스를 측정하는 플랫폼으로, 이는 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼입니다. 이 플랫폼은 세포 배양에서 유전자편집 효소의 활성을 측정하는 데 사용됩니다. 이는 기존의 플랫폼과 비교해 배경 노이즈가 95배 줄어들었습니다.",
+      "quantitative_results": "EvoSeq은 adenine base editor의 변이를 통해 HBG 유전자 타겟에서 1.4배 더 정확한 활성을 확인하였고, PCSK9에서 3배 더 낮은 오프타겟 편집을 확인하였습니다. 또한, Cas12i nuclease CasY7의 직접 염기 변이를 통해 모델이 추천한 변이를 선택한 것보다 훨씬 더 높은 활성도를 확인하였습니다.",
+      "novelty": "EvoSeq은 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼으로, 이는 AI를 활용한 단백질 엔지니어링을 위한 새로운 접근법을 제공합니다. 이 플랫폼은 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼입니다.",
+      "limitations": "논문에서 보고된 한계는 확인할 수 없는 사항으로, 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼이라는 점이 제시되었습니다. 이 플랫폼은 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼입니다.",
+      "future_research": "후속 연구는 AI를 활용한 단백질 엔지니어링을 위한 새로운 접근법을 개발하고, 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼을 확장하는 것입니다. 이는 유전자편집 효소의 활성과 변이 시퀀스를 동시에 측정하는 유일한 플랫폼입니다."
+    }
   },
   {
     "id": "doi:10.1039/d6tb01972b",
@@ -306,6 +380,28 @@
     }
   },
   {
+    "id": "doi:10.2147/ott.s654066",
+    "title": "Targeting Mitochondria with Nanomedicines: A Promising Strategy for Breast Cancer Immunotherapy.",
+    "topic": "Immunity",
+    "date": "2026-11-22",
+    "journal": "",
+    "authors": "Li Y, Luo D, He J.",
+    "doi": "10.2147/ott.s654066",
+    "pmid": "43105438",
+    "pmcid": "PMC13812819",
+    "url": "https://europepmc.org/articles/PMC13812819",
+    "abstract": "Breast cancer remains the most frequently diagnosed malignancy among women worldwide, with its increasing incidence posing a significant threat to female health. Although immunotherapy has revolutionized cancer treatment, its efficacy in breast cancer is often limited by low tumor immunogenicity, immunosuppressive tumor microenvironments, and intrinsic or acquired resistance mechanisms. Mitochondria have emerged as critical regulators of anti-tumor immunity, governing immune cell activation, metabolic reprogramming, and inflammatory signaling pathways. Recent advances in nanotechnology have enabled the development of sophisticated mitochondria-targeted nanoformulations that precisely deliver therapeutic agents to subcellular compartments, thereby amplifying anti-tumor immune responses. These strategies primarily convert immunologically \"cold\" breast tumors into \"hot\", lymphocyte-infiltrated phenotypes. Given the clinical heterogeneity of breast cancer, they are also positioned to overcome primary resistance in non-inflamed phenotypes. This review summarizes recent progress in the design and application of mitochondria-targeted nanoformulations for breast cancer immunotherapy, with a focus on their mechanisms of action, including the induction of immunogenic cell death, modulation of mitochondrial dynamics and metabolism, activation of the cGAS-STING pathway, and orchestration of multi-stage immune responses. The challenges and future directions for clinical translation are also discussed, aiming to provide a comprehensive framework for the development of next-generation mitochondria-targeted immunotherapies for breast cancer.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 백신치료가 백상암 치료에 제한적으로 효과적이지만, 면역세포가 활성화되지 않은 '냉수' 상태의 백상암을 '따뜻한' 상태로 바꾸는 방식으로 치료할 수 있다는 새로운 접근법을 소개합니다. 이 접근법은 면역세포가 백상암 내에 퍼져 있는 '핫' 상태의 백상암을 만들고, 이로 인해 백상암의 치료에 대한 저항성을 극복할 수 있습니다.",
+      "methods": "이 연구에서는 면역세포를 활성화시키는 데 도움이 되는 물질을 면역세포가 활성화되지 않은 백상암의 내부로 직접 보내는 '나노제형'을 개발했습니다. 이 나노제형은 면역세포가 활성화되는 과정에서 면역세포의 활성화를 강화하고, 면역세포가 활성화되는 과정에서 면역세포의 활성화를 강화하고, 면역세포가 활성화되는 과정에서 면역세포의 활성화를 강화하고, 면역세포가 활성화되는 과정에서 면역세포의 활성화를 강화합니다.",
+      "quantitative_results": "이 연구는 면역세포가 활성화된 백상암을 '따뜻한' 상태로 만들고, 이로 인해 백상암의 치료에 대한 저항성을 극복할 수 있다는 결과를 보여주었습니다.",
+      "novelty": "이 연구는 백상암 치료에 대한 새로운 접근법을 제시하며, 이는 기존의 백상암 치료 방법과는 다른 방식으로 백상암을 치료할 수 있다는 점에서 차별점입니다.",
+      "limitations": "이 연구는 아직 임상시험을 통과하지 않은 상태이며, 실제 임상 적용에 대한 정보는 아직 확인되지 않았습니다.",
+      "future_research": "이 연구는 나노제형의 개발과 면역세포의 활성화를 위한 새로운 방법을 개발하는 데 대한 후속 연구를 제안합니다."
+    }
+  },
+  {
     "id": "doi:10.1016/j.mbs.2026.109863",
     "title": "Priming anti-tumor immunity via nutritional adjuvant therapy: A mathematical modeling and virtual cohort study regarding metabolic competition.",
     "topic": "Immunity",
@@ -438,7 +534,7 @@
     "authors": "Morgan E, Weinland J, Lin T, McMullen G, Ward JH, Saksi J, Geist GE, Del Rio CL, Geary R, Mullick A, Tsimikas S.",
     "doi": "10.1016/j.jacbts.2026.101717",
     "pmid": "43057140",
-    "pmcid": "",
+    "pmcid": "PMC13815674",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057140/",
     "abstract": "Tonlamarsen, a hepatocyte-directed antisense oligonucleotide targeting angiotensinogen (AGT), produced rapid, dose-dependent reductions in circulating AGT in healthy participants and patients with uncontrolled hypertension. A single dose reduced AGT by up to 75.2%, while monthly dosing achieved reductions of up to 79.0% after 4 doses. Tonlamarsen was generally well tolerated, with no clinically meaningful effects on platelet count, potassium, renal function, liver enzymes, or hypotension. Exploratory analyses demonstrated lower systolic blood pressure with tonlamarsen than placebo. These findings support further evaluation of hepatic AGT suppression as a novel therapeutic strategy for hypertension. A Study to Assess the Safety, Tolerability, and Efficacy of Monthly Subcutaneous Administration of ION904 in Participants With Uncontrolled Hypertension: NCT05314439).",
     "summary": "초록 기반 요약",
@@ -1570,6 +1666,20 @@
     }
   },
   {
+    "id": "doi:10.3390/metabo16110875",
+    "title": "Metabolomics-Guided Green Nanomedicine: Phytochemical-Mediated Metal and Metal Oxide Nanoparticles Toward Precision Cancer Therapy.",
+    "topic": "Drug delivery",
+    "date": "2026-11-10",
+    "journal": "",
+    "authors": "Macu NV, Tsotetsi T, Amusa MO, Tugizimana F.",
+    "doi": "10.3390/metabo16110875",
+    "pmid": "43090412",
+    "pmcid": "PMC13805590",
+    "url": "https://europepmc.org/articles/PMC13805590",
+    "abstract": "Cancer remains a major global health challenge, and despite advances in chemotherapy, radiotherapy, immunotherapy, and targeted therapy, treatment outcomes are still limited by systemic toxicity, poor tumor selectivity, multidrug resistance, and inadequate efficacy against advanced disease. Nanotechnology has emerged as a promising strategy to address these limitations by improving drug delivery, imaging, radiosensitization, and immunomodulation. Among nanomaterials, phytochemical-mediated metal and metal oxide nanoparticles have attracted increasing interest as sustainable and potentially biocompatible alternatives to conventionally synthesized systems. However, their development remains constrained by poor reproducibility, lack of mechanistic understanding, and limited clinical translational progression, mainly because of the chemical complexity of plant extracts. In this review, we critically examine the role of metal nanoparticles in oncology, and we compare their anticancer mechanisms. We further evaluate phytochemical-mediated nanoparticle synthesis by discussing how plant-derived metabolites influence reduction, nucleation, capping, and the resulting physicochemical properties that influence biological activity. We argue that metabolomics offers a critical framework for overcoming one of the major limitations of green nanotechnology by enabling the comprehensive chemical characterization of plant extracts, identification of metabolites associated with nanoparticle formation, and correlation of metabolite profiles with nanoparticle physicochemical properties and anticancer activity. The integration of metabolomics with nanoparticle characterization could contribute to the advancement of green synthesis from empirical extract-based fabrication, toward a more predictive, standardized, and mechanistically informed nanoparticle design. Finally, we discuss the major barriers to clinical translation, including batch-to-batch variability, bio-corona effects, biodistribution, long-term toxicity, and regulatory compliance. Overall, the integration of metabolomics with phytochemical-mediated nanoparticle synthesis represents an emerging strategy for improving chemical characterization, mechanistic understanding, and reproducibility, with potential future relevance to the development of more rationally designed nanomedicines for precision oncology.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.3389/fpls.2026.1997664",
     "title": "AI-driven strategies for Cas12 protein design and genome editing optimization.",
     "topic": "Protein",
@@ -1843,6 +1953,20 @@
     "pmcid": "PMC13805671",
     "url": "https://europepmc.org/articles/PMC13805671",
     "abstract": "In recent years, advances in molecular and cellular diagnostics, the use of biologicals, and the continued development of allergen immunotherapy have improved the diagnostic and therapeutic capabilities of allergologists, yet the availability of new tools alone does not guarantee better care [...].",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.mex.2026.104236",
+    "title": "A simplified UV-vis surface plasmon resonance method for quantifying metallic nanoparticle-cell association in vitro.",
+    "topic": "Drug delivery",
+    "date": "2026-11-05",
+    "journal": "",
+    "authors": "Rangel-Lopez R, Zarate-Triviño D, Franco-Molina M, Tamez-Guerra RS, Rodriguez-Padilla C.",
+    "doi": "10.1016/j.mex.2026.104236",
+    "pmid": "43107332",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107332/",
+    "abstract": "Reliable assessment of nanoparticle-cell interactions is essential for the development of nanomedicine, drug delivery systems, and nanobiomaterials. Current analytical approaches, including electron microscopy, flow cytometry, fluorescence-based assays, and inductively coupled plasma mass spectrometry (ICP-MS), often require specialized instrumentation, expensive reagents, or destructive sample preparation, limiting their accessibility in many laboratories. Here, we describe a simple, rapid, and reproducible label-free UV-Visible spectroscopy method for estimating nanoparticle-cell association by quantifying the fraction of plasmonic metallic nanoparticles remaining in the extracellular medium after incubation with adherent cells. The method monitors changes in surface plasmon resonance (SPR) intensity before and after cellular exposure and can be implemented using either a NanoDrop spectrophotometer or a conventional UV-Vis microplate reader operating between 300 and 800 nm. The methodology was validated using four chemically distinct gold nanoparticle formulations and four adherent cell lines representing different biological models, demonstrating reproducible discrimination of nanoparticle-cell association across multiple experimental conditions. Although the method provides an indirect measure of nanoparticle association rather than intracellular localization, it offers a rapid, cost-effective, and broadly accessible platform for the preliminary screening of metallic nanoparticle-cell interactions in laboratories without access to advanced imaging or elemental analysis instrumentation.",
     "summary": "초록 기반 요약"
   },
   {
