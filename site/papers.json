@@ -1,5 +1,115 @@
 [
   {
+    "id": "doi:10.1002/pro.70882",
+    "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Carcelén L, Casadesús A, Marcos E.",
+    "doi": "10.1002/pro.70882",
+    "pmid": "43032903",
+    "pmcid": "PMC13768987",
+    "url": "https://europepmc.org/articles/PMC13768987",
+    "abstract": "Accurate modeling of synthetic protein-protein interactions is essential for designing therapeutics, diagnostics, and molecular imaging reagents. Although deep learning has transformed protein structure prediction, modeling heteromeric interactions mediated by flexible loops-as in antibodies, nanobodies, and monobodies-remains challenging due to weak coevolutionary signals at binding interfaces and substantial conformational variability. Here, we present a framework that guides AlphaFold predictions of loop-mediated interactions using synthetic multiple sequence alignments (MSAs) generated through ProteinMPNN interface design. Benchmarks across nanobody-, antibody-, and monobody-antigen complexes show that designed MSAs encode interface-specific contact information that can be leveraged in two complementary ways. First, AlphaFold2-Multimer and AlphaFold3 predictions conditioned on designed MSAs produce confident and accurate structures for compatible interfaces, while yielding low-confidence or structurally inconsistent predictions for incompatible sequences or docking poses, enabling improved evaluation of candidate protein-protein complex models-particularly relevant for protein design. Second, when applied to AlphaFold-predicted structures, designed MSAs guide structural refinement and reranking, enabling the development of a strategy that improves blind structure prediction in low-confidence cases without exhaustive sampling. Together, these results establish designed MSAs as controllable inputs for structure prediction, with applications in protein design and blind prediction of challenging protein-protein interactions.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 알파포크가 유기합성 단백질-단백질 상호작용을 예측하는 데 어려움을 겪는 문제를 해결하기 위해, 유기합성 다중 시퀀스 알리어스를 사용하여 알파포크의 예측을 개선하는 방법을 제시합니다. 이 방법은 단백질 디자인과 복잡한 단백질-단백질 상호작용 모델링에 중요한 역할을 할 수 있습니다.",
+      "methods": "이 연구에서는 알파포크 모델을 사용하여 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 다중 시퀀스 알리어스를 설계합니다. 이 설계는 프로teinMPNN 인터페이스 디자인을 통해 생성됩니다. 설계된 다중 시퀀스 알리어스는 알파포크 모델이 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 포함합니다. 이 정보는 두 가지 방법으로 활용됩니다. 첫째, 설계된 다중 시퀀스 알리어스를 사용하여 알파포크 모델이 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스와 일치하는 인터페이스에서 신뢰성 있는 구조를 생성합니다. 둘째, 설계된 다중 시퀀스 알리어스는 알파포크 모델이 예측된 구조를 개선하고 재정렬하는 데 사용됩니다.",
+      "quantitative_results": "이 연구는 다양한 단백질-단백질 상호작용 모델링에서 설계된 다중 시퀀스 알리어스가 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스와 일치하는 인터페이스에서 신뢰성 있는 구조를 생성하는 데 도움이 된다는 것을 입증했습니다. 또한, 설계된 다중 시퀀스 알리어스는 알파포크 모델이 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스와 일치하지 않는 인터페이스에서 신뢰성 없는 구조를 생성하는 데 사용되었습니다.",
+      "novelty": "이 연구는 단백질 디자인과 복잡한 단백질-단백질 상호작용 예측에 대한 새로운 접근법을 제시합니다. 이 방법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다. 이 접근법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다.",
+      "limitations": "이 연구는 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다. 이 접근법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다. 이 접근법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다.",
+      "future_research": "이 연구는 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다. 이 접근법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다. 이 접근법은 단백질 디자인에서 유기합성 단백질-단백질 상호작용을 예측하는 데 사용되는 인터페이스 정보를 활용하여 신뢰성 있는 구조를 생성하는 데 사용됩니다."
+    }
+  },
+  {
+    "id": "doi:10.1111/mec.70682",
+    "title": "Host-Parasite Interactions of an Avian Blood Parasite Elucidated by Single-Cell Transcriptomics.",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Rapp TM, Lautwein T, Peuß R, Kurtz J, Krüger O, Chakarov N.",
+    "doi": "10.1111/mec.70682",
+    "pmid": "43104810",
+    "pmcid": "PMC13815906",
+    "url": "https://europepmc.org/articles/PMC13815906",
+    "abstract": "Parasites and hosts perform fine-tuned cellular and molecular interactions, known from few well-explored model systems. Recent methodological advances now allow such deep insights into non-model parasites, their hosts, and their intense reciprocal manipulation. We applied single-cell RNA sequencing to blood samples of a long-lived bird host, infected at high and low intensity with malaria-related parasites. We identify diverse transcriptomic responses that can be linked with parasitic immune evasion and potential manipulation of the avian host immune response. The transcriptomic response of immune cells was decoupled from the infection load, consistent with evidently low pathogenicity. Changes in immune cell populations showed low activation of adaptive immunity, such as clonal expansion of lymphoid cells. This absence of antagonism indicates immunosuppression by the parasite, which may mitigate virulence and thereby facilitate host-parasite coadaptation. The identified cell-type specific markers provide an important reference and will help to understand the evolutionary forces that shape host immunity in birds.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 동물의 혈액에 감염된 감마리아와 같은 바이러스에 대한 세포와 분자 수준에서의 상호작용을 이해하기 위해 단일 셀 RNA seq을 사용하여 동물의 혈액 샘플을 분석하는 방법을 소개한다. 이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
+      "methods": "이 연구는 고생물의 혈액 샘플을 이용하여 감마리아와 같은 감염을 높은 수준과 낮은 수준으로 감염된 동물의 세포 수준에서의 RNA seq을 수행했다. 이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
+      "quantitative_results": "이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
+      "novelty": "이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다. 이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
+      "limitations": "이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다. 이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
+      "future_research": "후속 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다."
+    }
+  },
+  {
+    "id": "doi:10.1093/gpbjnl/qzag107",
+    "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
+    "topic": "Protein",
+    "date": "2026-11-30",
+    "journal": "",
+    "authors": "Hu Z, He D, Li L, Cao H, Jiang W, Wang S, Meng J, Shen T, Sun S, King I, Li Y.",
+    "doi": "10.1093/gpbjnl/qzag107",
+    "pmid": "43108489",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108489/",
+    "abstract": "Protein design is to generate new protein sequences with specific functions or structures based on the known protein sequences and facilities, which has the potential to revolutionize drug discovery and the biomedical field. In recent years, deep generative models have been applied to resolve critical problems in the protein field, such as protein design and protein sequence prediction with new state-of-the-art. However, the area of protein design has a variety of specifications, such as datasets and evaluation metrics, making it hard to validate and compare performance differences between methods. Therefore, we propose a new benchmark and related evaluation metric to help researchers unify the performance metrics of the technique. In this work, we present our dataset, its construction process, and the new associated evaluation metric. Meanwhile, we conduct a detailed review and classification of existing protein design methods. Finally, we compare the performance of existing representative protein design methods on the benchmarking dataset, which could serve as an unbiased reference for the field. This work would be helpful for future protein design methodology development. All the code and data will be available on https://github.com/chq1155/PRIDE_Benchmark_ProteinDesign.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질 설계 분야의 다양한 요구 사항을 고려하여 새로운 평가 기준을 제안하고, 이를 통해 단백질 설계 방법의 성능을 비교하고 개선할 수 있도록 돕기 위함이다.",
+      "methods": "연구자들은 새로운 데이터셋과 평가 지표를 제시하며, 이를 통해 단백질 설계 방법의 성능을 비교할 수 있는 기준을 마련했다. 이 데이터셋은 단백질 설계와 단백질 시퀀스 예측에 대한 최신 기법을 활용하여 구성되었다. 또한, 이 연구에서는 기존의 단백질 설계 방법을 상세하게 분류하고 평가했다.",
+      "quantitative_results": "연구자들은 새로운 평가 지표를 통해 다양한 단백질 설계 방법의 성능을 비교하고, 이 결과를 공유하여 단백질 설계 분야의 연구자들에게 평가 기준을 제공했다. 이 평가 기준은 단백질 설계 방법의 개선을 위한 향후 연구를 가능하게 한다.",
+      "novelty": "이 연구는 단백질 설계 분야에서 새로운 평가 기준을 제시하고, 이를 통해 단백질 설계 방법의 성능을 비교하고 평가할 수 있는 기반을 마련했다. 이는 기존 연구에서 보지 못한 새로운 측면을 제공한다.",
+      "limitations": "연구자들은 데이터셋의 구성과 평가 지표의 설계에 대한 구체적인 데이터를 제공하지 않았다. 이로 인해, 이 평가 기준이 실제 단백질 설계 작업에서 얼마나 효과적인지에 대한 확인은 불가능하다. 또한, 이 연구는 단백질 설계 방법의 모든 측면을 다루지 않았다.",
+      "future_research": "이 연구는 단백질 설계 방법의 개선을 위한 후속 연구를 제안한다. 이를 통해 새로운 평가 기준을 활용하여 단백질 설계 방법의 성능을 더욱 정확하게 평가하고, 이를 통해 더 나은 단백질 설계 방법을 개발할 수 있을 것이다."
+    }
+  },
+  {
+    "id": "doi:10.64898/2026.11.28.769873",
+    "title": "Dual-Color Fluorescence Cross-Correlation Spectroscopy for Quantifying Cargo Loading and Heterogeneity in Lipid Nanoparticles",
+    "topic": "Nucleic acids",
+    "date": "2026-11-30",
+    "journal": "",
+    "authors": "Goddaer S, Oorlynck L, Vanluchene H, Verdonck J, De Keersmaecker H, Li W, Strubbe F, De Smedt SC, Braeckmans K, Remaut K.",
+    "doi": "10.64898/2026.11.28.769873",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.11.28.769873",
+    "abstract": "Lipid nanoparticles (LNPs) are essential carriers for non-viral nucleic acid delivery, yet quantitative insight into their cargo loading and population heterogeneity remains limited. Standard characterization methods, such as dynamic light scattering, electron microscopy, and RiboGreen assays, fail to non-invasively assess encapsulation efficiency or distinguish between loaded and empty particles in solution. Here, we present a dual color fluorescence cross-correlation spectroscopy (FCCS) approach for ensemble-level quantification of LNP cargo distribution. By fluorescent labeling both lipid and nucleic acid components, FCCS enables co-diffusion analysis to simultaneously determine particle size, nucleic acid loading, and the fraction of loaded versus empty particles within heterogeneous populations. This method was applied across diverse formulations, systematically varying ionizable lipid composition, PEG-lipid content, N/P ratio, and incorporating multiple nucleic acid cargos, including mRNA, siRNA, and plasmid DNA. In mRNA-loaded LNPs, we quantified an average of 2-5 molecules per particle, with empty particle fractions ranging from 20% to 70%. Reducing PEG-lipid content or N/P ratio increased mRNA payload but did not substantially reduce the fraction of empty particles. Extending the analysis to siRNA and pDNA revealed an inverse correlation between cargo size and loading capacity. Notably, siRNA, being smaller cargo, provided greater analytical resolution, revealing more pronounced formulation-dependent effects on the average loading efficiency compared to mRNA. Together, these findings establish FCCS as a robust, precise and scalable tool for quantifying LNP loading and heterogeneity, offering mechanistic insights that guide the rational design of next-generation nucleic acid delivery systems.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 lipid nanoparticle(LNP)의 내부 배송물(코어)의 양과 배송물이 비어있는 상태의 비율을 정량적으로 측정하는 데 초점을 맞추고 있습니다. 이는 전통적인 분석 방법들이 비침입적으로 이러한 정보를 얻을 수 없기 때문에 새로운 접근법이 필요하다는 연구 배경과 목적입니다.",
+      "methods": "연구자들은 lipid과 nucleic acid 두 가지 구성 요소를 모두 플루ores센스로 라벨링하여 dual color fluorescence cross-correlation spectroscopy (FCCS) 방법을 사용하여 LNP의 배송물 분포를 정량적으로 측정하는 방법을 제시했습니다. 이 방법은 다양한 형태의 LNP을 포함하여 다양한 구성 요소를 사용하여 적용되었습니다.",
+      "quantitative_results": "연구자들은 mRNA를 포함한 다양한 배송물의 LNP에서 평균 2-5개의 배송물이 하나의 뉴런에 들어가며 비어있는 뉴런 비율은 20%에서 70% 사이였음을 확인했습니다. PEG- lipids의 양을 줄이거나 N/P 비율을 줄이면 mRNA 배송물의 양이 증가했지만 비어있는 뉴런의 비율은 크게 줄어들지 않았습니다. siRNA와 plasmid DNA로 배송물을 포함한 경우 배송물의 크기에 따라 배송물의 용량이 상대적으로 작아짐을 확인했습니다.",
+      "novelty": "이 연구는 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율을 정량적으로 측정하는 새로운 접근법을 제시하여 기존 연구 대비 차별점입니다. 이 방법은 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율을 정량적으로 측정하는 데 사용할 수 있습니다.",
+      "limitations": "연구자들은 이 연구에서 확인할 수 없는 정보가 있습니다. 예를 들어, 이 연구는 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율을 정량적으로 측정하는 데 사용할 수 있는 방법을 제시했습니다. 그러나 이 연구는 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율이 실제 실험 조건에 따라 어떻게 변할지에 대한 정보를 제공하지 않았습니다.",
+      "future_research": "이 연구는 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율을 정량적으로 측정하는 데 사용할 수 있는 새로운 접근법을 제시했습니다. 그러나 이 연구는 lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율이 실제 실험 조건에 따라 어떻게 변할지에 대한 정보를 제공하지 않았습니다. 따라서, 이 연구의 결과를 더 깊이 이해하고, lipid nanoparticle의 배송물의 양과 비어있는 배송물의 비율이 실제 실험 조건에 따라 어떻게 변할지에 대한 정보를 제공하기 위해 추가 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.1038/s41565-026-02332-9",
+    "title": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection.",
+    "topic": "Drug delivery",
+    "date": "2026-11-30",
+    "journal": "",
+    "authors": "Pan Y, Luan X, Lyon CJ, Wu Z, Li L, Bao D, Fan J, Ning B, Song Y, Hu TY.",
+    "doi": "10.1038/s41565-026-02332-9",
+    "pmid": "43113695",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43113695/",
+    "abstract": "Limited access of antimicrobial therapeutics to intracellular mycobacteria remains a major challenge in the treatment of pulmonary mycobacterial infections. Here we developed a nano-enabled delivery platform that enhances the pulmonary retention, distribution and controlled release of antibiotic-loaded extracellular vesicles (EVs) derived from mycobacteria-stimulated macrophages. The system exploits infection-associated reactive oxygen species to drive nanoparticle motility, reducing premature uptake by alveolar macrophages and promoting redistribution towards infected lung tissue. Near-infrared irradiation subsequently triggers EV release, increasing bioavailability at sites of infection. The delivered EVs carry both antimicrobial cargo and infection-associated host factors, enabling coordinated antimicrobial and immunomodulatory activity. In mouse models of pulmonary mycobacterial infection, nanoparticle-mediated EV delivery prolonged lung retention, enhanced uptake by interstitial macrophages, reduced mycobacterial burden and lung injury, and provided partial protection against rechallenge. These findings demonstrate that inflammation-responsive nanoparticle propulsion and externally controlled EV release enable the targeted delivery of therapeutic EVs against pulmonary mycobacterial infection.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 폐렴구균 감염에서 항균 약물 접근이 제한된 상황을 해결하기 위해 설계되었습니다. 폐렴구균을 유도하는 막대성 세포에서 생성된 항균 물질을 포함하는 외상성 물질(VES)을 이용한 플랫폼을 개발하여 폐로의 접근성을 향상시키고 제어된 분비를 촉진하는 것이 목표입니다.",
+      "methods": "이 연구에서는 폐렴구균을 유도하는 막대성 세포에서 생성된 외상성 물질(VES)을 이용하여 항균 물질을 포함한 플랫폼을 개발했습니다. 이 플랫폼은 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐렴구균을 유도하는 막대성 세포에서 생성된 외상성 물질(VES)을 이용하여 항균 물질을 포함한 플랫폼을 개발했습니다.",
+      "quantitative_results": "이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다.",
+      "novelty": "이 연구는 폐렴구균을 유도하는 막대성 세포에서 생성된 외상성 물질(VES)을 이용하여 항균 물질을 포함한 플랫폼을 개발하여 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다.",
+      "limitations": "이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다.",
+      "future_research": "이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다."
+    }
+  },
+  {
     "id": "doi:10.64898/2026.11.25.769346",
     "title": "DASTevolve: Evolving executable protein-design programs with large language models",
     "topic": "Protein",
@@ -121,6 +231,20 @@
     "pmcid": "PMC13811305",
     "url": "https://europepmc.org/articles/PMC13811305",
     "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.protis.2026.126192",
+    "title": "Spatial proteomics for protists: Perspectives and opportunities from Protistology-UK Autumn meeting 2026.",
+    "topic": "Protein",
+    "date": "2026-11-27",
+    "journal": "",
+    "authors": "Foster R, Bird C, Carr M, Dupont A, Esteban GF, Henriquez-Mui F, Montagnes D, Nisbet E, Waller RF.",
+    "doi": "10.1016/j.protis.2026.126192",
+    "pmid": "43110664",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43110664/",
+    "abstract": "Subcellular spatial proteomics investigates the localisations and associations of proteins within the cell, offering insights into cellular organisation, protein function and biochemical processes. Spatial proteomic approaches are increasingly being applied in protistology to investigate diverse cellular architectures, specialised organelles and symbiotic associations. The Protistology-UK Autumn Meeting 2026, held on the 3-4th September at the Natural History Museum, London, brought together researchers from across the protistology community to attend a dedicated workshop that explored the emerging application of spatial proteomics to protist research. Here, we synthesise examples from the emerging literature on spatial proteomics in protists and highlight current research directions. We also report on the meeting and the outcomes of the workshop, indicating potential applications, challenges and future opportunities for spatial proteomics in protistology. We discuss how these approaches could extend spatially resolved proteomic analyses beyond established model and parasitic protists to address questions in protist cell biology, evolution and ecology.",
     "summary": "초록 기반 요약"
   },
   {
@@ -254,6 +378,20 @@
       "limitations": "논문에서는 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술인 AFM을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 제시합니다. 그러나, 논문에서는 이러한 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 제시합니다. 그러나, 논문에서는 이러한 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 제시합니다. 논문에서는 이러한 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 제시합니다. 그러나, 논문에서는 이러한 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 제시합니다.",
       "future_research": "후속 연구는 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술인 AFM을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 연구하는 것에 초점을 맞추고 있습니다. 또한, 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 연구하는 것에 초점을 맞추고 있습니다. 또한, 기계적 장애를 수정하고, 면역세포의 기계적 속성을 측정하는 기술을 활용하여 암 세포의 기계적 손상을 줄이고, 암 치료 효과를 향상시키는 방법을 연구하는 것에 초점을 맞추고 있습니다."
     }
+  },
+  {
+    "id": "doi:10.2174/01221173856529261112074330",
+    "title": "Machine Learning for Drug-Delivery Nanomaterials: Data, Design, and Validation.",
+    "topic": "Drug delivery",
+    "date": "2026-11-24",
+    "journal": "",
+    "authors": "Brimo N, Serdaroglu DÇ.",
+    "doi": "10.2174/01221173856529261112074330",
+    "pmid": "43114101",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114101/",
+    "abstract": "Artificial Intelligence (AI) can accelerate the design of nanomaterials for drug delivery, provided that models account for the assembled formulation, its manufacturing history, and the biological conditions in which performance is measured. In this critical narrative Review, we examine this requirement across lipid nanoparticles, polymeric and inorganic carriers, and electrospun drugdelivery fibers. Molecular repositories are distinguished from datasets describing formulations, characterization, biological responses, and pharmacokinetics, and classical, graph, transformer, and generative models are assessed in relation to their experimental evidence. Recent advances include multicomponent formulation transformers, repositories containing thousands of lipid nanoparticle records, and models of nanofiber drug release. However, repeated measurements, shared chemical building blocks, and laboratory effects can inflate apparent generalization. Practical requirements for formulation- aware descriptors, minimum experimental metadata, grouped evaluation, external and prospective validation, uncertainty calibration, and constrained multi-objective optimization are discussed. Pharmacological applications are then considered through the distinct endpoints of assembly, loading, release, cellular delivery, protein-corona formation, biodistribution, and safety. Clinical nanomedicine examples define relevant therapeutic requirements but do not establish the clinical efficacy of AI-designed carriers. Realizing reproducible pharmaceutical benefit requires an experimentally accountable design process that connects predictive performance with interoperable data, uncertaintyaware selection and independent testing.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13786015",
