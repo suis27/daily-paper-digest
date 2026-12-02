@@ -1,5 +1,27 @@
 [
   {
+    "id": "doi:10.1093/intimm/dxag061",
+    "title": "Immuno-inflammatory dynamics in human aging.",
+    "topic": "Immunity",
+    "date": "2026-12-02",
+    "journal": "",
+    "authors": "Larbi A.",
+    "doi": "10.1093/intimm/dxag061",
+    "pmid": "43121231",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121231/",
+    "abstract": "The immune system comprises a highly coordinated network of cellular and soluble components that function together as an integrated orchestra. Its primary role is to protect the host against external threats, such as pathogens, while also ensuring immunosurveillance of abnormal physiological processes, including uncontrolled cell proliferation as observed in cancer. A central feature of the immune response is inflammation, which regulates both the nature and duration of immune activation. To prevent excessive tissue damage and restore homeostasis, multiple regulatory mechanisms govern the resolution of inflammation and the establishment of immunological memory, thereby supporting effective responses to future challenges. Throughout life, the immune system is continuously shaped by environmental exposures, infections, and other immunological challenges. With advancing age, however, its capacity to cope with persistent antigenic stimulation, neoplastic processes, and the regulation of inflammatory responses may become compromised. In this review, the age-related adaptations of key immune cell populations and inflammation are covered. How changes in immune-inflammatory dynamics across the lifespan may influence prophylactic and therapeutic responses are discussed.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화를 조망하고, 이러한 변화가 예방 및 치료 대응에 미치는 영향을 분석한다. 특히, 인간老年의 면역계가 지속적인 항원 반응, 난소성 과정, 염증 반응의 조절에 대한 능력이 저하되는 현상을 다룬다.",
+      "methods": "이 논문은 면역계와 염증 반응의 동적인 변화를 분석하기 위해 인간老年의 면역계와 염증 반응에 대한 연구를 수행했다. 이는 환경적 요인, 감염, 그리고 다른 면역학적 도전에 의해 인간老年의 면역계가 계속 변화된다는 것을 중심으로 한다.",
+      "quantitative_results": "이 논문에서는 인간老年의 면역계와 염증 반응의 동적인 변화를 다루며, 이러한 변화가 예방 및 치료 대응에 미치는 영향을 논의한다. 그러나 이 논문에서는 보고된 수치와 대조군 비교는 제공되지 않았다.",
+      "novelty": "이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화를 다루며, 이는 기존 연구에서 보고되지 않은 새로운 측면을 제공한다. 이는 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 새로운 이해를 제공한다.",
+      "limitations": "이 논문에서는 인간老年의 면역계와 염증 반응의 동적인 변화에 대한 보다 깊은 이해를 위해 추가 연구가 필요하다는 한계를 명시했다. 이는 보고된 수치와 대조군 비교가 제공되지 않았기 때문이다. 또한, 이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 추론을 제공한다.",
+      "future_research": "이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 추가 연구를 제안한다. 이는 인간老年의 면역계와 염증 반응의 동적인 변화에 대한 더 깊은 이해를 위해 추가 연구가 필요하다는 것을 명시한다."
+    }
+  },
+  {
     "id": "doi:10.1002/pro.70882",
     "title": "Designed multiple sequence alignments guide AlphaFold for improved modeling of loop-mediated protein-protein interactions.",
     "topic": "Protein",
@@ -42,6 +64,136 @@
       "limitations": "이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다. 이 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다.",
       "future_research": "후속 연구는 감마리아와 동물의 감염 수준과 동물의 면역 반응 사이의 상호작용을 이해하는데 도움이 될 것이다."
     }
+  },
+  {
+    "id": "doi:10.64898/2026.11.30.770255",
+    "title": "Immunogenicity-aware profiling and redesign of de novo protein binders",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Zeng B, Tang P, Kim D, Choi JW, Pan X, Hong JH, Liu L, Liu R.",
+    "doi": "10.64898/2026.11.30.770255",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.11.30.770255",
+    "abstract": "Generative protein design workflows have transformed binder discovery, yet immunogenicity of designed binders is rarely treated as a design objective. HLA presentation, self-similarity, and population coverage have never been simultaneously addressed for these binders. Here, we present a population-aware framework that quantifies and reduces predicted HLA class I immunogenicity in de novo binders. The framework integrates population-specific HLA presentation prediction, self-tolerance adjustment, and deimmunization of high-risk peptide hotspots. Across 345 binders from three generative workflows against 23 targets, predicted immunogenicity varies more between design models than between reference populations. RFdiffusion/ProteinMPNN binders carry the most self-similar peptides and are the most immunogenic, largely through motifs matching A*02:01, whose P2 and P9 anchors lie on the same hydrophobic face of an amphipathic α-helix, linking a motif favored by generative design to immunogenicity risk. One to three targeted substitutions in highly immunogenic PD-L1 binders reduce predicted immunogenicity scores by 39.6% for a binding-energy penalty of 1.03 kcal/mol. In human PBMC co-culture, a deimmunized PD-L1 binder reduced T-cell activation by 3.2 folds relative to its wild-type while preserving binding-dependent cytotoxic activity. HLA-I immunogenicity is therefore an actionable design objective for generative protein engineering.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 신생 단백질 설계 워크플로를 통해 생성된 단백질 결합체의 면역성 문제를 해결하고자 합니다. 이는 이미지 및 동물 실험을 통해 면역성 문제를 해결하는 것과는 달리, 인터넷에 공개되지 않은 데이터를 활용하여 면역성 문제를 예측하고 이를 줄이는 새로운 접근법을 제시합니다.",
+      "methods": "논문에서는 세 가지 생성 워크플로를 사용하여 23 개의 타겟에 대한 345 개의 결합체를 생성했습니다. 이 결합체들은 HLA 클래스 I 면역성 예측, 자기 허용성 조정, 고위험 피ptide 냉각을 통합하여 면역성 문제를 줄이도록 설계되었습니다. 이 방법은 결합체의 면역성 문제를 예측하고 이를 줄이는 데 사용되었습니다.",
+      "quantitative_results": "논문에서는 345 개의 결합체 중에서 RFdiffusion/ProteinMPNN 결합체가 가장 자기 유사한 피ptide을 가지고 있으며, 이 결합체들은 가장 면역성 문제를 가지고 있습니다. 이는 A*02:01 면역체의 P2 및 P9 부위가 아민페탈리카이드 알파 헤lix의 한쪽 수분성 면을 공유한다는 점에서 설명됩니다. 또한, 면역성 문제를 해결하기 위해 결합체의 1~3 개의 타겟 교정이 예측된 면역성 점수를 39.6% 감소시키며, 이는 1.03 kcal/mol의 결합 에너지 부과를 필요로 합니다.",
+      "novelty": "이 논문은 인터넷에 공개되지 않은 데이터를 활용하여 면역성 문제를 예측하고 이를 줄이는 새로운 접근법을 제시합니다. 이는 기존 연구에서 확인할 수 없는 정보를 활용한 것입니다.",
+      "limitations": "논문에서는 한계를 명시하지 않았습니다. 그러나, 이 연구는 인터넷에 공개되지 않은 데이터를 활용하여 면역성 문제를 예측하고 이를 줄이는 새로운 접근법을 제시합니다. 이 접근법은 아직 실험적 단계이며, 더 많은 연구가 필요합니다.",
+      "future_research": "이 연구는 후속 연구를 제안합니다. 이는 인터넷에 공개되지 않은 데이터를 활용하여 면역성 문제를 예측하고 이를 줄이는 새로운 접근법을 더 연구하고 개선하는 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1038/s44385-026-00118-1",
+    "title": "Virus-like particles for nucleic acid delivery: a goal-directed design framework.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Luo S, Chen W, Zhou Z, Tian T, Sun X.",
+    "doi": "10.1038/s44385-026-00118-1",
+    "pmid": "43120037",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120037/",
+    "abstract": "Nucleic acid delivery remains the central bottleneck for clinical translation. This review establishes a unified goal‑directed VLP design framework built on functional decoupling and a 2 × 2 immunogenicity-release kinetics matrix spanning vaccines, gene editing, protein replacement and RNA therapeutics. It provides a systematic paradigm to move VLP development beyond empirical optimization toward predictable engineering for next‑generation nucleic acid medicines.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질 유사 입자(Virus-like particles, VLP)를 이용한 유전자 물질 전달에 대한 목표 지향형 디자인 프레임워크를 제시하고 있습니다. 이를 통해 VLP 개발이 경험적 최적화 단계에서 예측 가능한 공학으로 이동할 수 있도록 합니다. 이는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 새로운 약물 발굴을 위한 미래의 유전자 물질 의약품 개발을 위한 지침을 제공합니다.",
+      "methods": "이 연구는 유전자 물질 전달의 중추적인 장애물이 되는 문제를 해결하기 위해 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이를 위해 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이 프레임워크는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다.",
+      "quantitative_results": "이 논문에서는 VLP 디자인 프레임워크를 통해 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이 프레임워크는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다.",
+      "novelty": "이 논문은 기존 연구 대비 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다.",
+      "limitations": "이 논문에서는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다. 이는 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 제시합니다.",
+      "future_research": "후속 연구에서는 이 프레임워크를 통해 유전공학, 프로테인 대체, RNA 치료제 등 다양한 분야에서의 VLP 디자인 프레임워크를 적용하여 유전자 물질 의약품의 개발을 위한 새로운 접근법을 제시하고 싶습니다."
+    }
+  },
+  {
+    "id": "doi:10.1021/acs.langmuir.6c05015",
+    "title": "Mixing Order Modulates Particle-Level Nucleic Acid Partitioning and Subsequent Cargo-Dependent Structural Remodeling in Lipid Nanoparticles.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Ueda K, Sakagawa Y, Tsuneyama S, Fujimoto T, Nakafukasako M, Hosogi N, Kihara S, Higashi K, Moribe K.",
+    "doi": "10.1021/acs.langmuir.6c05015",
+    "pmid": "43117288",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117288/",
+    "abstract": "RNA-loaded lipid nanoparticles (LNPs) with the same final composition can exhibit substantially different particle-level RNA distributions and internal organization, depending on the preparation process. Here, we investigated how loading history generates this hidden heterogeneity by comparing conventional siRNA coassembly with two postloading routes applied to both siRNA and mRNA: addition of dilute RNA to concentrated empty LNPs and, conversely, addition of dilute empty LNPs to concentrated RNA. Quantitative cryo-TEM, dual-fluorescence nanoflow cytometry (NanoFCM), and solution-state 1H NMR spectroscopy were combined to characterize particle morphology, particle-level RNA association, and ionizable-lipid environments. Addition of dilute RNA to concentrated empty LNPs produced a narrow particle-level RNA-loading distribution comparable to that obtained by conventional coassembly, together with low fractions of RNA-poor particles for both siRNA and mRNA. In contrast, reversing the addition order broadened the RNA loading distributions and increased the fractions of RNA-poor particles. This heterogeneity was not evident from bulk measurements of the siRNA formulations, all of which showed encapsulation efficiencies above 90%, whereas the reverse-order mRNA formulation exhibited an encapsulation efficiency of 63.1%. Cryo-TEM revealed that increased siRNA loading was associated with enlarged particles containing multiple internal rings. By contrast, mRNA loading generated granular-core and bleb-forming morphologies with larger blebs and particles containing multiple blebs occurring more frequently after reverse-order mixing. NMR analysis further showed that a larger fraction of the observable ionizable lipid retained empty-LNP-like or weakly RNA-associated environments in the more heterogeneous formulations. At pH 4.0, reverse-order mixing generated predominantly vesicular precursors, together with enlarged, RNA-associated dense-core particles. Observations at pH 6.0, supported by stochastic fusion simulations, indicated that particle fusion redistributed RNA and substantially reduced but did not eliminate this initial imbalance. Subsequent equilibration in PBS at pH 7.4 primarily drove the cargo-dependent morphological relaxation. These results indicate that the initial spatial distribution of RNA during acidic loading leaves a persistent structural memory within the mature LNP population. Mixing order and local RNA concentration therefore represent controllable process variables, while complementary particle- and molecular-level measurements reveal heterogeneity that is not captured by the encapsulation efficiency or mean particle size alone.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "본 연구는 RNA-装载脂质纳米颗粒(LNPs)의 RNA 분포와 내부 조직이 준비 과정에 따라 어떻게 달라지는지 분석하고자 함으로써, RNA-装载脂质纳米颗粒의 구조적 변형과 RNA-装载脂质纳米颗粒의 차별화된 성능을 이해하는데 기여하고자 함을 목표로 한다.",
+      "methods": "본 연구에서는 콜라보레이션 측정법, 콜라보레이션 플로우 측정법, 그리고 1H 콜라보레이션 분석법을 사용하여 RNA-装载脂质纳米颗粒의 구조와 RNA-装载脂质纳米颗粒의 분포를 측정하였다. 또한 pH 4.0과 pH 6.0에서의 RNA-装载脂质纳米颗粒의 분포를 비교하였다.",
+      "quantitative_results": "RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 확인하였다. pH 4.0에서 RNA-装载脂质纳米颗粒의 RNA 분포가 pH 6.0에서 달라짐을 확인하였다. RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 확인하였다.",
+      "novelty": "본 연구는 RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 처음으로 확인하였다. 이는 RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 처음으로 확인하였다.",
+      "limitations": "본 연구는 RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 확인하였다. 그러나 RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 확인하였다. RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 곳에 따라 달라짐을 확인하였다.",
+      "future_research": "RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 이해하기 위해, RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 이해하기 위해, RNA-装载脂质纳米颗粒의 RNA 분포가 RNA-装载脂质纳米颗粒의 준비 과정에 따라 달라짐을 이해하기 위해, 후속 연구를 제안한다."
+    }
+  },
+  {
+    "id": "doi:10.64898/2026.11.30.770040",
+    "title": "Obesity Alters the Immune Response to Estrogen Receptor Blockade and Enhances Sensitivity to PD-1 Immunotherapy in Metastatic Breast Cancer",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "McGuire M, Xiong Y, Williams AE, Adrian K, Arendt LM.",
+    "doi": "10.64898/2026.11.30.770040",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.11.30.770040",
+    "abstract": "Obesity promotes breast cancer progression, metastasis, and resistance to therapy through systemic and local immune dysregulation that impairs effective anti-tumor immunity. Although endocrine therapies are primarily used to target estrogen receptor (ER)-positive tumor cells, estrogen signaling also regulates the function of multiple immune cell populations. We investigated whether obesity alters the immunologic effects of the selective estrogen receptor degrader (SERD) fulvestrant and enhances responsiveness to PD-1 checkpoint blockade. Diet-induced obese and lean mice were implanted with either ERα+ or ERα- mammary tumor cells and treated with vehicle, fulvestrant, anti-PD-1 antibodies, or combination therapy. Tumor growth, pulmonary metastasis, immune cell gene expression, and immune cell populations were evaluated in primary tumors and metastatic lungs. Fulvestrant alone did not reduce primary tumor growth or metastatic burden in either ERα+ or ERα- tumor model. However, obesity significantly altered immune cell transcriptional programs, promoting a common fulvestrant-responsive immune signature enriched for T-cell-associated pathways in both ERα+ and ERα- tumors. Within metastatic lungs, fulvestrant increased PD-1+CD8+ T cells and PD-L1-expressing CD115+ myeloid cells, indicating substantial remodeling of the immune microenvironment despite limited anti-tumor efficacy as a single agent. Combined fulvestrant and PD-1 blockade significantly reduced tumor growth and pulmonary metastasis, with the greatest therapeutic benefit observed in obese mice. Combination therapy was associated with reduced expression of immunosuppressive myeloid-associated genes, including Cd163, Arg1, and Cd84 in the primary tumor immune cell population, as well as decreased abundance of PD-L1+CD115+ cells within metastatic lungs. Together, these findings demonstrate that obesity promotes a fulvestrant-responsive immune state that enhances responsiveness to PD-1 blockade independent of tumor ERα expression. These results identify obesity-associated immune remodeling as a therapeutic vulnerability and provide a rationale for combining endocrine therapy with immune checkpoint inhibition to improve outcomes in obesity-associated breast cancer.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대해 조사하고 있습니다. 이는 비만이 암 치료에 대한 반응성을 향상시키는 새로운 패턴을 발견하는 데 도움이 될 것입니다.",
+      "methods": "비만과 비비만의 암 세포를 가진 마리아나 암 세포를 사용하여 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대해 실험을 수행했습니다. 이 실험은 비만이 비비만에 비해 어떻게 항암 치료에 더 잘 반응하는지에 대한 정보를 제공합니다.",
+      "quantitative_results": "비만은 에스트로겐 수용체 억제제로 인한 항암 치료의 효과를 향상시키는 것으로 나타났습니다. 비만은 에스트로겐 수용체 억제제가 유도하는 공통의 항암 치료에 반응하는 유형의 유전자 발현 패턴을 증가시켰습니다. 비만은 PD-1 체크포인트 차단이 유도하는 항암 치료에 대한 반응성을 향상시키는 것으로 나타났습니다.",
+      "novelty": "이 연구는 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대한 새로운 정보를 제공합니다. 이는 비만이 암 치료에 대한 반응성을 향상시키는 새로운 패턴을 발견하는 데 도움이 될 것입니다.",
+      "limitations": "이 연구는 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대한 정보를 제공합니다. 그러나 비만이 에스트로겐 수용체 억제제가 유도하는 항암 치료에 대한 반응성을 어떻게 변화시키는지에 대한 정보는 제공되지 않았습니다. 또한, 비만이 PD-1 체크포인트 차단이 유도하는 항암 치료에 대한 반응성을 어떻게 변화시키는지에 대한 정보는 제공되지 않았습니다.",
+      "future_research": "이 연구는 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대한 추가 연구를 제안합니다. 비만이 에스트로겐 수용체 억제제와 PD-1 체크포인트 차단에 대한 항암 치료의 반응성을 어떻게 변화시키는지에 대한 더 깊이 있는 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.1016/j.kint.2026.11.029",
+    "title": "Splenic regulatory B cells modulate immune response and prevent kidney fibrosis following acute kidney injury.",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Yamashita Y, Yokota Y, Taguchi K, Okada T, Imasato M, Fujii M, Mitsuishi Y, Mizoguchi A, Fukami K.",
+    "doi": "10.1016/j.kint.2026.11.029",
+    "pmid": "43119204",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119204/",
+    "abstract": "Acute kidney injury (AKI) occurs approximately 20% of hospitalized patients and triggers immune cell activation and persistent inflammation, predisposing the patients to chronic kidney disease (CKD). Regulatory B cells (Bregs), a subset of B lymphocytes with immunomodulatory properties via interleukin-10 (IL-10), have emerged as potential therapeutic targets in immune-mediated conditions. However, spatiotemporal dynamics of Breg development and migration following AKI as well as the therapeutic potential of targeting Bregs remain poorly understood. Here, we combined in vivo trafficking analyses of IL-10-producing Bregs with flow cytometry and immunofluorescence staining, and performed adoptive transfer of splenocytes or B1 containing peritoneal cells and vagus nerve stimulation (VNS) in multiple murine models of AKI. Splenic Bregs expanded 24 hours after ischemic AKI, followed by kidney Breg accumulation with upregulation of IL-10 expression on day seven. A genetic model of Breg expansion attenuated tubular injury and proinflammatory immune-cell accumulation following ischemic AKI, whereas splenectomy reduced renal Breg accumulation and worsened tubular injury and fibrosis. Adoptive transfer of splenocytes or B1 containing peritoneal cells inhibited proinflammatory immune cell infiltration and attenuated tubular injury and fibrosis in ischemic as well as aristolochic acid-induced or rhabdomyogenic-induced AKI. VNS promoted splenic Breg expansion and renal recruitment, resulting in reduced inflammation, tubular damage and fibrosis. Our findings support Bregs-targeted immunomodulation as a potential strategy to mitigate the transition to CKD across the diverse forms of AKI.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1007/s00401-026-03121-3",
+    "title": "Spontaneous CAA-related inflammation: relevance to Aβ immunotherapy-induced amyloid-related imaging abnormalities.",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Norton EJ, Cro B, van Olst L, Luxford J, Ravi A, Edwards AJ, Priestley F, Guezo F, Highley JR, Kurian KM, Jaunmuktane Z, Fabian M, Walker M, Norman JL, Gibbons C, Cole J, Hughes N, Foster S, Gate D, Nicoll JAR, Boche D.",
+    "doi": "10.1007/s00401-026-03121-3",
+    "pmid": "43117526",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117526/",
+    "abstract": "Cerebral amyloid angiopathy-related inflammation (CAA-ri) is a rare manifestation of CAA characterised by an immune response to vascular amyloid-β (Aβ). Given the clinical, radiological, and pathological similarities, CAA-ri could be proposed as a spontaneous analogue to the Amyloid-Related Imaging Abnormalities (ARIA) observed after Aβ immunotherapy for Alzheimer's disease. 25 CAA-ri and 59 non-inflammatory CAA brain biopsies comprising 43 evacuated intracranial haemorrhage, CAA (ICH+) and 16 for unexplained neurological symptoms, CAA (ICH-) underwent comprehensive neuropathological review, quantification of vascular inflammation and APOE genotyping. CAA-ri was characterised by severe vascular Aβ, more frequent capillary angiopathy (p = 0.005) and vasculopathy (p < 0.001). In CAA-ri, features of Aβ clearance were more frequent (p < 0.001), including macrophages within CAA-related mediolysis, phagocytosed Aβ adjacent to vessels and 'moth-eaten' plaques. Cortical microbleeds were more frequent in CAA-ri than CAA (ICH-) and CAA (ICH+) (p = 0.010, p < 0.001) and subpial superficial siderosis was more common in CAA-ri than CAA (ICH+) (p = 0.028). Intramural CD8+ inflammation in CAA-ri affected more vessels than CAA (ICH-) and CAA (ICH+) (p = 0.002, p = 0.006), was more severe per vessel than CAA (ICH-) and CAA (ICH+) (p = 0.042, p = 0.007) and correlated with CD68+ inflammation (p = 0.001). CD68+ macrophage/microglial activity was elevated in both CAA-ri and CAA (ICH+) compared to CAA (ICH-) (p < 0.001, p = 0.03). Inflammation was predominantly leptomeningeal across all CAA groups, including CAA-ri. CAA-ri cases were significantly enriched for APOE ε4 homozygosity compared to non-inflammatory CAA (p = 0.008). CAA-ri is distinguished by severe vascular Aβ, immune-mediated vessel wall damage and a leptomeningeal-predominant, cytotoxic CD8+ T-cell-rich immunopathological signature distinct from non-inflammatory CAA. In CAA-ri, there was evidence of macrophages removing Aβ from blood vessel walls and the brain parenchyma, similar to findings in the few AD cases reported after active and passive Aβ immunotherapy. These findings support CAA-ri as a valuable model to further study the immune-vascular interactions triggered by Aβ clearance following Aβ immunotherapy.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.lfs.2026.124821",
+    "title": "Stimuli-responsive controlled-release platforms for precision-oriented therapy of rheumatoid arthritis, inflammatory bowel disease, and diabetes mellitus.",
+    "topic": "Drug delivery",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Sarhan OM, Gebril MI.",
+    "doi": "10.1016/j.lfs.2026.124821",
+    "pmid": "43119321",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43119321/",
+    "abstract": "Stimuli-responsive controlled-release systems are being explored for enhancing the spatiotemporal precision of therapy for chronic inflammatory, autoimmune, and metabolic diseases. This review critically discusses emerging delivery systems for rheumatoid arthritis, inflammatory bowel disease, and diabetes mellitus, with a focus on disease-related triggers, carrier architecture, targeting strategies, release kinetics, and translational readiness. The authors discuss pH-, reactive oxygen species (ROS)-, enzyme-, redox- and glucose-responsive systems within the framework of the biological microenvironments present in inflamed synovium, intestinal mucosa and diabetic tissues. Polymeric nanoparticles, liposomes, micelles, extracellular vesicles, hydrogels, oral colon-targeted systems, and glucose-responsive materials based on glucose oxidase and phenylboronic acid chemistry are given special attention. In addition to providing an overview of reported platforms, the review critically discusses limitations potentially impeding clinical translation, such as heterogeneity of disease-associated stimuli, interpatient variability, premature or off-target activation, differences between in vitro and in vivo responsiveness, unpredictable release kinetics, protein-corona formation, manufacturing complexity, long-term safety, and regulatory challenges associated with multifunctional nanocarriers. The clinical status of representative nanomedicine platforms is considered to distinguish between established nanomedicine technologies and experimental stimuli-responsive systems, which are mostly in a pre-clinical status. We also discuss new opportunities such as multi-stimuli responsiveness, closed-loop drug delivery, theranostics, artificial intelligence-assisted formulation development, and biomarker-guided personalized delivery. By examining RA, IBD, and DM within a shared comparative framework, this review links disease-associated trigger biology and carrier design with release predictability, translational readiness, and biomarker-guided platform selection, emphasizing the distinction between experimental responsiveness and demonstrated therapeutic precision.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1093/gpbjnl/qzag107",
@@ -292,6 +444,20 @@
     }
   },
   {
+    "id": "doi:10.7554/elife.111393",
+    "title": "SPEx enables compartment-resolved proteomics via expansion microscopy-guided microdissection.",
+    "topic": "Protein",
+    "date": "2026-11-26",
+    "journal": "",
+    "authors": "Franziscus CA, Ferrand A, Biehlmaier O, Schmidt A, Spang A.",
+    "doi": "10.7554/elife.111393",
+    "pmid": "43096151",
+    "pmcid": "PMC13811680",
+    "url": "https://europepmc.org/articles/PMC13811680",
+    "abstract": "Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx ( S ubcellular spatial P roteomics coupled to Ex pansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1021/acsami.6c22574",
     "title": "Injectable Hydrogels for Programmable Protein Release.",
     "topic": "Protein",
@@ -472,6 +638,20 @@
       "limitations": "이 연구는 실험 조건, BCNPs의 크기, 전위, 세포 독성, 화학적 기능성 변경에 대한 데이터를 제공하지 않았습니다. 이 연구는 실험 조건, BCNPs의 크기, 전위, 세포 독성, 화학적 기능성 변경에 대한 데이터를 더 수집하여 더 깊이 이해할 수 있습니다.",
       "future_research": "BCNPs의 화학적 기능성을 조절하는 방법에 대한 더 깊이 있는 연구를 진행하여, 약물 전달 플랫폼의 효율성을 개선하고, 다양한 약물의 약물 전달을 가능하게 하기 위한 후속 연구를 제안합니다."
     }
+  },
+  {
+    "id": "doi:10.1016/j.omtn.2026.103163",
+    "title": "Pharmacological potentiation of antisense oligonucleotide-mediated exon skipping beyond the oligonucleotide itself.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-23",
+    "journal": "",
+    "authors": "Anwar S, Yokota T.",
+    "doi": "10.1016/j.omtn.2026.103163",
+    "pmid": "43115851",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115851/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1002/advs.78675",
