@@ -1,5 +1,33 @@
 [
   {
+    "id": "PMC:PMC13824179",
+    "title": "Spatial proteomics defines an immune signature with T-cell colocalization in bone marrow of pediatric aplastic anemia",
+    "topic": "Protein",
+    "date": "2026-12-03",
+    "journal": "",
+    "authors": "Vissers L, Pool E, Koudijs K, Ihlow J, Penter L, Lankester A, van der Burg M, Tjon J, Mohseny A.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13824179",
+    "url": "https://europepmc.org/articles/PMC13824179",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13826004",
+    "title": "Stimuli-responsive mesoporous silica nanoparticle-based drug delivery systems",
+    "topic": "Drug delivery",
+    "date": "2026-12-03",
+    "journal": "",
+    "authors": "Kothawade S, Dhobale S, Padwal V, Pacharne V, Lanke P, Wanjul P, Shitole M.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13826004",
+    "url": "https://europepmc.org/articles/PMC13826004",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1093/intimm/dxag061",
     "title": "Immuno-inflammatory dynamics in human aging.",
     "topic": "Immunity",
@@ -19,6 +47,28 @@
       "novelty": "이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화를 다루며, 이는 기존 연구에서 보고되지 않은 새로운 측면을 제공한다. 이는 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 새로운 이해를 제공한다.",
       "limitations": "이 논문에서는 인간老年의 면역계와 염증 반응의 동적인 변화에 대한 보다 깊은 이해를 위해 추가 연구가 필요하다는 한계를 명시했다. 이는 보고된 수치와 대조군 비교가 제공되지 않았기 때문이다. 또한, 이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 추론을 제공한다.",
       "future_research": "이 논문은 인간老年의 면역계와 염증 반응의 동적인 변화가 예방 및 치료 대응에 어떻게 영향을 미치는지에 대한 추가 연구를 제안한다. 이는 인간老年의 면역계와 염증 반응의 동적인 변화에 대한 더 깊은 이해를 위해 추가 연구가 필요하다는 것을 명시한다."
+    }
+  },
+  {
+    "id": "doi:10.1016/j.ijpharm.2026.127741",
+    "title": "From machine learning-assisted peptide vector identification to pulmonary RNA delivery.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-02",
+    "journal": "",
+    "authors": "Chow MYT, Barr L, Langford B, Goldbaum P, Ma FFT, Lam JKW.",
+    "doi": "10.1016/j.ijpharm.2026.127741",
+    "pmid": "43126263",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43126263/",
+    "abstract": "Pulmonary delivery of RNA therapeutics has huge potential for treating lung diseases by applying RNA at its site of actions. However, aerosolisation poses significant challenges to the stability of both RNA and its delivery vectors. Peptide-based delivery systems offer a promising delivery approach as peptide/RNA complexes are usually sufficiently robust to withstand the stresses associated with aerosolisation. Machine learning (ML) has been extensively investigated for designing RNA delivery systems or peptide therapeutics, but its utilisation for predicting RNA transfection efficiency of peptides remain largely unexplored. This study aimed to develop an ML model capable of predicting RNA transfection of peptides that are compatible with nebulisation. A dataset of 71 peptide sequences with reported siRNA-mediated knockdown efficiencies were curated from the literature for model development. Four supervised classification models, namely logistic regression (LR), random forest (RF), support vector classifier (SVC), and k-nearest neighbours (KNN) were trained. All four models performed comparably, achieving prediction accuracies of 0.785 to 0.856 and precisions of 0.786 to 0.818, whose performance was considered satisfactory given the small size of dataset. In experimental validation, one of the lead peptides identified by the model, KN_UP139, was evaluated for its siRNA transfection in A549 cells. It achieved a knockdown level of 47%, marginally exceeding the knockdown threshold of 45% set in the model training. Notably, KN_UP139 could also mediate mRNA transfection, suggesting that peptide features that are important for siRNA delivery are also relevant to mRNA delivery. More importantly, KN_UP139 could effectively protect mRNA against the physical stresses exerted during nebulisation, with no significant loss of transfection efficiency. The current model represents a proof-of-concept study that demonstrated the feasibility of using ML to identify promising peptide candidates for RNA delivery. With further expansion and refinement of the training dataset, this ML-assisted approach could facilitate discovery of effective peptide vectors by prioritising candidates and reducing reliance on time-consuming empirical screening.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 RNA 치료제를 폐에 직접 전달하는 데 사용되는 peptide vector를 찾아내는 데 사용되는 머신 러닝 모델을 개발하고 검증하는 것을 목표로 합니다. 이는 RNA의 액소라제화 과정에서 RNA와 peptide의 안정성을 향상시키는 peptide-based delivery system의 장점을 활용합니다.",
+      "methods": "이 연구에서는 siRNA를 이용한 knockdown 효율을 보고한 71개의 peptide 시퀀스 데이터셋을 사용하여 머신 러닝 모델을 개발했습니다. 로지스틱 회귀, 랜덤 포레스트, 지지 Vector 분류기, K-최근접 이웃 모델 네 가지를 훈련시켰습니다. 이 모델들은 RNA의 투성성을 예측하는 데 성능이 우수했습니다.",
+      "quantitative_results": "모델은 RNA 투성률을 예측하는 데 성능이 우수했습니다. 예측 정확도는 0.785에서 0.856까지, 정밀도는 0.786에서 0.818까지였습니다. 이는 데이터셋의 크기가 작아 성능이 우수하다는 것을 인정했습니다.",
+      "novelty": "이 연구는 RNA 투성률을 예측하는 머신 러닝 모델을 개발하는 것은 처음이며, 이는 peptide vector를 찾는 데 사용되는 머신 러닝의 새로운 접근 방식을 제시합니다. 이 모델은 peptide가 액소라제화 과정에서 RNA를 투성하는 데 필요한 특성을 가질 수 있음을 보여줍니다.",
+      "limitations": "이 연구에서는 데이터셋이 작아서 모델의 성능이 최적화되지 않았다는 한계가 있습니다. 또한, 이 연구는 실험적 검증이 이루어지지 않았기 때문에, 모델이 실제 액소라제화 과정에서의 성능을 예측하는지에 대한 확인은 불가능합니다.",
+      "future_research": "이 연구는 머신 러닝을 사용하여 peptide vector를 찾는 데 사용되는 새로운 접근 방식을 제시했습니다. 이 모델을 더 확장하고 개선하여 더 많은 peptide 시퀀스를 사용하여 peptide vector를 찾는 데 사용되는 머신 러닝의 가능성을 확인할 수 있습니다."
     }
   },
   {
@@ -96,7 +146,7 @@
     "authors": "Luo S, Chen W, Zhou Z, Tian T, Sun X.",
     "doi": "10.1038/s44385-026-00118-1",
     "pmid": "43120037",
-    "pmcid": "",
+    "pmcid": "PMC13824275",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43120037/",
     "abstract": "Nucleic acid delivery remains the central bottleneck for clinical translation. This review establishes a unified goal‑directed VLP design framework built on functional decoupling and a 2 × 2 immunogenicity-release kinetics matrix spanning vaccines, gene editing, protein replacement and RNA therapeutics. It provides a systematic paradigm to move VLP development beyond empirical optimization toward predictable engineering for next‑generation nucleic acid medicines.",
     "summary": "초록 기반 요약",
@@ -164,8 +214,16 @@
     "pmid": "43119204",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43119204/",
-    "abstract": "Acute kidney injury (AKI) occurs approximately 20% of hospitalized patients and triggers immune cell activation and persistent inflammation, predisposing the patients to chronic kidney disease (CKD). Regulatory B cells (Bregs), a subset of B lymphocytes with immunomodulatory properties via interleukin-10 (IL-10), have emerged as potential therapeutic targets in immune-mediated conditions. However, spatiotemporal dynamics of Breg development and migration following AKI as well as the therapeutic potential of targeting Bregs remain poorly understood. Here, we combined in vivo trafficking analyses of IL-10-producing Bregs with flow cytometry and immunofluorescence staining, and performed adoptive transfer of splenocytes or B1 containing peritoneal cells and vagus nerve stimulation (VNS) in multiple murine models of AKI. Splenic Bregs expanded 24 hours after ischemic AKI, followed by kidney Breg accumulation with upregulation of IL-10 expression on day seven. A genetic model of Breg expansion attenuated tubular injury and proinflammatory immune-cell accumulation following ischemic AKI, whereas splenectomy reduced renal Breg accumulation and worsened tubular injury and fibrosis. Adoptive transfer of splenocytes or B1 containing peritoneal cells inhibited proinflammatory immune cell infiltration and attenuated tubular injury and fibrosis in ischemic as well as aristolochic acid-induced or rhabdomyogenic-induced AKI. VNS promoted splenic Breg expansion and renal recruitment, resulting in reduced inflammation, tubular damage and fibrosis. Our findings support Bregs-targeted immunomodulation as a potential strategy to mitigate the transition to CKD across the diverse forms of AKI.",
-    "summary": "초록 기반 요약"
+    "abstract": "Introduction Acute kidney injury (AKI) occurs approximately 20% of hospitalized patients and triggers immune cell activation and persistent inflammation, predisposing the patients to chronic kidney disease (CKD). Regulatory B cells (Bregs), a subset of B lymphocytes with immunomodulatory properties via interleukin-10 (IL-10), have emerged as potential therapeutic targets in immune-mediated conditions. However, spatiotemporal dynamics of Breg development and migration following AKI as well as the therapeutic potential of targeting Bregs remain poorly understood. Methods Here, we combined in vivo trafficking analyses of IL-10-producing Bregs with flow cytometry and immunofluorescence staining, and performed adoptive transfer of splenocytes or B1 containing peritoneal cells and vagus nerve stimulation (VNS) in multiple murine models of AKI. Results Splenic Bregs expanded 24 hours after ischemic AKI, followed by kidney Breg accumulation with upregulation of IL-10 expression on day seven. A genetic model of Breg expansion attenuated tubular injury and proinflammatory immune-cell accumulation following ischemic AKI, whereas splenectomy reduced renal Breg accumulation and worsened tubular injury and fibrosis. Adoptive transfer of splenocytes or B1 containing peritoneal cells inhibited proinflammatory immune cell infiltration and attenuated tubular injury and fibrosis in ischemic as well as aristolochic acid-induced or rhabdomyogenic-induced AKI. VNS promoted splenic Breg expansion and renal recruitment, resulting in reduced inflammation, tubular damage and fibrosis. Conclusions Our findings support Bregs-targeted immunomodulation as a potential strategy to mitigate the transition to CKD across the diverse forms of AKI.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 아크리신 유발성 신장 손상 후 신장에서의 Bregs의 역할을 조사하고, 이를 통해 신장 기능 장애를 예방하는 새로운 치료 전략을 제시하고자 합니다. Bregs는 IL-10을 통해 면역을 조절하는 신경계에서의 B淋巴구의 한 종류입니다. 이 연구는 AKI 유발 모델을 사용하여 Bregs의 발달과 이동 동향을 이해하고, 이를 통해 Bregs를 치료적 목표로 활용하는 전략을 개발하고자 합니다.",
+      "methods": "이 연구는 ischemic AKI 모델을 사용하여 IL-10 생산하는 Bregs의 이동성을 분석하고, Bregs의 발달과 이동성을 조사하기 위해 측정했습니다. 또한, 여러 마우스 모델에서 splenocytes 또는 B1 포함 peritoneal cells의 adoptive transfer와 vagus nerve stimulation (VNS)을 수행했습니다.",
+      "quantitative_results": "이 연구는 ischemic AKI 후 24시간에 Bregs가 splenic으로 확장되었으며, 7일 후에 Bregs가 신장으로 이동하여 IL-10의 발현이 증가했다는 결과를 보고했습니다. Bregs의 발달을 유도하는 유전자 모델은 ischemic AKI 후의 텔루르성 손상과 proinflammatory immune-cell의 증가를 감소시켰으며, splenectomy는 renal Bregs의 증가를 감소시키고, 텔루르성 손상과 fibrosis를 악화시켰습니다. adoptive transfer는 ischemic, aristolochic acid 유발성 또는 rhabdomyogenic 유발성 AKI에서 proinflammatory immune cell의 이동을 억제하고, 텔루르성 손상과 fibrosis를 감소시켰습니다. VNS는 splenic Bregs의 확장을 유도하고 renal에서의 이동을 유도하여 inflammation, 텔루르성 손상 및 fibrosis를 감소시켰습니다.",
+      "novelty": "이 연구는 ischemic AKI 후 Bregs의 발달과 이동 동향을 처음으로 조사하고, 이를 통해 Bregs를 치료적 목표로 활용하는 전략을 제시했습니다. 이는 기존 연구와 비교하여 Bregs의 발달과 이동 동향을 이해하는 데 도움이 될 것입니다.",
+      "limitations": "이 연구는 ischemic AKI 모델을 사용하여 결과를 얻었으며, 이는 다른 유형의 AKI에 대한 확장성을 확인하지 못했습니다. 또한, 이 연구는 Bregs의 발달과 이동 동향을 이해하는 데 도움이 될 수 있지만, 이들의 면역 조절 기능에 대한 더 깊은 이해는 추가 연구가 필요합니다.",
+      "future_research": "후속 연구는 ischemic AKI와 다른 유형의 AKI에서 Bregs의 발달과 이동 동향을 이해하고, 이를 통해 Bregs를 치료적 목표로 활용하는 전략을 확장하고 개선하는 데 사용될 것입니다. 또한, Bregs의 면역 조절 기능에 대한 더 깊은 이해를 위해 추가 연구가 필요합니다."
+    }
   },
   {
     "id": "doi:10.1007/s00401-026-03121-3",
@@ -176,7 +234,7 @@
     "authors": "Norton EJ, Cro B, van Olst L, Luxford J, Ravi A, Edwards AJ, Priestley F, Guezo F, Highley JR, Kurian KM, Jaunmuktane Z, Fabian M, Walker M, Norman JL, Gibbons C, Cole J, Hughes N, Foster S, Gate D, Nicoll JAR, Boche D.",
     "doi": "10.1007/s00401-026-03121-3",
     "pmid": "43117526",
-    "pmcid": "",
+    "pmcid": "PMC13823922",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43117526/",
     "abstract": "Cerebral amyloid angiopathy-related inflammation (CAA-ri) is a rare manifestation of CAA characterised by an immune response to vascular amyloid-β (Aβ). Given the clinical, radiological, and pathological similarities, CAA-ri could be proposed as a spontaneous analogue to the Amyloid-Related Imaging Abnormalities (ARIA) observed after Aβ immunotherapy for Alzheimer's disease. 25 CAA-ri and 59 non-inflammatory CAA brain biopsies comprising 43 evacuated intracranial haemorrhage, CAA (ICH+) and 16 for unexplained neurological symptoms, CAA (ICH-) underwent comprehensive neuropathological review, quantification of vascular inflammation and APOE genotyping. CAA-ri was characterised by severe vascular Aβ, more frequent capillary angiopathy (p = 0.005) and vasculopathy (p < 0.001). In CAA-ri, features of Aβ clearance were more frequent (p < 0.001), including macrophages within CAA-related mediolysis, phagocytosed Aβ adjacent to vessels and 'moth-eaten' plaques. Cortical microbleeds were more frequent in CAA-ri than CAA (ICH-) and CAA (ICH+) (p = 0.010, p < 0.001) and subpial superficial siderosis was more common in CAA-ri than CAA (ICH+) (p = 0.028). Intramural CD8+ inflammation in CAA-ri affected more vessels than CAA (ICH-) and CAA (ICH+) (p = 0.002, p = 0.006), was more severe per vessel than CAA (ICH-) and CAA (ICH+) (p = 0.042, p = 0.007) and correlated with CD68+ inflammation (p = 0.001). CD68+ macrophage/microglial activity was elevated in both CAA-ri and CAA (ICH+) compared to CAA (ICH-) (p < 0.001, p = 0.03). Inflammation was predominantly leptomeningeal across all CAA groups, including CAA-ri. CAA-ri cases were significantly enriched for APOE ε4 homozygosity compared to non-inflammatory CAA (p = 0.008). CAA-ri is distinguished by severe vascular Aβ, immune-mediated vessel wall damage and a leptomeningeal-predominant, cytotoxic CD8+ T-cell-rich immunopathological signature distinct from non-inflammatory CAA. In CAA-ri, there was evidence of macrophages removing Aβ from blood vessel walls and the brain parenchyma, similar to findings in the few AD cases reported after active and passive Aβ immunotherapy. These findings support CAA-ri as a valuable model to further study the immune-vascular interactions triggered by Aβ clearance following Aβ immunotherapy.",
     "summary": "초록 기반 요약"
@@ -193,6 +251,92 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43119321/",
     "abstract": "Stimuli-responsive controlled-release systems are being explored for enhancing the spatiotemporal precision of therapy for chronic inflammatory, autoimmune, and metabolic diseases. This review critically discusses emerging delivery systems for rheumatoid arthritis, inflammatory bowel disease, and diabetes mellitus, with a focus on disease-related triggers, carrier architecture, targeting strategies, release kinetics, and translational readiness. The authors discuss pH-, reactive oxygen species (ROS)-, enzyme-, redox- and glucose-responsive systems within the framework of the biological microenvironments present in inflamed synovium, intestinal mucosa and diabetic tissues. Polymeric nanoparticles, liposomes, micelles, extracellular vesicles, hydrogels, oral colon-targeted systems, and glucose-responsive materials based on glucose oxidase and phenylboronic acid chemistry are given special attention. In addition to providing an overview of reported platforms, the review critically discusses limitations potentially impeding clinical translation, such as heterogeneity of disease-associated stimuli, interpatient variability, premature or off-target activation, differences between in vitro and in vivo responsiveness, unpredictable release kinetics, protein-corona formation, manufacturing complexity, long-term safety, and regulatory challenges associated with multifunctional nanocarriers. The clinical status of representative nanomedicine platforms is considered to distinguish between established nanomedicine technologies and experimental stimuli-responsive systems, which are mostly in a pre-clinical status. We also discuss new opportunities such as multi-stimuli responsiveness, closed-loop drug delivery, theranostics, artificial intelligence-assisted formulation development, and biomarker-guided personalized delivery. By examining RA, IBD, and DM within a shared comparative framework, this review links disease-associated trigger biology and carrier design with release predictability, translational readiness, and biomarker-guided platform selection, emphasizing the distinction between experimental responsiveness and demonstrated therapeutic precision.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 관절염, 궤양성 대장염, 당뇨병 등 지속적인 염증, 자가면역질환 및 미네랄질환에 대한 정밀한 치료를 향상시키기 위한 신호 응답성 제어 분리 플랫폼을 다룹니다. 이 플랫폼은 질병 관련 트리거, 운반자 구조, 표적 전략, 분리 kinetics, 그리고 임상 적용 가능성을 평가합니다.",
+      "methods": "이 연구는 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 포함하여 다양한 플랫폼을 다룹니다. 이 플랫폼은 관절염, 궤양성 대장염, 당뇨병의 염증성 세포막, 혈관, 조직 내 환경에서 작동합니다. 이 연구는 플랫폼의 임상 적용 가능성을 평가하기 위해 다양한 플랫폼을 다룹니다.",
+      "quantitative_results": "이 논문에서는 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다. 이 연구는 플랫폼의 임상 적용 가능성을 평가하기 위해 다양한 플랫폼을 다룹니다.",
+      "novelty": "이 논문은 기존 연구와 비교하여 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다. 이 연구는 플랫폼의 임상 적용 가능성을 평가하기 위해 다양한 플랫폼을 다룹니다.",
+      "limitations": "이 연구는 기존 연구와 비교하여 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다. 이 연구는 기존 연구와 비교하여 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다.",
+      "future_research": "이 논문은 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다. 이 연구는 pH-, ROS-, 효소-, 화학적 반응성- 및 혀미산화물-응답성 플랫폼을 다루며, 이 플랫폼의 임상 적용 가능성을 평가합니다."
+    }
+  },
+  {
+    "id": "PMC:PMC13824668",
+    "title": "Proteomics‐derived organ‐specific ageing in the associations of loneliness and social isolation with incident depression",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Qi X, Cheng S, Liu L, Pan C, Wei W, Gou Y, Cheng B, Zhang F.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13824668",
+    "url": "https://europepmc.org/articles/PMC13824668",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13829267",
+    "title": "P-236. Safety and Pharmacokinetics of AIC468, a Novel Antisense Oligonucleotide Targeting BK-Virus Transcripts, Following Multiple Dosing in Healthy Volunteers",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13829267",
+    "url": "https://europepmc.org/articles/PMC13829267",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13828286",
+    "title": "P-2076. AIC468, a Novel Antisense Oligonucleotide in Clinical Development for the Treatment of BKV in Kidney Transplant Recipients: Evidence of Broad BKV Strain Coverage and a Low Probability of Pre-Existing Drug Resistance",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13828286",
+    "url": "https://europepmc.org/articles/PMC13828286",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.34133/research.1484",
+    "title": "Multilayer Glyco-Immune Barriers to Antitumor Immunity in Solid Tumors.",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "An N, Chang S, Zhao F, Liang X, Ma X, Cai L, Liang L.",
+    "doi": "10.34133/research.1484",
+    "pmid": "43121744",
+    "pmcid": "PMC13820754",
+    "url": "https://europepmc.org/articles/PMC13820754",
+    "abstract": "Tumor-associated glycans shape antitumor immunity, yet glyco-immunology has largely been framed as a collection of inhibitory glycan-lectin checkpoints. We propose that, in solid tumors, aberrant glycosylation forms a spatially organized, multilayer glyco-immune barrier. This barrier comprises a cancer-cell glycocalyx that masks antigenic and signaling surfaces, glycan-lectin circuits that suppress immune activation at the immune synapse and within the local niche, and a glycosylated stromal and extracellular matrix architecture that limits immune-cell access to tumor nests. Dynamically regulated by glycosyltransferases, glycosidases, and sugar-nucleotide metabolism, these layers converge on 5 coupled functional defects: impaired target recognition, defective membrane engagement, inhibitory signaling dominance, restricted infiltration, and ecosystem-level dysfunction. We regard this architecture as a working framework, as most current evidence derives from individual mechanisms examined in specific tumor types or experimental systems. Therapeutic strategies are emerging across each barrier layer, including tumor-targeted surface glycan editing, blockade of glycan-lectin circuits, modulation of glycosylation machinery and glycan-dependent immune regulators, matrix glycan remodeling, and rational combination therapies. We argue that the next step is to move beyond cataloguing additional glycan targets toward identifying the dominant, nonredundant barrier in a given lesion and treatment context. Spatial glycomics, single-cell glycan-lectin mapping, and causal glycan editing may enable selective, barrier-guided immunotherapy and improve patient stratification.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할을 연구하고, 이를 통해 암세포가 면역계로부터 보호받는 방식을 이해하고자 합니다. 이 연구는 암세포가 면역계를 방어하는 방식을 이해하고, 이를 바탕으로 암 치료법 개발에 활용될 수 있는 새로운 전략을 제시합니다.",
+      "methods": "논문에서는 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할을 분석하기 위해 실험적 접근법을 사용했습니다. 이는 암세포가 면역계로부터 보호받는 방식을 이해하는데 도움이 되는 정보를 제공합니다. 그러나 이 연구는 특정 암 유형이나 실험 시스템에서만 확인된 결과를 기반으로 합니다.",
+      "quantitative_results": "논문에서는 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할이 면역계로부터 보호받는 방식에 미치는 영향을 분석했습니다. 이 연구는 암세포가 면역계로부터 보호받는 방식을 이해하는데 도움이 되는 정보를 제공합니다.",
+      "novelty": "이 연구는 기존 연구와는 다른 관점에서 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할을 이해하는데 도움이 되는 새로운 정보를 제공합니다. 이 연구는 암세포가 면역계로부터 보호받는 방식을 이해하는데 도움이 되는 새로운 접근법을 제시합니다.",
+      "limitations": "이 연구는 특정 암 유형이나 실험 시스템에서만 확인된 결과를 기반으로 합니다. 또한, 이 연구는 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할이 면역계로부터 보호받는 방식에 미치는 영향을 이해하는데 도움이 되는 정보를 제공합니다.",
+      "future_research": "이 연구의 결과를 바탕으로, 후속 연구는 암세포의 단백질 표면에서 발견되는 단백질-리시나체의 역할이 면역계로부터 보호받는 방식에 미치는 영향을 이해하는데 도움이 되는 새로운 접근법을 개발하고, 이를 바탕으로 암 치료법 개발에 활용될 수 있는 새로운 전략을 제시하는 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.1093/intimm/dxag040",
+    "title": "Innate immune responses underlying local and systemic adverse reactions to mRNA-lipid nanoparticle vaccines.",
+    "topic": "Drug delivery",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Takano T, Matsumura T, Takahashi Y.",
+    "doi": "10.1093/intimm/dxag040",
+    "pmid": "42500975",
+    "pmcid": "PMC13819881",
+    "url": "https://europepmc.org/articles/PMC13819881",
+    "abstract": "Vaccine reactogenicity refers to the capacity of a vaccine to induce transient local and systemic adverse reactions (ARs). Although these ARs are often attributed to vaccine-induced innate inflammation, accumulating evidence indicates that the inflammatory pathways causing symptoms are not necessarily identical to those required for protective immunity. Messenger RNA (mRNA)-lipid nanoparticle (LNP) vaccines provide a valuable framework for examining this relationship, because both the mRNA cargo and the LNP delivery system can contribute to innate immune activation. Early inflammatory responses following mRNA-LNP vaccination appear to reflect the interplay of multiple signals, including ionizable lipid-driven signaling, mRNA-associated interferon (IFN) responses, endosomal membrane perturbation, and tissue-derived danger signals. These upstream events can be amplified through cytokine networks that promote systemic symptoms. Interleukin-1 (IL-1) has emerged as a major contributor to this process, although IL-6, tumor necrosis factor-alpha, type I IFN, and prostaglandin-related pathways also contribute, depending on the experimental model and context. In this review, we summarize recent evidence linking upstream sensing pathways to local and systemic ARs, and discuss how these pathways intersect with vaccine-induced adaptive immunity. We also consider booster-associated amplification of ARs as an example in which immune memory may reshape innate cytokine responses after repeated vaccination. Understanding these relationships will help delineate the shared and distinct inflammatory circuits underlying ARs and protective immunity. These mechanistic insights may also inform the rational design of low-reactogenic mRNA-LNP formulations that retain sufficient immunogenicity.",
     "summary": "초록 기반 요약"
   },
   {
@@ -272,7 +416,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.11.25.769346",
-    "abstract": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an α-synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits.",
+    "abstract": "Protein engineering often requires improving one property while preserving others across multiple regions or molecular states. An aggregate score can reveal a poor design yet offer little guidance about which decision to revise. We introduce DASTevolve, which represents a design task as two linked abstract syntax trees. The functional tree specifies objectives and state relationships, and its links to the structural tree identify where edits are permitted for each objective. A large language model (LLM), as inspired by the recent works on coding agents, proposes program revisions from evaluation feedback, and a sequence optimizer searches within the compiled constraints. In an α -synuclein binder-design ablation with 2,000 candidate evaluations per method, the best feasible DASTevolve candidate achieved an ESMFold binder-chain confidence score (pLDDT) of 63.1, compared with 52.9 for the strongest of three controls, a single-tree controller. In an enzyme-scaffold redesign comparison with one retained trajectory per condition, four of the first ten accepted proposals under region- and objective-specific feedback revised editing rules or functional mappings. Neither control trajectory showed such revisions over the same window. Additional case studies illustrate how the representation accommodates antibody design, peptide selectivity, and ligand-responsive design. Together, these results show how an LLM can use evaluation feedback to revise an executable protein design program while preserving a traceable link from functional objectives to individual sequence edits. Abstract Figure",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 단백질 설계 프로그램을 대형 언어 모델을 활용해 개선하는 방법을 소개합니다. 이를 통해 단백질의 여러 지역이나 분자 상태에서 한 가지 속성을 개선하면서 다른 속성을 유지하는 것이 가능해집니다.",
@@ -358,7 +502,7 @@
     "authors": "Ding T, Guo Z, Yuan Z, Ma Y, Wu E, Fan L, Guan J, Zhan C.",
     "doi": "10.1002/exp2.70256",
     "pmid": "43107431",
-    "pmcid": "",
+    "pmcid": "PMC13816148",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43107431/",
     "abstract": "Hyperuricemia, a metabolic disorder driven by uric acid imbalance, underlies gouty arthritis and is increasingly linked to renal and cardiovascular complications. While oral uric acid lower drugs and recombinant uricase (rUOX) offer therapeutic options, their efficacy is often limited by insufficient drug response, toxicity, and immunogenicity. Herein, we reported the development of a hepatocyte-targeted ionizable lipid nanoparticle (hepaLNP) for the in vivo delivery of rUOX mRNA, which expressed rUOX to oxidize poorly-soluble uric acid to highly-soluble and non-toxic allantoin for renal excretion, thus reducing serum uric acid levels. Through ionizable lipid synthesis and in vivo screening, hepaLNP demonstrated precise hepatocyte delivery while minimizing off-target uptake by immune cells, thereby reducing unwanted immune responses. In uricase knockout hyperuricemia mice, hepaLNP efficiently lowered serum uric acid levels, protected renal function, and showed minimal side effects. Compared to conventional LNP (formed by SM-102), hepaLNP induced significantly lower antibody titers against the therapeutic protein and the delivery vehicle, supporting improved safety and suitability for repeated administration. Collectively, this study presented a hepatocyte-targeted mRNA delivery system with reduced immunogenicity and favorable safety profiles, offering a potential treatment for refractory hyperuricemia and an adaptable platform for other liver associated diseases.",
     "summary": "초록 기반 요약",
@@ -455,6 +599,34 @@
     "pmcid": "PMC13811680",
     "url": "https://europepmc.org/articles/PMC13811680",
     "abstract": "Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx ( S ubcellular spatial P roteomics coupled to Ex pansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.2147/ijn.s657814",
+    "title": "A Disease-Node Framework for Biomaterials in Systemic Lupus Erythematosus: Targeted Delivery, Immune Reprogramming, Precision Diagnostics, and Tissue Repair.",
+    "topic": "Drug delivery",
+    "date": "2026-11-26",
+    "journal": "",
+    "authors": "Fang X, Liu Y, Zhao K, Liu B.",
+    "doi": "10.2147/ijn.s657814",
+    "pmid": "43121985",
+    "pmcid": "PMC13821093",
+    "url": "https://europepmc.org/articles/PMC13821093",
+    "abstract": "Systemic lupus erythematosus (SLE) requires treatments that control disease while limiting systemic toxicity and preserving immune function. This narrative review links SLE mechanisms to biomaterial design across four applications: drug delivery, immunomodulation and tolerance induction, diagnostics and biosensing, and tissue repair and organ protection. Five disease nodes guide the discussion: impaired apoptotic cell clearance, nucleic acid sensing and type I interferon signaling, autoreactive lymphocytes, immune complex deposition and complement activation, and neutrophil extracellular trap accumulation with oxidative stress. These nodes inform three material-design requirements: targeting and biodistribution, programmable immune outcome, and stimuli-responsiveness and multifunctionality. Most evidence remains preclinical. Two human therapeutic examples illustrate the differing clinical contexts: rapamycin-containing tolerogenic nanoparticles studied for drug immunogenicity outside SLE, and lipid nanoparticle-mediated in vivo CD19 CAR T-cell generation reported in refractory SLE. We distinguish SLE-specific findings from extrapolated evidence and trial registration from demonstrated efficacy. Limited quantitative biodistribution reporting restricts comparisons between platforms. Translation requires stronger mechanistic validation, representative disease models, reproducible manufacturing, and patient stratification, alongside attention to safety, regulation, cost, and access. The framework connects material design with clinical needs while recognizing that these approaches are not yet established interventions for SLE.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13826314",
+    "title": "Search-software choice shapes the discoverable androgen receptor proximal interactome in DIA proteomics",
+    "topic": "Protein",
+    "date": "2026-11-25",
+    "journal": "",
+    "authors": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13826314",
+    "url": "https://europepmc.org/articles/PMC13826314",
+    "abstract": "",
     "summary": "초록 기반 요약"
   },
   {
@@ -560,6 +732,20 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1021/acsnano.6c15014",
+    "title": "Normalized Nucleic Acid Payload in Lipid Nanoparticles: A Perspective on the Harmonization of Published Data.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-24",
+    "journal": "",
+    "authors": "Olsén E, Kirchmair BR, Rädler JO, Leslie SR.",
+    "doi": "10.1021/acsnano.6c15014",
+    "pmid": "43124927",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124927/",
+    "abstract": "Precise and consistent reporting of the nucleic acid payload per lipid nanoparticle (LNP) is important for advancing the understanding and development of nanomedicines. However, the reported number of RNA molecules ranges between ∼1-300 in recent investigations. To evaluate the RNA payload across investigations, we introduce and apply a normalized nucleic acid payload metric which accounts for differences in LNP size, nucleotides per RNA and N/P charge ratio. The normalized payload results in a similar value for siRNA- and mRNA-containing LNPs of different LNP sizes, where the average value of 73 ± 17 nucleotides/zeptoliter agrees well with the expected payload density based on molecular packing arguments. The use of normalized payload harmonizes the reported payload, complements existing payload metrics and enables comparison across samples and measurement techniques at both the single-particle and ensemble-average level.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13786015",
     "title": "Engineering endolysins as antibacterial biologics: protein engineering design strategies and trade-offs",
     "topic": "Protein",
@@ -648,7 +834,7 @@
     "authors": "Anwar S, Yokota T.",
     "doi": "10.1016/j.omtn.2026.103163",
     "pmid": "43115851",
-    "pmcid": "",
+    "pmcid": "PMC13817778",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43115851/",
     "abstract": "",
     "summary": "초록 기반 요약"
@@ -1100,7 +1286,7 @@
     "authors": "Yin X, Zhang F, Li X, Qiao B, Chen X, Li Q, Li Y, Xing H, Yuan J, Li J, Shen Z, Song Y, Yang Z, Wu Y.",
     "doi": "10.2147/copd.s643714",
     "pmid": "43069869",
-    "pmcid": "",
+    "pmcid": "PMC13789339",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43069869/",
     "abstract": "Objective T-cell immune dysregulation contributes to persistent inflammation, tissue injury, and COPD progression, but research on T-cell dysfunction and adaptive immune remodeling remains insufficiently characterized. This study mapped publication trends, collaboration networks, the knowledge base, and emerging topics from 2006 to 2026. Methods Publications from January 1, 2006, to May 31, 2026, were retrieved from the Web of Science Core Collection (WoSCC) and Scopus. Data for 2026 include publications through May 31 only and do not represent a complete calendar year. The search combined COPD-related terms, T-cell and major subset terms, and terms related to immune dysregulation or adaptive immune remodeling. After merging, deduplication, and manual screening, 327 articles and reviews were included. Bibliometric analyses and visualizations were performed using VOSviewer, CiteSpace, R, and Microsoft Excel. Results COPD-related T-cell immunity research expanded, with annual publications increasing from 4 in 2006 to 31 in 2025 and a more pronounced increase observed during 2023-2025. China, the United States, and the United Kingdom were the leading contributors. The University of São Paulo had the highest output, while Shanghai Jiao Tong University and Ningxia Medical University were prominent in institutional collaboration. Principal journals were Frontiers in Immunology, International Journal of Chronic Obstructive Pulmonary Disease, and Respiratory Research. Influential references formed a knowledge base centered on chronic inflammation, impaired immune homeostasis, airway epithelial dysfunction, and innate immune activation. Core keyword themes included inflammation, T cells, smoking, and immune response; recent directions included T-cell subset imbalance, Th17/Treg dysregulation, oxidative stress, cellular senescence, and T-cell exhaustion. Conclusion Within the retrieved literature, keyword analyses identified research attention to T-cell subset imbalance, oxidative stress, senescence, and exhaustion. These patterns are influenced by the predefined search terms and database coverage and may guide further investigation of T-cell dysfunction in COPD. Keywords chronic obstructive pulmonary disease; T cell; adaptive immunity; immune dysregulation; immune remodeling; bibliometrics; CiteSpace; VOSviewer.",
     "summary": "초록 기반 요약",
@@ -1112,6 +1298,20 @@
       "limitations": "이 연구는 정확한 논문 수와 논문의 출판 시점을 확인할 수 없다. 또한, 이 연구는 논문의 내용을 정확히 파악할 수 없다. 이러한 한계는 이 연구의 결과를 더 정확하게 이해하기 위해 추가 연구가 필요하다는 것을 시사한다.",
       "future_research": "이 연구는 COPD와 관련된 T세포 면역 연구의 주요 기관과 학술지에 대한 정보를 제공하였으므로, 이에 대한 추가 연구를 제안한다. 또한, COPD와 관련된 T세포 면역 연구의 주요 주제와 최근의 연구 동향에 대한 추가 연구를 제안한다."
     }
+  },
+  {
+    "id": "doi:10.1021/acssynbio.6c00446",
+    "title": "Accelerating Iterative Data-Driven Hotspot Protein Engineering Using Annealed Oligos and Cell-Free Expression.",
+    "topic": "Protein",
+    "date": "2026-11-18",
+    "journal": "",
+    "authors": "Godin R, Hejazi S, Lange B, Aldamak B, Reuel NF.",
+    "doi": "10.1021/acssynbio.6c00446",
+    "pmid": "43124357",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124357/",
+    "abstract": "Protein engineering increasingly leverages data-driven strategies to navigate complex fitness landscapes, but conventional high-throughput screening workflows mainly capture sequence-function data for only high-performing variants, producing limited datasets for learning. Recent approaches retaining full sequence-function information frequently rely on laborious cell-based cloning and expression or broad sequencing, which slows iterative design. This problem has been partly addressed through the rapid cell-free assembly and expression of predefined variants from gene fragments. However, gene fragments present limitations for hotspot engineering, where their size can prevent closely spaced mutations from being independently swapped, and the limited quantities typically supplied do not readily support multiple screening rounds. We extend this approach to hotspot engineering using short (∼20-40 bp) annealed oligo fragments to rapidly screen predefined variants in 100% increase in fitness.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.21203/rs.3.rs-11750300/v1",
@@ -1276,7 +1476,7 @@
     "authors": "Li M, Song Y, Feng N, Dong Y, Huang T.",
     "doi": "10.2147/ijn.s652520",
     "pmid": "43068073",
-    "pmcid": "",
+    "pmcid": "PMC13788741",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43068073/",
     "abstract": "Targeted drug delivery aims to enhance therapeutic efficacy while minimizing systemic toxicity, yet its clinical translation remains limited by the unpredictable in vivo behaviour of nanocarriers. Although a broad range of nanocarrier platforms-including lipid-, polymer-, protein-, inorganic- and biomimetic-based systems-can improve drug solubility, pharmacokinetics, lesion-site accumulation and controlled release, their performance is frequently constrained by heterogeneous disease biology, insufficient tissue penetration, premature clearance, immune recognition and manufacturing variability. Artificial intelligence (AI) is emerging as a powerful strategy to address these multidimensional challenges. Machine learning, deep learning and computational modelling can support prediction of formulation-property relationships, release kinetics, nano- bio interactions, pharmacokinetics, biodistribution, toxicity and patient-specific therapeutic responses. In this Review, we propose an integrated, AI-guided framework that connects rational nanocarrier design, biological-fate prediction, controlled-release engineering and clinical translation within a single development pipeline. We further articulate a \"translation-by-design\" principle and the concept of minimum sufficient complexity, which together distinguish this Review from earlier surveys that address these stages separately. Finally, we examine key translational barriers-including data standardization, model interpretability, scalable manufacturing, safety assessment, regulatory uncertainty and the gap between preclinical efficacy and clinical outcomes-and propose that future targeted nanomedicine should move beyond increasingly complex carrier architectures toward predictive, interpretable and clinically validated AI-integrated development pipelines. Despite these capabilities, most reported models are validated on internal or closely related data; independent external and prospective validation-the evidence required before a prediction can reliably influence formulation, manufacturing or patient-level decisions-remains the principal gap in the field.",
     "summary": "초록 기반 요약",
@@ -1706,6 +1906,20 @@
     }
   },
   {
+    "id": "doi:10.1021/acs.biomac.6c01667",
+    "title": "Folate-Conjugated Quaternized Chitosan and Calcium Alginate Layer-by-Layer Nanoparticles: An Oral Platform for Targeted Gene-Immune Synergistic Therapy of Colorectal Cancer.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-13",
+    "journal": "",
+    "authors": "Lin Y, Xin M, Song Y, Wei Z, Fan L, Zheng Y, Rojsitthisak P, Cheunge O, Hua J, Zhao K, Zhang Y.",
+    "doi": "10.1021/acs.biomac.6c01667",
+    "pmid": "43124387",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124387/",
+    "abstract": "Oral nucleic acid therapy for colorectal cancer is constrained by sequential gastrointestinal barriers and poor tumor accumulation. Herein, a barrier-aware, layer-by-layer oral nanoformulation (AMT@FH/CA NPs) is developed for co-delivery of survivin antisense oligonucleotide (ASO) and manganese ions (Mn2+) to enable combined gene-immune therapy. Core nanoparticles are formed by self-assembly of ASO, tannic acid, and Mn2+, functionalized with folic acid-conjugated quaternized chitosan for mucus penetration and tumor targeting, and then coated with a pH-responsive calcium alginate shell for gastric protection and intestinal release. AMT@FH/CA NPs are stable in gastric conditions and selectively target colonic tumor cells. The released ASO downregulates survivin expression, while Mn2+ serves as an immune adjuvant to activate the STING pathway. In an AOM/DSS colitis-associated colorectal cancer model, oral treatment reduces the tumor burden and enhances systemic immune responses without notable organ toxicity. This multi-functional nanoformulation offers a promising oral platform for nucleic acid-based combination therapy of gastrointestinal malignancies.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13752843",
     "title": "Orthogonal ensemble and single-particle characterisation of antisense oligonucleotide lipid nanoparticles",
     "topic": "Nucleic acids",
@@ -1784,6 +1998,34 @@
       "limitations": "논문에서는 LNP 기반 mRNA 전달 시스템의 한계를 명시하며, 조직 특이성, 면역성 및 제조 과정 등에 대한 지속적인 연구가 필요하다는 점을 강조했습니다. 그러나 논문에서는 이 한계가 어떻게 해결될 수 있는지에 대한 구체적인 추론은 제공하지 않았습니다.",
       "future_research": "논문은 LNP 기반 mRNA 전달 시스템의 개선을 위한 후속 연구를 제안하며, lipid 엔지니어링과 개인화 의학을 활용하여 이 한계를 해결할 수 있는 방법을 제시했습니다. 이 시스템이 개인화된 암 치료에 대한 가능성을 더욱 확장할 수 있는 방법을 연구해야 합니다."
     }
+  },
+  {
+    "id": "PMC:PMC13828532",
+    "title": "Proteomics and Risk of Incident Ischemic Stroke: Meta-Analysis of the ARIC study and CHS",
+    "topic": "Protein",
+    "date": "2026-11-12",
+    "journal": "",
+    "authors": "Wang W, Wu Y, Kalani R, Ye T, Bartz T, Zhang M, Pankow J, Lakshminarayan K, Alonso A, Lutsey P, Ballantyne C, Matsushita K, Johansen M, Gottesman R, Coresh J, Pan W, Walker K, Heckbert S, Psaty B, Sitlani C, Brody J, Finkel N, Gudmundsdottir V, Gudnason V, Longstreth W, Chen L, Floyd J.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13828532",
+    "url": "https://europepmc.org/articles/PMC13828532",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1021/acs.jproteome.6c00641",
+    "title": "Wastewater Proteomics for One Health Surveillance: Progress, Challenges, and Opportunities.",
+    "topic": "Protein",
+    "date": "2026-11-12",
+    "journal": "",
+    "authors": "Chao TC, Strauch C, Mahani A, Leslie M, Thompson A, Hansmeier N.",
+    "doi": "10.1021/acs.jproteome.6c00641",
+    "pmid": "43124807",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124807/",
+    "abstract": "Wastewater-based surveillance enables population-level monitoring of chemical exposures, pathogens, and antimicrobial resistance. Proteomics could extend this framework by providing direct information on biological function through proteins derived from human excreta and microbial communities. Although only a few untargeted wastewater proteomics studies have been reported, they show that characterizing the wastewater proteome is technically feasible and that clinically relevant human proteins are consistently detected despite the complexity of the matrix. In this review, we examine the current state of wastewater proteomics and evaluate its potential for One Health surveillance. We summarize insights on the composition of the wastewater proteome and discuss methodological considerations spanning sampling, protein recovery, mass spectrometry, and bioinformatics, drawing on established practices from wastewater-based surveillance, clinical proteomics, and environmental metaproteomics. We then discuss applications, including biomarker discovery for human disease surveillance, microbial community function and antimicrobial resistance, and outline key challenges and future directions. The available evidence, though still limited, indicates that wastewater proteomics is moving from proof of concept toward methodological optimization and biological validation. Future progress will depend on standardized analytical workflows, longitudinal validation studies, dedicated wastewater protein reference databases, and governance frameworks that develop in parallel with technical advances.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1016/j.neuron.2026.10.013",
@@ -2042,6 +2284,20 @@
     }
   },
   {
+    "id": "doi:10.1021/acs.jproteome.6c00164",
+    "title": "PRO-VET: A Proteomics Software Tool for the Visualization and Evaluation of Bottom-Up Proteomics Experiments to Monitor Overall Variability.",
+    "topic": "Protein",
+    "date": "2026-11-09",
+    "journal": "",
+    "authors": "Smalley DM.",
+    "doi": "10.1021/acs.jproteome.6c00164",
+    "pmid": "43124210",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124210/",
+    "abstract": "Proteomics experiments rely on complex, multistep workflows that include sample solubilization, protein digestion, cysteine reduction and alkylation, peptide separation by reversed-phase nanoliquid chromatography, tandem mass spectrometry, spectral matching, and data processing. Ensuring consistent performance is critical, as variability at any stage can compromise data quality. Although extensive methodologies and software exist to monitor instrument performance, overall workflow evaluation is often limited to coarse metrics such as the total number of proteins, peptides, and/or peptide spectral matches. To address this limitation, the Proteomics Visualization and Evaluation Tool (Pro-VET), a software platform that provides comprehensive metrics for assessing proteomics workflow performance, was developed. Pro-VET is implemented in Python and distributed as a standalone Windows executable. The software enables comparison of a wide range of peptide properties, including hydrophobicity, missed cleavages, amino acid composition, and peptide length. In addition, Pro-VET supports visualization of any of 566 peptide properties derived from the AAindex database. A novel quantitative metric, similarity index, which enables direct comparison of proteomics runs, is also introduced. It compares the peptides detected from the more abundant proteins. Pro-VET outputs both figures and raw data files, facilitating downstream visualization and analysis. The utility of Pro-VET is demonstrated using three representative case studies.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1002/anie.4133117",
     "title": "Evolution-Inspired Multi-Objective Bayesian Optimization for Protein Engineering.",
     "topic": "Protein",
@@ -2160,7 +2416,7 @@
     "authors": "Saha S, Barkó S, Kirtania P, Bhowmik P.",
     "doi": "10.3389/fmicb.2026.1944212",
     "pmid": "43065730",
-    "pmcid": "",
+    "pmcid": "PMC13786015",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43065730/",
     "abstract": "Endolysins, the phage murein hydrolases, are promising alternatives to conventional antibiotics. They are highly target specific, rarely induce resistance and spare commensal microbiota. Synergy between endolysins and certain antibiotics has also been well documented, which further supports their therapeutic potential. However, clinical translation is constrained by protein instability, immunogenicity, limited Gram-negative bactericidal activity and short in vivo half-life. This narrative review examines protein engineering strategies for endolysin development and reconciles conflicting mechanistic observations in the literature. It proposes a trade-off framework and context-dependent design principles for engineering next-generation endolysin-based therapeutics.",
     "summary": "초록 기반 요약",
@@ -2282,7 +2538,7 @@
     "authors": "Rangel-Lopez R, Zarate-Triviño D, Franco-Molina M, Tamez-Guerra RS, Rodriguez-Padilla C.",
     "doi": "10.1016/j.mex.2026.104236",
     "pmid": "43107332",
-    "pmcid": "",
+    "pmcid": "PMC13815730",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43107332/",
     "abstract": "Reliable assessment of nanoparticle-cell interactions is essential for the development of nanomedicine, drug delivery systems, and nanobiomaterials. Current analytical approaches, including electron microscopy, flow cytometry, fluorescence-based assays, and inductively coupled plasma mass spectrometry (ICP-MS), often require specialized instrumentation, expensive reagents, or destructive sample preparation, limiting their accessibility in many laboratories. Here, we describe a simple, rapid, and reproducible label-free UV-Visible spectroscopy method for estimating nanoparticle-cell association by quantifying the fraction of plasmonic metallic nanoparticles remaining in the extracellular medium after incubation with adherent cells. The method monitors changes in surface plasmon resonance (SPR) intensity before and after cellular exposure and can be implemented using either a NanoDrop spectrophotometer or a conventional UV-Vis microplate reader operating between 300 and 800 nm. The methodology was validated using four chemically distinct gold nanoparticle formulations and four adherent cell lines representing different biological models, demonstrating reproducible discrimination of nanoparticle-cell association across multiple experimental conditions. Although the method provides an indirect measure of nanoparticle association rather than intracellular localization, it offers a rapid, cost-effective, and broadly accessible platform for the preliminary screening of metallic nanoparticle-cell interactions in laboratories without access to advanced imaging or elemental analysis instrumentation.",
     "summary": "초록 기반 요약"
