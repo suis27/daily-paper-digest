@@ -337,7 +337,15 @@
     "pmcid": "PMC13819881",
     "url": "https://europepmc.org/articles/PMC13819881",
     "abstract": "Vaccine reactogenicity refers to the capacity of a vaccine to induce transient local and systemic adverse reactions (ARs). Although these ARs are often attributed to vaccine-induced innate inflammation, accumulating evidence indicates that the inflammatory pathways causing symptoms are not necessarily identical to those required for protective immunity. Messenger RNA (mRNA)-lipid nanoparticle (LNP) vaccines provide a valuable framework for examining this relationship, because both the mRNA cargo and the LNP delivery system can contribute to innate immune activation. Early inflammatory responses following mRNA-LNP vaccination appear to reflect the interplay of multiple signals, including ionizable lipid-driven signaling, mRNA-associated interferon (IFN) responses, endosomal membrane perturbation, and tissue-derived danger signals. These upstream events can be amplified through cytokine networks that promote systemic symptoms. Interleukin-1 (IL-1) has emerged as a major contributor to this process, although IL-6, tumor necrosis factor-alpha, type I IFN, and prostaglandin-related pathways also contribute, depending on the experimental model and context. In this review, we summarize recent evidence linking upstream sensing pathways to local and systemic ARs, and discuss how these pathways intersect with vaccine-induced adaptive immunity. We also consider booster-associated amplification of ARs as an example in which immune memory may reshape innate cytokine responses after repeated vaccination. Understanding these relationships will help delineate the shared and distinct inflammatory circuits underlying ARs and protective immunity. These mechanistic insights may also inform the rational design of low-reactogenic mRNA-LNP formulations that retain sufficient immunogenicity.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 mRNA- lipds nanoparticle 백신이 유발하는 지역 및 전신 부작용의 원인을 이해하고, 이러한 부작용과 보호적 면역 반응 사이의 관계를 규명하기 위한 연구입니다. 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다.",
+      "methods": "이 연구에서는 mRNA- lipds nanoparticle 백신을 사용하여 유전자의 신호를 전달하는 방법을 연구하고, 이 백신이 유발하는 부작용의 원인을 분석합니다. 이 연구는 다양한 실험 모델을 사용하여 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
+      "quantitative_results": "이 논문에서는 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
+      "novelty": "이 논문은 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
+      "limitations": "이 논문에서는 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
+      "future_research": "이 논문은 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다."
+    }
   },
   {
     "id": "doi:10.1093/gpbjnl/qzag107",
@@ -372,7 +380,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.11.28.769873",
-    "abstract": "Lipid nanoparticles (LNPs) are essential carriers for non-viral nucleic acid delivery, yet quantitative insight into their cargo loading and population heterogeneity remains limited. Standard characterization methods, such as dynamic light scattering, electron microscopy, and RiboGreen assays, fail to non-invasively assess encapsulation efficiency or distinguish between loaded and empty particles in solution. Here, we present a dual color fluorescence cross-correlation spectroscopy (FCCS) approach for ensemble-level quantification of LNP cargo distribution. By fluorescent labeling both lipid and nucleic acid components, FCCS enables co-diffusion analysis to simultaneously determine particle size, nucleic acid loading, and the fraction of loaded versus empty particles within heterogeneous populations. This method was applied across diverse formulations, systematically varying ionizable lipid composition, PEG-lipid content, N/P ratio, and incorporating multiple nucleic acid cargos, including mRNA, siRNA, and plasmid DNA. In mRNA-loaded LNPs, we quantified an average of 2-5 molecules per particle, with empty particle fractions ranging from 20% to 70%. Reducing PEG-lipid content or N/P ratio increased mRNA payload but did not substantially reduce the fraction of empty particles. Extending the analysis to siRNA and pDNA revealed an inverse correlation between cargo size and loading capacity. Notably, siRNA, being smaller cargo, provided greater analytical resolution, revealing more pronounced formulation-dependent effects on the average loading efficiency compared to mRNA. Together, these findings establish FCCS as a robust, precise and scalable tool for quantifying LNP loading and heterogeneity, offering mechanistic insights that guide the rational design of next-generation nucleic acid delivery systems.",
+    "abstract": "Lipid nanoparticles (LNPs) are essential carriers for non-viral nucleic acid delivery, yet quantitative insight into their cargo loading and population heterogeneity remains limited. Standard characterization methods, such as dynamic light scattering, electron microscopy, and RiboGreen assays, fail to non-invasively assess encapsulation efficiency or distinguish between loaded and empty particles in solution. Here, we present a dual-color fluorescence cross-correlation spectroscopy (FCCS) approach for ensemble-level quantification of LNP cargo distribution. By fluorescent labeling both lipid and nucleic acid components, FCCS enables co-diffusion analysis to simultaneously determine particle size, nucleic acid loading, and the fraction of loaded versus empty particles within heterogeneous populations. This method was applied across diverse formulations, systematically varying ionizable lipid composition, PEG-lipid content, N/P ratio, and incorporating multiple nucleic acid cargos, including mRNA, siRNA, and plasmid DNA. In mRNA-loaded LNPs, we quantified an average of 2–5 molecules per particle, with empty particle fractions ranging from 20% to 70%. Reducing PEG-lipid content or N/P ratio increased mRNA payload but did not substantially reduce the fraction of empty particles. Extending the analysis to siRNA and pDNA revealed an inverse correlation between cargo size and loading capacity. Notably, siRNA, being smaller cargo, provided greater analytical resolution, revealing more pronounced formulation-dependent effects on the average loading efficiency compared to mRNA. Together, these findings establish FCCS as a robust, precise and scalable tool for quantifying LNP loading and heterogeneity, offering mechanistic insights that guide the rational design of next-generation nucleic acid delivery systems.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 연구는 lipid nanoparticle(LNP)의 내부 배송물(코어)의 양과 배송물이 비어있는 상태의 비율을 정량적으로 측정하는 데 초점을 맞추고 있습니다. 이는 전통적인 분석 방법들이 비침입적으로 이러한 정보를 얻을 수 없기 때문에 새로운 접근법이 필요하다는 연구 배경과 목적입니다.",
@@ -541,7 +549,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43110664/",
     "abstract": "Subcellular spatial proteomics investigates the localisations and associations of proteins within the cell, offering insights into cellular organisation, protein function and biochemical processes. Spatial proteomic approaches are increasingly being applied in protistology to investigate diverse cellular architectures, specialised organelles and symbiotic associations. The Protistology-UK Autumn Meeting 2026, held on the 3-4th September at the Natural History Museum, London, brought together researchers from across the protistology community to attend a dedicated workshop that explored the emerging application of spatial proteomics to protist research. Here, we synthesise examples from the emerging literature on spatial proteomics in protists and highlight current research directions. We also report on the meeting and the outcomes of the workshop, indicating potential applications, challenges and future opportunities for spatial proteomics in protistology. We discuss how these approaches could extend spatially resolved proteomic analyses beyond established model and parasitic protists to address questions in protist cell biology, evolution and ecology.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 프로티스학 분야에서 공간적 단백질 분석의 적용 가능성을 탐색하고, 이를 통해 프로티스의 세포 조직, 단백질 기능 및 생화학적 과정에 대한 이해를 높일 수 있는 가능성을 강조한다. 이를 위해 프로티스학-UK 가을 회의 2026에서 발표된 연구를 분석한다.",
+      "methods": "이 연구는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 프로티스학-UK 가을 회의에서 발표된 연구를 분석하고, 이를 통해 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다.",
+      "quantitative_results": "이 논문에서는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다.",
+      "novelty": "이 연구는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다.",
+      "limitations": "이 논문에서는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다.",
+      "future_research": "이 연구는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다."
+    }
   },
   {
     "id": "doi:10.1002/advs.78685",
@@ -599,7 +615,15 @@
     "pmcid": "PMC13811680",
     "url": "https://europepmc.org/articles/PMC13811680",
     "abstract": "Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx ( S ubcellular spatial P roteomics coupled to Ex pansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "SPEx는 세포 내의 다양한 구조물과 구역이 어떻게 상호 작용하며, 이러한 상호 작용이 세포의 상태를 어떻게 평가하고, 새로운 환경에 어떻게 적응하며, 그리고 기능과 균형을 어떻게 유지하는지 이해하는데 도움이 됩니다. 이를 통해 우리는 세포 내의 다양한 구조물에 대한 새로운 구성원을 식별할 수 있습니다.",
+      "methods": "SPEx는 세포를 약 10배 확대한 후, 관심 있는 영역을 레이저로 마이크로 디스리치하고, 이 샘플을 기반으로 마이크로스코프 기반의 프로테오큐마이스틱스를 수행합니다. 이 방법은 세포 내의 다양한 구조물의 공간적 해석을 가능하게 합니다.",
+      "quantitative_results": "Golgi, 세포 nucleus, nucleoli의 프로테오큐마이스틱스를 수행하여 그들의 프로테오큐마이스틱스를 결정했습니다. 또한, 이러한 구조물에 대한 새로운 구성원을 식별했습니다.",
+      "novelty": "기존 연구와 비교하여, SPEx는 비용이 적게 들고 이미 존재하는 기술을 활용하여 세포 내의 다양한 구조물에 대한 공간적 해석을 가능하게 합니다. 이는 더 많은 과학자들이 이 기술을 사용할 수 있도록 합니다.",
+      "limitations": "논문에서는 SPEx의 한계를 명시하지 않았습니다. 그러나, SPEx의 효과를 확인하기 위해 세포를 확대하는 과정에서 세포 내의 구조물이 손상될 수 있다는 한계가 있습니다. 또한, 이 연구는 세포의 특정 구조물에 대한 연구에 초점을 맞추었지만, 세포의 다른 구조물에 대한 연구는 아직 이루어지지 않았습니다.",
+      "future_research": "후속 연구는 SPEx를 다른 세포 구조물에 적용하여 세포 내의 다양한 구조물에 대한 공간적 해석을 확장하는 것을 제안합니다. 또한, 세포 내의 다양한 구조물이 어떻게 상호 작용하며, 세포의 상태와 기능에 어떻게 영향을 미치는지에 대한 연구도 필요합니다."
+    }
   },
   {
     "id": "doi:10.2147/ijn.s657814",
@@ -613,7 +637,15 @@
     "pmcid": "PMC13821093",
     "url": "https://europepmc.org/articles/PMC13821093",
     "abstract": "Systemic lupus erythematosus (SLE) requires treatments that control disease while limiting systemic toxicity and preserving immune function. This narrative review links SLE mechanisms to biomaterial design across four applications: drug delivery, immunomodulation and tolerance induction, diagnostics and biosensing, and tissue repair and organ protection. Five disease nodes guide the discussion: impaired apoptotic cell clearance, nucleic acid sensing and type I interferon signaling, autoreactive lymphocytes, immune complex deposition and complement activation, and neutrophil extracellular trap accumulation with oxidative stress. These nodes inform three material-design requirements: targeting and biodistribution, programmable immune outcome, and stimuli-responsiveness and multifunctionality. Most evidence remains preclinical. Two human therapeutic examples illustrate the differing clinical contexts: rapamycin-containing tolerogenic nanoparticles studied for drug immunogenicity outside SLE, and lipid nanoparticle-mediated in vivo CD19 CAR T-cell generation reported in refractory SLE. We distinguish SLE-specific findings from extrapolated evidence and trial registration from demonstrated efficacy. Limited quantitative biodistribution reporting restricts comparisons between platforms. Translation requires stronger mechanistic validation, representative disease models, reproducible manufacturing, and patient stratification, alongside attention to safety, regulation, cost, and access. The framework connects material design with clinical needs while recognizing that these approaches are not yet established interventions for SLE.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 시스템 스키피에스엘 (SLE) 치료를 위한 단백질, 핵산, 면역학, 약물 전달 분야의 새로운 접근법을 제시합니다. SLE의 병리학적 기전과 치료 방법을 연결하여, 약물 전달, 면역 조절 및 허용성, 진단 및 생체 센싱, 조직 재생 및 기관 보호 등 네 가지 분야에서의 적용을 다룹니다.",
+      "methods": "논문은 SLE의 다섯 가지 병리학적 노드를 기반으로 약물 전달, 면역 조절, 진단 및 생체 센싱, 조직 재생 및 기관 보호 등 네 가지 분야에서의 약물 전달을 위한 물질 설계 요구 사항을 제시합니다. 이 요구 사항은 약물의 타겟팅, 분포, 면역 결과의 프로그래밍, 반응성 및 다목적성을 포함합니다.",
+      "quantitative_results": "논문은 SLE의 병리학적 기전을 설명하고, 두 가지 인간 치료 사례를 통해 SLE에서의 적용 사례를 보여줍니다. 그러나 수치적 분포 보고서가 부족하여 플랫폼 간 비교를 제한합니다.",
+      "novelty": "이 논문은 SLE 치료를 위한 새로운 접근법을 제시하며, SLE 병리학적 기전과 약물 전달을 연결하는 새로운 시스템을 제시합니다. 이 접근법은 아직 실험적 단계이며, 더 강력한 메커니즘 검증, 표본 모델, 재현 가능한 제조, 환자 분류, 안전성, 규제, 비용 및 접근성에 대한 주의가 필요합니다.",
+      "limitations": "논문은 아직 실험적 단계이며, 더 많은 실험적 데이터가 필요합니다. SLE 병리학적 기전과 약물 전달을 연결하는 접근법의 효과를 확인하기 위해서는 더 많은 연구가 필요합니다. 또한, SLE에서의 특정 발견과 그 외의 증거를 구분하는 것이 중요합니다.",
+      "future_research": "후속 연구는 SLE 치료를 위한 새로운 접근법을 검증하고, 더 많은 실험적 데이터를 수집하여 이 접근법이 SLE에서 효과적임을 확인하는 것이 필요합니다. 또한, 이 접근법이 SLE에서의 효과를 확인하기 위해 더 많은 실험적 데이터가 필요합니다."
+    }
   },
   {
     "id": "PMC:PMC13826314",
