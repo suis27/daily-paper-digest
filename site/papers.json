@@ -141,7 +141,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133956/",
     "abstract": "Melanoma remains difficult to treat once it becomes advanced or metastatic, despite the development of targeted therapy and immune-checkpoint blockade. Nanomedicine may improve drug delivery, tumor exposure, and treatment selectivity. This targeted narrative review examines nanoparticle-based strategies for melanoma treatment, emphasizing platform design, therapeutic applications, preclinical evidence, clinical development, and barriers to translation. Representative preclinical studies were selected to illustrate platform diversity, therapeutic functions, and translational limitations rather than to provide an exhaustive survey of the literature. Lipid-based, polymeric, inorganic, biomimetic, and hybrid platforms have been used to deliver conventional drugs, nucleic acids, immunomodulators, and externally activated therapies. Many preclinical studies reported improved tumor control, immune activation, or reduced systemic toxicity, but comparisons were limited by differences in models, routes of administration, doses, controls, and outcome definitions. Of the 14 registered therapeutic trials included, four had posted results, and only two were supported by peer-reviewed publications. Reproducibility was further limited by incomplete nanoparticle characterization, restricted access to underlying data, and insufficient pharmacokinetic and long-term safety evaluation. Progress will require standardized characterization, transparent reporting, disease-relevant models, scalable manufacturing, and trials that compare these formulations with current therapies.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 멜라노마 치료를 위한 나노 플랫폼 설계와 임상 적용에 대한 연구를 분석하고 있습니다. 나노 플랫폼은 전통적인 약물 전달 방법을 개선하여 멜라노마 치료의 효과성을 향상시키는 것으로 예상됩니다.",
+      "methods": "논문은 나노 플랫폼의 설계, 임상 적용, 전임상 연구, 임상 개발, 그리고 임상 적용의 제약에 대해 검토합니다. 다양한 나노 플랫폼(포lip질 기반, 폴리머 기반, 인organic 기반, 생물학적 모의 기반, 그리고 혼합 기반)이 멜라노마 치료에 사용되었습니다.",
+      "quantitative_results": "논문은 전임상 연구에서 암 통제, 면역 활성화, 또는 체내 독소 감소 등이 개선되었다는 보고를 포함합니다. 그러나 모델, 병용법, 용량, 통제, 그리고 결과 정의에 대한 차이 때문에 이러한 결과를 비교하는 것이 제한적입니다.",
+      "novelty": "논문은 다양한 나노 플랫폼을 사용하여 멜라노마 치료에 대한 새로운 접근법을 제시합니다. 그러나 아직까지는 이러한 플랫폼이 임상 적용에 대한 충분한 증거를 제공하지 못했습니다.",
+      "limitations": "논문은 나노 플랫폼의 표준화된 표명, 투명한 보고, 질병 관련 모델, 확장 가능한 제조, 그리고 이러한 플랫폼과 현재 치료법을 비교하는 임상 시험의 필요성을 제기합니다. 그러나 아직까지는 이러한 연구가 완료되지 않았습니다.",
+      "future_research": "후속 연구는 나노 플랫폼의 표준화된 표명, 투명한 보고, 질병 관련 모델, 확장 가능한 제조, 그리고 이러한 플랫폼과 현재 치료법을 비교하는 임상 시험에 대한 연구를 제안합니다."
+    }
   },
   {
     "id": "doi:10.1080/17435889.2026.2770757",
@@ -155,6 +163,28 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133933/",
     "abstract": "Precision nanomedicine aims to address challenges posed by tumor heterogeneity, cancer treatment resistance, and immune suppression. This review critically examines the molecular and microenvironmental mechanisms underlying treatment failure and evaluates how nanotechnology may support individualized cancer therapy. This critical review evaluates the molecular and microenvironmental mechanisms underlying treatment failure and examines how nanotechnology can enable individualized cancer therapy. Relevant literature was identified through structured searches of PubMed, Scopus, Web of Science, and Google Scholar, with emphasis on studies published between 2019 and 2026, while earlier landmark reports were included where necessary. The review focuses on tumor-microenvironmental barriers, drug-efflux mechanisms, cancer stem cells, metabolic and epigenetic plasticity, DNA-repair pathways, apoptosis escape, and immune evasion. Major nanoparticle platforms, including lipid, polymeric, metallic, inorganic, protein-based, biomimetic, and extracellular-vesicle systems, are critically discussed with respect to targeted delivery, stimuli-responsive release, drug-gene co-delivery, and theranostic applications. Particular attention is given to molecular targeting, nanoparticle-mediated modulation of multidrug resistance, and immunoengineering through checkpoint modulation, antigen delivery, innate immune activation, and tumor-associated macrophage reprogramming. Future progress will depend on biomarker-guided patient stratification and rational integration of targeting, resistance modulation, and immunoengineering for more precise and durable cancer therapy.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 암 치료에서 정밀 nanomedicine의 중요성을 강조하고, 암의 병변 다양성, 항암 치료 저항성, 면역 억제 등에 대한 문제를 해결하기 위한 nanotechnology의 잠재력을 평가한다. 이는 암 치료의 개인화를 지원하며, 암 세포와 면역 환경의 장벽, 항 약 배출 메커니즘, 암 원시 세포, 기저 대사 및 epigenetic plasticity, DNA 재생, apoptosis escape, immune evasion 등 다양한 면역 저항성 메커니즘을 포함한다.",
+      "methods": "이 연구는 PubMed, Scopus, Web of Science, Google Scholar 등에서 2019년부터 2026년까지의 관련 연구를 식별하고 분석했다. 이는 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다. 이 연구는 lipid, polymeric, metallic, inorganic, protein-based, biomimetic, extracellular-vesicle 등 다양한 nanoparticle 플랫폼의 특성과 그들의 타겟 전달, 반응형 분리, 약-유전자 동시 전달, theranostic 적용 등에 대해 심층적으로 검토한다.",
+      "quantitative_results": "이 연구는 암 치료에 대한 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다. 이 연구는 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다.",
+      "novelty": "이 연구는 암 치료에 대한 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다. 이 연구는 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다.",
+      "limitations": "이 연구는 암 치료에 대한 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다. 이 연구는 암 치료에 대한 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다.",
+      "future_research": "이 연구는 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다. 이 연구는 정밀 nanomedicine의 잠재력을 강조하며, 암 치료의 병변 다양성, 항 약 배출, 면역 저항성, 면역 피복 등에 대한 이해를 높이기 위해 수행되었다."
+    }
+  },
+  {
+    "id": "doi:10.1093/cvr/cvag278",
+    "title": "Do's and don'ts in proteomics.",
+    "topic": "Protein",
+    "date": "2026-12-03",
+    "journal": "",
+    "authors": "Shliaha PV, Mayr M.",
+    "doi": "10.1093/cvr/cvag278",
+    "pmid": "43127899",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127899/",
+    "abstract": "",
     "summary": "초록 기반 요약"
   },
   {
@@ -213,7 +243,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43133130/",
     "abstract": "Orbitrap-based mass spectrometry is a valuable analytical platform for high-resolution accurate-mass analysis of complex biological samples, especially in proteomics and protein structure characterization. The historical development, instrumental setups, technological advances, and new applications of Orbitrap-based mass spectrometers are reviewed. It describes how the main instrument components work and what they do, including ion sources, ion optics, quadrupoles, ion-routing multipoles, C-traps, linear ion traps, and Orbitrap mass analyzers. Recent technological developments such as Orbitrap analyzers operated at high fields, improved ion transmission, improved ion accumulation and routing, faster acquisition strategies, and advanced fragmentation techniques are discussed in terms of analytical sensitivity, resolving power, acquisition efficiency, and proteome coverage. The review also presents data-dependent acquisition, data-independent acquisition, parallel reaction monitoring, and intelligent acquisition strategies for peptide identification and quantitative proteomics. We also discuss applications in bottom-up and top-down proteomics, posttranslational modification analysis, intact protein characterization, native mass spectrometry, and cross-linking mass spectrometry. Finally, the potential of recent advances in ion mobility separation, computational data processing, automation, and advanced hybrid instrument architectures to improve analytical performance and broaden the scope of biomolecular research is discussed. Taken together, continuous advances in Orbitrap instrumentation and data acquisition should further consolidate its role in proteomics, structural biology, and related analytical applications.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 Orbitrap 기반의 질량 분석기의 역사적 발전, 기기 설정, 기술 진보 및 새로운 응용 분야에 대해 조사하고 설명합니다. 이를 통해 Orbitrap 기반의 질량 분석기가 프로테오파미ックス와 프로tein 구조 해석 분야에서의 역할을 강화하고 확장할 수 있는 가능성을 제시합니다.",
+      "methods": "논문은 Orbitrap 기반의 질량 분석기의 주요 기기 구성 요소의 작동 원리와 기능을 설명합니다. 이들 구성 요소는 이온 소스, 이온optics, 사각형, 이온 통로 다중원, C-트랩, 선형 이온 트랩 및 Orbitrap 질량 분석기입니다. 또한, Orbitrap 분석기의 고전압 운영, 이온 전송 개선, 이온 축적 및 통로 개선, 빠른 수집 전략, 고급 분해 기법 등 최근 기술 발전에 대해 논의합니다.",
+      "quantitative_results": "논문은 데이터 기반 수집, 데이터 기반 수집, 병렬 반응 모니터링 및 인텔리ジェ인트 수집 전략 등 데이터 수집 방법에 대한 정보를 제공합니다. 또한, 프로테오마이크스, 프로tein 구조 분석, 프로테오마이크스, 프로tein 분해 및 프로tein 결합 질량 분석 등 다양한 응용 분야에 대한 Orbitrap 기반의 질량 분석기의 응용 사례를 제시합니다.",
+      "novelty": "이 논문은 Orbitrap 기반의 질량 분석기의 고전압 운영, 이온 전송 개선, 이온 축적 및 통로 개선, 빠른 수집 전략, 고급 분해 기법 등 최근 기술 발전에 대해 논의합니다. 이는 기존 연구에서 보다 높은 분석 민감도, 해석력, 프로테오파미ックス 커버리지 및 프로tein 분해와 프로tein 결합 질량 분석에 대한 새로운 응용 분야를 제시합니다.",
+      "limitations": "이 논문은 기존 연구에서 확인할 수 없는 정보를 포함하지 않습니다. 그러나, 이 논문은 Orbitrap 기반의 질량 분석기의 고전압 운영, 이온 전송 개선, 이온 축적 및 통로 개선, 빠른 수집 전략, 고급 분해 기법 등 최근 기술 발전에 대해 논의합니다.",
+      "future_research": "후속 연구는 Orbitrap 기반의 질량 분석기의 고전압 운영, 이온 전송 개선, 이온 축적 및 통로 개선, 빠른 수집 전략, 고급 분해 기법 등 최근 기술 발전에 대한 더 깊은 연구를 제안합니다. 또한, Ion Mobility Separation, Computational Data Processing, Automation, 및 Advanced Hybrid Instrument Architectures와 같은 분야에서의 연구도 중요합니다."
+    }
   },
   {
     "id": "doi:10.1002/pro.70882",
@@ -381,7 +419,15 @@
     "pmcid": "PMC13823922",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43117526/",
     "abstract": "Cerebral amyloid angiopathy-related inflammation (CAA-ri) is a rare manifestation of CAA characterised by an immune response to vascular amyloid-β (Aβ). Given the clinical, radiological, and pathological similarities, CAA-ri could be proposed as a spontaneous analogue to the Amyloid-Related Imaging Abnormalities (ARIA) observed after Aβ immunotherapy for Alzheimer's disease. 25 CAA-ri and 59 non-inflammatory CAA brain biopsies comprising 43 evacuated intracranial haemorrhage, CAA (ICH+) and 16 for unexplained neurological symptoms, CAA (ICH-) underwent comprehensive neuropathological review, quantification of vascular inflammation and APOE genotyping. CAA-ri was characterised by severe vascular Aβ, more frequent capillary angiopathy (p = 0.005) and vasculopathy (p < 0.001). In CAA-ri, features of Aβ clearance were more frequent (p < 0.001), including macrophages within CAA-related mediolysis, phagocytosed Aβ adjacent to vessels and 'moth-eaten' plaques. Cortical microbleeds were more frequent in CAA-ri than CAA (ICH-) and CAA (ICH+) (p = 0.010, p < 0.001) and subpial superficial siderosis was more common in CAA-ri than CAA (ICH+) (p = 0.028). Intramural CD8+ inflammation in CAA-ri affected more vessels than CAA (ICH-) and CAA (ICH+) (p = 0.002, p = 0.006), was more severe per vessel than CAA (ICH-) and CAA (ICH+) (p = 0.042, p = 0.007) and correlated with CD68+ inflammation (p = 0.001). CD68+ macrophage/microglial activity was elevated in both CAA-ri and CAA (ICH+) compared to CAA (ICH-) (p < 0.001, p = 0.03). Inflammation was predominantly leptomeningeal across all CAA groups, including CAA-ri. CAA-ri cases were significantly enriched for APOE ε4 homozygosity compared to non-inflammatory CAA (p = 0.008). CAA-ri is distinguished by severe vascular Aβ, immune-mediated vessel wall damage and a leptomeningeal-predominant, cytotoxic CD8+ T-cell-rich immunopathological signature distinct from non-inflammatory CAA. In CAA-ri, there was evidence of macrophages removing Aβ from blood vessel walls and the brain parenchyma, similar to findings in the few AD cases reported after active and passive Aβ immunotherapy. These findings support CAA-ri as a valuable model to further study the immune-vascular interactions triggered by Aβ clearance following Aβ immunotherapy.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "본 연구는 Cerebral Amyloid Angiopathy-related inflammation(CAA-ri)와 Aβ免疫療法 후 발생하는 Amyloid-Related Imaging Abnormalities(ARIA) 간의 유사성을 살펴보고자 함으로써, CAA-ri가 Aβ免疫療法 후 발생하는 ARIA의 원인을 이해하는데 기여하고자 함을 목표로 한다.",
+      "methods": "본 연구는 25건의 CAA-ri와 59건의 비炎症性 CAA 뇌 조직을 대상으로, 뇌 조직의 전 neuropathological 검토, 혈관 염증의 정량화 및 APOE 유전자 타입을 분석하였다. 이 연구는 CAA-ri와 비炎症성 CAA 간의 차이를 확인하기 위해 실시되었다.",
+      "quantitative_results": "CAA-ri는 비炎症성 CAA와 비교하여 혈관 내 Aβ가 더 많이 존재하였고, 콜레스테롤관화가 더 자주 발생하였으며, 'moth-eaten' 플라ques가 더 많이 존재하였으며, 뇌의 근위성 빈혈이 더 자주 발생하였으며, CD8+ T세포가 더 많이 존재하였으며, CD68+ 세포가 더 많이 존재하였으며, 이들 세포들은 Aβ를 제거하는 데 사용되었다.",
+      "novelty": "본 연구는 CAA-ri가 Aβ免疫療法 후 발생하는 ARIA의 원인을 이해하는데 기여하고, CAA-ri가 비炎症성 CAA와는 다른 특이적인 염증 패턴을 가지고 있음을 보여주었다는 점에서 기존 연구와 차별화되었다.",
+      "limitations": "본 연구는 Aβ免疫療법 후 발생하는 ARIA의 원인을 완전히 이해하기 위한 추가 연구가 필요하며, Aβ免疫療법 후 발생하는 ARIA의 다른 특이적인 염증 패턴을 확인하기 위한 추가 연구가 필요하다는 한계를 명시하였다.",
+      "future_research": "CAA-ri를 사용하여 Aβ免疫療법 후 발생하는 ARIA의 원인을 이해하고, CAA-ri와 비炎症성 CAA 간의 차이를 더 깊이 이해하기 위한 추가 연구를 제안한다."
+    }
   },
   {
     "id": "doi:10.1016/j.lfs.2026.124821",
@@ -489,6 +535,28 @@
       "novelty": "이 논문은 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
       "limitations": "이 논문에서는 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다.",
       "future_research": "이 논문은 mRNA- lipds nanoparticle 백신이 유발하는 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이는 mRNA- lipds nanoparticle 백신의 안전성과 효과성에 대한 이해를 높이는데 기여할 것입니다. 이 연구는 mRNA- lipds nanoparticle 백신의 부작용과 보호적 면역 반응 사이의 관계를 규명하고, 이러한 관계가 어떻게 교차하는지에 대해 논의합니다."
+    }
+  },
+  {
+    "id": "doi:10.1002/cbf.70354",
+    "title": "Research Progress on Targeted Drug Delivery Systems for Myocardial Infarction: From Nanocarrier Design to Challenges in Clinical Translation Challenges.",
+    "topic": "Drug delivery",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Ni Y, Luo Q.",
+    "doi": "10.1002/cbf.70354",
+    "pmid": "43136127",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43136127/",
+    "abstract": "Myocardial infarction (MI), one of the leading causes of death from cardiovascular disease, is characterized pathologically by ischemic necrosis of myocardial cells resulting from the interruption of coronary blood flow. During acute ischemia, the interruption of oxygen supply to myocardial tissue triggers a series of cascading pathophysiological reactions, including impaired energy metabolism, calcium overload, oxidative stress, and inflammatory infiltration, ultimately leading to irreversible myocardial damage. Despite continuous improvements in reperfusion therapy and pharmacological interventions, the clinical prognosis of patients with MI remains challenging. In recent years, the rapid advancement of nanomedicine has opened up new approaches to the intervention and treatment of MI. Thanks to their unique physicochemical properties-such as controllable drug release kinetics, flexible targeting capabilities, and the potential for multimodal diagnosis and treatment integration-multifunctional nanocarriers have demonstrated significant advantages in the precise prevention and treatment of MI. This paper provides a systematic review of the classification and physicochemical properties of nanocarriers used in the treatment of MI. It focuses on strategies for optimizing targeted delivery and their integrated diagnostic and therapeutic applications, and offers an in-depth analysis of the key challenges currently facing clinical translation as well as future directions for development.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 심장마비 치료를 위한 타겟드라이브 드라이블링 시스템의 연구진 전進을 분석하고, 이에 따른 치료 및 진단의 다중 모달 통합 적용, 그리고 현재 치료 전환에 직면한 주요 도전과 미래 개발 방향을 탐색한다.",
+      "methods": "논문은 심장마비 치료를 위한 다기능 다공성 나노카리어의 분류와 물리화학적 성질을 다루며, 타겟 드라이브 전달 전략과 그와 통합된 진단 및 치료 적용을 집중적으로 다룬다.",
+      "quantitative_results": "논문에서는 다공성 나노카리어의 물리화학적 성질에 대한 세부 분석을 제공하며, 이는 다공성 나노카리어의 정확한 예방 및 치료 효과를 향상시키는 데 도움이 된다.",
+      "novelty": "논문은 최근 nanomedicine의 빠른 진보와 관련하여 심장마비 치료를 위한 다기능 다공성 나노카리어의 잠재적 이점을 소개한다. 이는 기존 연구와 비교하여 새로운 접근 방식을 제공한다.",
+      "limitations": "논문은 현재까지 확인할 수 없는 정보를 포함하며, 이는 연구의 한계를 명시한다. 또한, 치료 전환에 대한 도전과 미래 개발 방향에 대한 추론을 제공한다.",
+      "future_research": "논문은 후속 연구를 제안하며, 이는 다공성 나노카리어의 개발, 다중 모달 통합 적용, 그리고 치료 전환에 대한 연구를 포함한다."
     }
   },
   {
@@ -1158,7 +1226,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.11.19.765772",
-    "abstract": "Innate immunity is the first defense against pathogens, sterile injury, and homeostatic perturbations. One key mechanism used by the innate immune system for host defense is inflammatory cell death, PANoptosis, which eliminates infected or damaged cells and releases cytokines and other danger signals that can further propagate the immune response. Given these inflammatory functions, PANoptosis must be tightly regulated to prevent excess inflammation and pathology. Cellular metabolism is a key regulator of innate immunity, yet how metabolic reprogramming regulates innate immune signaling to control cell death, inflammation, and disease remains poorly understood. Here, we identify the immune-responsive gene 1 (IRG1)-itaconate axis as a critical regulator of PANoptosis. Innate immune triggers robustly induced IRG1 expression, leading to itaconate accumulation and driving IRG1-dependent inflammatory cell death. Mechanistically, glutaminolysis fueled IRG1-dependent itaconate synthesis, and inhibition of glutamine metabolism reduced itaconate accumulation and blocked PANoptosis. Furthermore, NAD⁺ depletion, a known inducer of NLRC5-mediated PANoptosis that has been connected to hemolytic, infectious, and inflammatory conditions, acted upstream inducing IRG1 expression and promoting NLRC5-PANoptosome assembly. Together, these findings highlight IRG1 as a metabolic node linking innate immunity to PANoptosis, identifying IRG1 as a potential therapeutic target in hemolytic and inflammatory diseases.",
+    "abstract": "ABSTRACT Innate immunity is the first defense against pathogens, sterile injury, and homeostatic perturbations. One key mechanism used by the innate immune system for host defense is inflammatory cell death, PANoptosis, which eliminates infected or damaged cells and releases cytokines and other danger signals that can further propagate the immune response. Given these inflammatory functions, PANoptosis must be tightly regulated to prevent excess inflammation and pathology. Cellular metabolism is a key regulator of innate immunity, yet how metabolic reprogramming regulates innate immune signaling to control cell death, inflammation, and disease remains poorly understood. Here, we identify the immune-responsive gene 1 (IRG1)– itaconate axis as a critical regulator of PANoptosis. Innate immune triggers robustly induced IRG1 expression, leading to itaconate accumulation and driving IRG1-dependent inflammatory cell death. Mechanistically, glutaminolysis fueled IRG1-dependent itaconate synthesis, and inhibition of glutamine metabolism reduced itaconate accumulation and blocked PANoptosis. Furthermore, NAD⁺ depletion, a known inducer of NLRC5-mediated PANoptosis that has been connected to hemolytic, infectious, and inflammatory conditions, acted upstream inducing IRG1 expression and promoting NLRC5-PANoptosome assembly. Together, these findings highlight IRG1 as a metabolic node linking innate immunity to PANoptosis, identifying IRG1 as a potential therapeutic target in hemolytic and inflammatory diseases.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 PANoptosis(인자적 항원 1(PANoptosis)을 포함한)의 제어를 위한 immune-responsive gene 1 (IRG1)와 itaconate(이타콘산)의 역할을 밝히고, 이를 통해 면역계와 PANoptosis 사이의 연결성을 강조한다. 이는 hemolytic(溶血) 및 inflammatory(염증성) 질환의 치료적 목표로 IRG1을 타겟으로 할 수 있다는 새로운 가설을 제시한다.",
