@@ -1,5 +1,27 @@
 [
   {
+    "id": "doi:10.1021/acsnano.6c00485",
+    "title": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.",
+    "topic": "Drug delivery",
+    "date": "2026-12-05",
+    "journal": "",
+    "authors": "Melamed JR, Muscat-Rivera J, Kegel M, Chaboub LS, Allyn BM, Wu SH, Myerson JW, Perez-Tremble R, Bhalla NS, Ni H, Sun H, Weissman D.",
+    "doi": "10.1021/acsnano.6c00485",
+    "pmid": "43139479",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43139479/",
+    "abstract": "The modularity of mRNA-lipid nanoparticle (mRNA-LNP) platforms has enabled their rapid adaptation from infectious disease vaccines to emerging applications in immune-mediated disorders. However, extending mRNA-LNPs to autoimmune and inflammatory diseases requires precise control over immune cell targeting and immunogenicity. Here, we systematically investigate how incorporating anionic lipids into LNPs modulates both immune cell tropism and innate immune activation. Using a library of 40 distinct LNP formulations, we demonstrate that anionic lipids enhance mRNA delivery to splenic dendritic cells, reduce early cellular markers of adjuvant activity and tune cytokine responses in a lipid-dependent manner. We identify formulations that retain pro-inflammatory adjuvant activity and others that promote tolerogenic responses. A lead formulation containing the anionic lipid DOPG selectively dampens innate activation and induces IL-10 production. When encoding the myelin antigen MOG35-55, this LNP suppresses disease in a mouse model of multiple sclerosis, reducing neuroinflammation, T cell infiltration, and maintaining myelin morphology. Taken together, these findings illustrate how incorporating anionic lipids into mRNA-LNPs enables both immune cell tropism and tunable immunogenicity to promote the development of antigen-specific tolerizing immunotherapies for autoimmune disease.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 mRNA-LNP 플랫폼을 면역성 질환에 적용하기 위한 새로운 방법을 개발하고자 합니다. 특히, 면역성 질환에서 mRNA-LNP의 면역성과 면역집중성을 제어하는 방법을 찾기 위한 연구입니다.",
+      "methods": "연구자들은 40개의 다양한 mRNA-LNP 형식을 사용하여 면역 세포의 집중성과 기생성 활성화를 조절하는 anionic lipid을 포함한 mRNA-LNP의 영향을 조사했습니다. 이를 위해, 다양한 lipid을 사용하여 mRNA-LNP을 만드는 방법을 시험했습니다.",
+      "quantitative_results": "anionic lipid을 포함한 mRNA-LNP은 splenic dendritic cell에 mRNA를 더 잘 전달하며, early adjuvant 활성화의 early cellular markers를 줄이고 cytokine의 responses를 조절했습니다. 이는 lipid에 따라 달라집니다.",
+      "novelty": "이 연구는 anionic lipid을 mRNA-LNP에 포함시키는 것이 면역성 질환에 대한 mRNA-LNP의 면역성과 면역집중성을 제어하는 데 효과적인 방법임을 보여줍니다. 이는 기존 연구와는 다른 방법입니다.",
+      "limitations": "이 연구는 anionic lipid이 mRNA-LNP에 어떻게 작용하는지에 대한 특정한 정보를 제공하지 않았습니다. 또한, 이 연구는 실험 동물 모델에서의 결과를 일반화하는 데 제한이 있습니다.",
+      "future_research": "후속 연구는 anionic lipid이 mRNA-LNP에 어떻게 작용하는지에 대한 더 깊이 있는 연구와, 면역성 질환에 대한 mRNA-LNP의 안전성과 효과성에 대한 추가적인 실험을 포함할 것입니다."
+    }
+  },
+  {
     "id": "doi:10.1080/19420862.2026.2769709",
     "title": "Fragmentation of a bispecific antibody: mechanistic investigation and mitigation strategies for industrial formulation development.",
     "topic": "Protein",
@@ -188,6 +210,28 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1002/anie.2042511",
+    "title": "Engineering Receptor-Mediated Cell-Surface Mobility With Phage-Inspired DNA Tetrapods.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-03",
+    "journal": "",
+    "authors": "Raviv G, Edelstein I, Dadosh T, Goliand I, Porat Z, Falkovich AH, López-Vidal M, Motiei L, Levy Y, Margulies D.",
+    "doi": "10.1002/anie.2042511",
+    "pmid": "43133830",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133830/",
+    "abstract": "Viruses have long inspired the development of multiligand display systems that engage cell-surface receptors through strong multivalent interactions. However, considerably less attention has been devoted to recapitulating the early stages of infection, during which weak, reversible interactions promote receptor-mediated mobility across cell membranes. Bacteriophages provide a striking example of this behavior, using transient receptor interactions to move across bacterial surfaces in search of favorable binding sites. Inspired by this mechanism, we developed DNA tetrapods targeting bacterial receptors exploited by phages during adsorption and demonstrated that phage-like lateral mobility on living bacterial cells can be achieved by tuning ligand affinity, valency, and spacer length. Furthermore, this platform can be extended to mammalian systems, where the tetrapod architecture similarly governs lateral motion and cell association, enabling selective cancer-cell recognition and improved antisense oligonucleotide uptake. Together, these findings demonstrate receptor-mediated mobility as a programmable property that could be harnessed to enhance cellular targeting and cargo delivery.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 바이러스의 멀리 떨어진 단백질 표면 결합을 통해 세포 표면의 이동성을 조절하는 DNA 티타노드를 개발하고, 이를 이용해 면역학적 이동성을 프로그래밍할 수 있는 새로운 방법을 제시합니다. 이는 면역학적 이동성을 이용한 세포 표면의 이동성을 제어하고, 이를 통해 암 세포의 선택적 인식과 항네스센트 염기서열의 풍부한 투여를 개선할 수 있습니다.",
+      "methods": "이 연구에서는 바이러스가 세포 표면 결합을 위해 사용하는 단백질을 표시하는 DNA 티타노드를 개발했습니다. 이 DNA 티타노드는 바이러스가 세포 표면을 탐색하는 방식을 모방하여, 이동성을 조절할 수 있는 레이저 티타노드를 세포 표면에 형성했습니다. 이 연구는 바이러스와 세포의 상호 작용을 이해하고 이를 이용하여 새로운 치료 방법을 개발하는 데 도움이 될 것입니다.",
+      "quantitative_results": "이 연구에서는 DNA 티타노드의 레이저 티타노드가 세포 표면을 이동하는 데 필요한 레이어의 길이를 조절할 수 있음을 보여주었습니다. 이 연구는 DNA 티타노드를 이용한 바이러스와 세포의 상호 작용을 이해하고 이를 이용하여 새로운 치료 방법을 개발하는 데 도움이 될 것입니다.",
+      "novelty": "이 연구는 바이러스의 멀리 떨어진 단백질 표면 결합을 통해 세포 표면의 이동성을 조절하는 DNA 티타노드를 개발한 것입니다. 이는 기존 연구에서 볼 수 없던 새로운 접근법으로, 이는 면역학적 이동성을 이용한 세포 표면의 이동성을 제어하고, 이를 통해 암 세포의 선택적 인식과 항네스센트 염기서열의 풍부한 투여를 개선할 수 있습니다.",
+      "limitations": "이 연구는 DNA 티타노드의 이동성을 조절하는 레이저 티타노드의 작동을 확인할 수 없습니다. 또한, 이 연구는 DNA 티타노드의 이동성을 이용한 암 세포의 선택적 인식과 항네스센트 염기서열의 풍부한 투여를 개선할 수 있는지 여부를 확인할 수 없습니다.",
+      "future_research": "이 연구의 결과를 바탕으로, DNA 티타노드를 이용한 바이러스와 세포의 상호 작용을 더 깊이 이해하고, 이를 이용하여 새로운 치료 방법을 개발하는 연구가 필요합니다. 또한, DNA 티타노드의 이동성을 이용한 암 세포의 선택적 인식과 항네스센트 염기서열의 풍부한 투여를 개선하는 연구도 필요합니다."
+    }
+  },
+  {
     "id": "doi:10.1093/intimm/dxag061",
     "title": "Immuno-inflammatory dynamics in human aging.",
     "topic": "Immunity",
@@ -220,7 +264,7 @@
     "pmid": "43126263",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43126263/",
-    "abstract": "Pulmonary delivery of RNA therapeutics has huge potential for treating lung diseases by applying RNA at its site of actions. However, aerosolisation poses significant challenges to the stability of both RNA and its delivery vectors. Peptide-based delivery systems offer a promising delivery approach as peptide/RNA complexes are usually sufficiently robust to withstand the stresses associated with aerosolisation. Machine learning (ML) has been extensively investigated for designing RNA delivery systems or peptide therapeutics, but its utilisation for predicting RNA transfection efficiency of peptides remain largely unexplored. This study aimed to develop an ML model capable of predicting RNA transfection of peptides that are compatible with nebulisation. A dataset of 71 peptide sequences with reported siRNA-mediated knockdown efficiencies were curated from the literature for model development. Four supervised classification models, namely logistic regression (LR), random forest (RF), support vector classifier (SVC), and k-nearest neighbours (KNN) were trained. All four models performed comparably, achieving prediction accuracies of 0.785 to 0.856 and precisions of 0.786 to 0.818, whose performance was considered satisfactory given the small size of dataset. In experimental validation, one of the lead peptides identified by the model, KN_UP139, was evaluated for its siRNA transfection in A549 cells. It achieved a knockdown level of 47%, marginally exceeding the knockdown threshold of 45% set in the model training. Notably, KN_UP139 could also mediate mRNA transfection, suggesting that peptide features that are important for siRNA delivery are also relevant to mRNA delivery. More importantly, KN_UP139 could effectively protect mRNA against the physical stresses exerted during nebulisation, with no significant loss of transfection efficiency. The current model represents a proof-of-concept study that demonstrated the feasibility of using ML to identify promising peptide candidates for RNA delivery. With further expansion and refinement of the training dataset, this ML-assisted approach could facilitate discovery of effective peptide vectors by prioritising candidates and reducing reliance on time-consuming empirical screening.",
+    "abstract": "Pulmonary delivery of RNA therapeutics has huge potential for treating lung diseases by applying RNA at its site of actions. However, aerosolisation poses significant challenges to the stability of both RNA and its delivery vectors. Peptide-based delivery systems offer a promising delivery approach as peptide/RNA complexes are usually sufficiently robust to withstand the stresses associated with aerosolisation. Machine learning (ML) has been extensively investigated for designing RNA delivery systems or peptide therapeutics, but its utilisation for predicting RNA transfection efficiency of peptides remains largely unexplored. This study aimed to develop an ML model capable of predicting RNA transfection of peptides that are compatible with nebulisation. A dataset of 71 peptide sequences with reported siRNA-mediated knockdown efficiencies were curated from the literature for model development. Four supervised classification models, namely logistic regression (LR), random forest (RF), support vector classifier (SVC), and k-nearest neighbours (KNN) were trained. All four models performed comparably, achieving prediction accuracies of 0.785 to 0.856 and precisions of 0.786 to 0.818, whose performance was considered satisfactory given the small size of dataset. In experimental validation, one of the lead peptides identified by the model, KN_UP139, was evaluated for its siRNA transfection in A549 cells. It achieved a knockdown level of 47%, marginally exceeding the knockdown threshold of 45% set in the model training. Notably, KN_UP139 could also mediate mRNA transfection, suggesting that peptide features that are important for siRNA delivery are also relevant to mRNA delivery. More importantly, KN_UP139 could effectively protect mRNA against the physical stresses exerted during nebulisation, with no significant loss of transfection efficiency. The current model represents a proof-of-concept study that demonstrated the feasibility of using ML to identify promising peptide candidates for RNA delivery. With further expansion and refinement of the training dataset, this ML-assisted approach could facilitate discovery of effective peptide vectors by prioritising candidates and reducing reliance on time-consuming empirical screening.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 연구는 RNA 치료제를 폐에 직접 전달하는 데 사용되는 peptide vector를 찾아내는 데 사용되는 머신 러닝 모델을 개발하고 검증하는 것을 목표로 합니다. 이는 RNA의 액소라제화 과정에서 RNA와 peptide의 안정성을 향상시키는 peptide-based delivery system의 장점을 활용합니다.",
@@ -557,6 +601,28 @@
       "novelty": "논문은 최근 nanomedicine의 빠른 진보와 관련하여 심장마비 치료를 위한 다기능 다공성 나노카리어의 잠재적 이점을 소개한다. 이는 기존 연구와 비교하여 새로운 접근 방식을 제공한다.",
       "limitations": "논문은 현재까지 확인할 수 없는 정보를 포함하며, 이는 연구의 한계를 명시한다. 또한, 치료 전환에 대한 도전과 미래 개발 방향에 대한 추론을 제공한다.",
       "future_research": "논문은 후속 연구를 제안하며, 이는 다공성 나노카리어의 개발, 다중 모달 통합 적용, 그리고 치료 전환에 대한 연구를 포함한다."
+    }
+  },
+  {
+    "id": "doi:10.7171/001c.172478",
+    "title": "From Broken Leg to Broken Paradigms: A Career at the Intersection of Mass Spectrometry, Genomics, and Proteomics.",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Yates JR.",
+    "doi": "10.7171/001c.172478",
+    "pmid": "43140426",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140426/",
+    "abstract": "This Perspective is based on my lecture delivered at the 2026 ABRF Conference upon receiving the ABRF Award for Outstanding Contributions to Biomolecular Technologies. It traces a career shaped by the convergence of mass spectrometry, genomics, and proteomics. Beginning with an unlikely path from a major in zoology, through an organic chemistry course, to Donald Hunt's laboratory at the University of Virginia, I recount the early development of tandem mass spectrometry (MS/MS) for protein sequencing, including the 1986 PNAS paper establishing collision-induced dissociation as a method for peptide sequencing and the debates surrounding the adoption of triple quadrupole mass spectrometers. I then describe how the emergence of genome sequencing projects inspired the creation of SEQUEST, an algorithm that matches tandem mass spectra directly to protein sequence databases, and how the convergence of electrospray ionization, database searching, data-dependent acquisition, and multidimensional liquid chromatography gave rise to shotgun proteomics and Multidimensional Protein Identification Technology (MudPIT). The Perspective further explores the extension of these approaches to the analysis of post-translational modifications and protein structure, culminating in recent work that resolved conformational defects in the ΔF508 CFTR mutant. Reflecting on more than three decades of research, I consider the transformative impact of sustained public investment in basic science, the indispensable role of mentorship, and the recurring pattern by which advances in instrumentation enable entirely new biological questions to be asked.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질 분석 분야의 주요 기술 발전과 그에 따른 연구 성과를 조망하며, 특히 세포막 단백질의 구조적 문제 해결에 대한 연구를 중심으로 한 연구를 소개하고 있습니다. 이는 세포막 단백질의 구조적 문제를 해결하는 데 있어 혁신적인 접근법을 제시하며, 이 접근법은 단백질 분석 분야의 새로운 질문을 제기하는 데 기여했습니다.",
+      "methods": "논문에서는 세포막 단백질의 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위해 세포막 단백질 분석의 새로운 접근법을 제시합니다. 이 접근법은 세포막 단백질의 세포막 내부에서의 위치와 구조를 이해하는데 도움이 됩니다. 이는 세포막 단백질 분석의 기존 방법과는 다른 접근법을 제시하며, 이는 새로운 질문을 제기하고 있습니다.",
+      "quantitative_results": "논문에서는 ΔF508 CFTR mutant의 구조적 문제를 해결하는 데 필요한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다.",
+      "novelty": "논문은 세포막 단백질의 구조적 문제를 해결하는 데 있어 혁신적인 접근법을 제시하며, 이 접근법은 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다.",
+      "limitations": "논문에서는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다. 이 연구는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다.",
+      "future_research": "논문은 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다. 이 연구는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다."
     }
   },
   {
@@ -973,7 +1039,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43114101/",
     "abstract": "Artificial Intelligence (AI) can accelerate the design of nanomaterials for drug delivery, provided that models account for the assembled formulation, its manufacturing history, and the biological conditions in which performance is measured. In this critical narrative Review, we examine this requirement across lipid nanoparticles, polymeric and inorganic carriers, and electrospun drugdelivery fibers. Molecular repositories are distinguished from datasets describing formulations, characterization, biological responses, and pharmacokinetics, and classical, graph, transformer, and generative models are assessed in relation to their experimental evidence. Recent advances include multicomponent formulation transformers, repositories containing thousands of lipid nanoparticle records, and models of nanofiber drug release. However, repeated measurements, shared chemical building blocks, and laboratory effects can inflate apparent generalization. Practical requirements for formulation- aware descriptors, minimum experimental metadata, grouped evaluation, external and prospective validation, uncertainty calibration, and constrained multi-objective optimization are discussed. Pharmacological applications are then considered through the distinct endpoints of assembly, loading, release, cellular delivery, protein-corona formation, biodistribution, and safety. Clinical nanomedicine examples define relevant therapeutic requirements but do not establish the clinical efficacy of AI-designed carriers. Realizing reproducible pharmaceutical benefit requires an experimentally accountable design process that connects predictive performance with interoperable data, uncertaintyaware selection and independent testing.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인공지능을 활용하여 신약 전달용 나노마이터의 설계를 가속화하는 방법을 분석하고, 이를 통해 신약 전달용 나노마이터의 개발과 검증에 대한 새로운 접근법을 제시합니다.",
+      "methods": "논문은 다양한 나노마이터 유형을 포함한 다양한 나노마이터의 설계를 다루며, 분자 저장소와 분석 데이터를 구분하고, 다양한 모델을 실험적 근거와 비교합니다. 최근의 발전, 예를 들어 다중 구성 요소 포뮬레이션 테이퍼, 수백만 개의 리파티오 나노마이터 데이터셋, 나노마이터의 약물 분解放을 모델링하는 것에 대해 논의합니다.",
+      "quantitative_results": "논문은 분석에서 확인할 수 없는 사항을 명시하고, 실험적 데이터와 분석을 연결하는 방법을 제안합니다. 예를 들어, 실험적 설계 과정이 실험적으로 확인 가능한지, 모델이 실험적 근거와 일치하는지 확인하는 방법을 제시합니다.",
+      "novelty": "이 논문은 인공지능을 활용한 나노마이터 설계의 새로운 접근법을 제시하며, 이는 기존 연구와 비교하여 차별점이 있습니다. 예를 들어, 다중 구성 요소 포뮬레이션 테이퍼, 수백만 개의 리파티오 나노마이터 데이터셋, 나노마이터의 약물 분解放을 모델링하는 것 등이 새로운 연구입니다.",
+      "limitations": "논문은 실험적 데이터와 실험적 근거를 확인할 수 없다는 한계를 명시합니다. 예를 들어, 실험적 데이터와 실험적 근거를 연결하는 방법, 모델이 실험적 근거와 일치하는지 확인하는 방법 등이 실험적 데이터와 실험적 근거를 확인할 수 없다는 한계를 명시합니다.",
+      "future_research": "논문은 실험적 데이터와 실험적 근거를 실험적으로 확인하는 방법을 제안하며, 이는 후속 연구의 방향성을 제시합니다. 예를 들어, 실험적 데이터와 실험적 근거를 실험적으로 확인하는 방법, 모델이 실험적 근거와 일치하는지 확인하는 방법 등이 후속 연구의 방향성을 제시합니다."
+    }
   },
   {
     "id": "doi:10.1021/acsnano.6c15014",
@@ -987,7 +1061,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43124927/",
     "abstract": "Precise and consistent reporting of the nucleic acid payload per lipid nanoparticle (LNP) is important for advancing the understanding and development of nanomedicines. However, the reported number of RNA molecules ranges between ∼1-300 in recent investigations. To evaluate the RNA payload across investigations, we introduce and apply a normalized nucleic acid payload metric which accounts for differences in LNP size, nucleotides per RNA and N/P charge ratio. The normalized payload results in a similar value for siRNA- and mRNA-containing LNPs of different LNP sizes, where the average value of 73 ± 17 nucleotides/zeptoliter agrees well with the expected payload density based on molecular packing arguments. The use of normalized payload harmonizes the reported payload, complements existing payload metrics and enables comparison across samples and measurement techniques at both the single-particle and ensemble-average level.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 최근 연구에서 보고된 RNA 분자의 수가 다양하여 이해와 발전이 제한됨을 지적하고, 이를 해결하기 위해 정확하고 일관된 RNA 분자의 수를 보고하는 방법을 제시한다.",
+      "methods": "논문은 새로운 정규화된 nucleic acid payload 지표를 개발하고 적용한다. 이 지표는 LNP 크기, RNA의 분자 수, N/P 전하 비율 등 다양한 요소를 고려한다. 이를 통해 siRNA와 mRNA를 포함한 다양한 크기의 LNP 간의 RNA 분자의 수를 유사한 값으로 보고한다.",
+      "quantitative_results": "논문은 정규화된 payload 지표를 사용하여 보고된 RNA 분자의 수를 일관되게 보고하며, 이는 siRNA와 mRNA를 포함한 다양한 크기의 LNP 간의 RNA 분자의 수를 유사한 값으로 보고한다. 이 결과는 분자 포장 논리에 기반한 예상 payload density와 잘 일치한다.",
+      "novelty": "이 논문은 정규화된 nucleic acid payload 지표를 사용하여 RNA 분자의 수를 보고하는 새로운 방법을 제시한다. 이 방법은 LNP 크기, RNA의 분자 수, N/P 전하 비율 등 다양한 요소를 고려하여, 다양한 크기의 LNP 간의 RNA 분자의 수를 유사한 값으로 보고한다.",
+      "limitations": "논문은 정규화된 nucleic acid payload 지표를 사용하여 RNA 분자의 수를 보고하는 방법을 제시한다. 그러나, 정규화된 payload 지표의 정확한 가치를 확인할 수 없다는 한계가 있다. 또한, 이 방법은 RNA 분자의 수를 보고하는 데에만 사용될 수 있으며, RNA의 종류와 LNP의 성질에 대한 정보는 보고되지 않았다.",
+      "future_research": "후속 연구는 정규화된 nucleic acid payload 지표를 사용하여 RNA 분자의 수를 보고하는 방법을 더 깊이 연구하고, 이 방법이 다양한 RNA 분자의 수를 보고하는 데에 효과적인지 확인하는 것이 필요하다."
+    }
   },
   {
     "id": "PMC:PMC13786015",
@@ -2481,6 +2563,20 @@
     "pmcid": "PMC13805590",
     "url": "https://europepmc.org/articles/PMC13805590",
     "abstract": "Cancer remains a major global health challenge, and despite advances in chemotherapy, radiotherapy, immunotherapy, and targeted therapy, treatment outcomes are still limited by systemic toxicity, poor tumor selectivity, multidrug resistance, and inadequate efficacy against advanced disease. Nanotechnology has emerged as a promising strategy to address these limitations by improving drug delivery, imaging, radiosensitization, and immunomodulation. Among nanomaterials, phytochemical-mediated metal and metal oxide nanoparticles have attracted increasing interest as sustainable and potentially biocompatible alternatives to conventionally synthesized systems. However, their development remains constrained by poor reproducibility, lack of mechanistic understanding, and limited clinical translational progression, mainly because of the chemical complexity of plant extracts. In this review, we critically examine the role of metal nanoparticles in oncology, and we compare their anticancer mechanisms. We further evaluate phytochemical-mediated nanoparticle synthesis by discussing how plant-derived metabolites influence reduction, nucleation, capping, and the resulting physicochemical properties that influence biological activity. We argue that metabolomics offers a critical framework for overcoming one of the major limitations of green nanotechnology by enabling the comprehensive chemical characterization of plant extracts, identification of metabolites associated with nanoparticle formation, and correlation of metabolite profiles with nanoparticle physicochemical properties and anticancer activity. The integration of metabolomics with nanoparticle characterization could contribute to the advancement of green synthesis from empirical extract-based fabrication, toward a more predictive, standardized, and mechanistically informed nanoparticle design. Finally, we discuss the major barriers to clinical translation, including batch-to-batch variability, bio-corona effects, biodistribution, long-term toxicity, and regulatory compliance. Overall, the integration of metabolomics with phytochemical-mediated nanoparticle synthesis represents an emerging strategy for improving chemical characterization, mechanistic understanding, and reproducibility, with potential future relevance to the development of more rationally designed nanomedicines for precision oncology.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.foodres.2026.121179",
+    "title": "Elucidating the regulatory mechanisms of different reheating methods on protein conformational rearrangement and water migration in beef balls using proteomics.",
+    "topic": "Protein",
+    "date": "2026-11-10",
+    "journal": "",
+    "authors": "Tan J, Lei X, Li H, Li Y, Xia X, Du X, Li F.",
+    "doi": "10.1016/j.foodres.2026.121179",
+    "pmid": "43143352",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143352/",
+    "abstract": "Reheating of pre-prepared meat products triggers protein oxidation, conformational alterations, and water migration, thus causing quality deterioration. Selecting an appropriate reheating strategy is critical to preserve the quality of pre-fabricated beef balls. In this study, pre-cooked frozen beef balls were reheated via water bath reheating (WH), steam reheating (ST), and microwave reheating (MH). Protein oxidation, Maillard reaction, protein secondary structure, water distribution, and gel micro-morphology were systematically characterized. SDS-PAGE together with data-independent acquisition (DIA)-based quantitative proteomics was further employed to decipher the underlying mechanisms of quality variations of beef balls under different reheating methods. The results showed that the crude protein content, protein oxidation indicators, and Maillard reaction products of beef balls obtained by WH showed no significant differences compared with the control group. WH better preserved the secondary protein structure, water state, and gel microstructure of beef balls, with only 132 differentially expressed proteins (DEPs) identified. High-heat input during ST and MH accelerated protein unfolding and oxidative cross-linking, increased carbonyl content, disulfide bonds, surface hydrophobicity, and Maillard reaction products, promoted the conversion of immobile water to free water, disrupted the gel network, and down-regulated the abundance of soluble sarcomeric skeleton proteins. Among them, MH induced the most drastic proteomic perturbation, with 301 DEPs. Correlation analysis found that protein oxidation-conformational rearrangement-reduced abundance of skeleton proteins collectively drove water migration and quality degradation of beef balls. WH was more favorable for retaining the intrinsic quality of beef balls. The findings provide theoretical support for optimizing reheating processes for beef balls.",
     "summary": "초록 기반 요약"
   },
   {
