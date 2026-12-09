@@ -1,5 +1,129 @@
 [
   {
+    "id": "doi:10.1039/d6lc00791k",
+    "title": "COMPLX: an autonomous robotic-microfluidic platform for combinatorial access to a million-scale lipid nanoparticle formulation space.",
+    "topic": "Drug delivery",
+    "date": "2026-12-08",
+    "journal": "",
+    "authors": "Diggines B, Fletcher M, Hunter MR, Brooks NJ, Stevens MM, Elani Y.",
+    "doi": "10.1039/d6lc00791k",
+    "pmid": "43150858",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150858/",
+    "abstract": "Lipid nanoparticles are an essential technology for drug delivery and biophysical research, but the discovery of diverse formulations remains constrained by the throughput, flexibility, and reagent demands of current screening workflows. Recent platforms have shown that microfluidic mixing can efficiently generate small compositional libraries (∼10 2 ) by varying the ratios of a fixed set of components; however, next-generation discovery requires efficient exploration of much larger libraries (10 4 -10 6 ) of diverse particles across both chemical identity and multicomponent formulation space. To address this, here we present COMPLX (C̲O̲M̲binatorial P̲ipeline L̲ipidX̲plorer), an open-source robotic-microfluidic platform that can select from 45 component stocks, enabling programmable access to up to 14 190 distinct ternary combinations, each comprising up to 231 lipid nanoparticle compositions; an addressable design space of 2 445 345 unique formulations. We validate the platform and its core capabilities, including low-volume collection (down to 5 μL per sample in 384-well plates) and effective mRNA-LNP synthesis, before demonstrating its ability to autonomously formulate sequential discrete ternary composition spaces. By converting synthetic lipid libraries into experimentally accessible, data-rich formulation libraries, COMPLX provides a scalable solution for high-dimensional lipid nanoparticle screening. In turn, this platform can enable the screening breadth and throughput required for the discovery of particles to deliver next-generation cargoes with improved cell-type targeting and specificity.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 현재의 약물 전달 분야에서의 lipid nanoparticle(LNP) 연구와 임상 적용을 위한 다양한 구성물의 발굴을 제한하는 통과성, 유연성, 재료 요구 사항에 대한 문제를 해결하기 위해 COMPLX 플랫폼을 개발하고 시험하는 데 중점을 둔다. COMPLX 플랫폼은 45개의 구성물 스토크를 선택할 수 있으며, 이는 14,190개의 다중 구성물 조합을 포함하는 231개의 LNP 구성물로 구성된다. 이는 244만 5천 345개의 유일한 구성물 공간을 접근할 수 있다.",
+      "methods": "COMPLX 플랫폼은 자동화된 로봇-미crofluidic 시스템으로 구성되어, 다양한 구성물의 조합을 생성하고 수집하는 데 사용된다. 이 시스템은 384개의 패널에서 5μL의 저용량 수집을 가능하게 하며, mRNA-LNP의 효과적인 제조를 가능하게 한다. COMPLX 플랫폼은 자동화된 구성물 조합 공간의 형성과 사용을 가능하게 하여, 새로운 세대의 콘텐츠를 위한 고차원적인 LNP 검사에 필요한 검사의 폭과 통과성을 제공한다.",
+      "quantitative_results": "COMPLX 플랫폼은 14,190개의 다중 구성물 조합을 생성하고, 이는 231개의 LNP 구성물로 구성된다. 이는 244만 5천 345개의 유일한 구성물 공간을 제공한다. 이는 현재의 플랫폼보다 훨씬 더 큰 구성물 공간을 제공한다.",
+      "novelty": "COMPLX 플랫폼은 기존의 플랫폼보다 훨씬 더 큰 구성물 공간을 제공하며, 이는 다양한 구성물의 발굴을 위한 고차원적인 검사의 필요성을 충족한다. 또한, 저자는 COMPLX 플랫폼이 mRNA-LNP의 효과적인 제조와 자동화된 구성물 조합 공간의 형성에 대한 효율성을 입증했다고 주장한다.",
+      "limitations": "저자는 COMPLX 플랫폼의 한계를 명시하지 않았으며, 이는 COMPLX 플랫폼이 현재의 연구에서 확인할 수 없는 사항일 수 있다. 예를 들어, COMPLX 플랫폼이 어떤 구성물 조합을 생성할 수 있는지, 어떤 구성물 조합이 실험에서 실패할 수 있는지 등에 대한 정보는 COMPLX 플랫폼의 사용을 통해 확인할 수 없다.",
+      "future_research": "후속 연구는 COMPLX 플랫폼의 효율성을 향상시키고, 다양한 구성물의 발굴을 위한 더 큰 구성물 공간을 제공하는 새로운 구성물 조합 방법을 개발하는 것을 포함할 수 있다. 또한, COMPLX 플랫폼이 어떤 구성물 조합이 실험에서 실패할 수 있는지, 어떤 구성물 조합이 실험에서 성공할 수 있는지에 대한 데이터를 생성하는 것도 포함할 수 있다."
+    }
+  },
+  {
+    "id": "doi:10.1038/s41592-026-03340-2",
+    "title": "De novo design of RNA and nucleoprotein complexes.",
+    "topic": "Protein",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Favor A, Quijano R, Chernova E, Kubaney A, Weidle C, Esler MA, McHugh L, Carr A, Hsia Y, Juergens D, Carr KD, Kim PT, Politanska Y, Sehgal E, Kwon PS, Pecoraro RJ, Glasscock C, Borst AJ, DiMaio F, Stoddard BL, Baker D.",
+    "doi": "10.1038/s41592-026-03340-2",
+    "pmid": "43149754",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149754/",
+    "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질의 새로운 구조 설계에 대한 기초를 확립한 후, RNA와 단백질 복합체의 구조 설계에 대한 새로운 접근법을 제시하고자 합니다. 이를 통해 RNA의 복잡한 세대적 구조와 단백질 복합체의 구조 설계를 가능하게 하려는 것입니다.",
+      "methods": "연구진은 RoseTTAFold diffusion-poly (RFDpoly)라는 새로운 생성적 분산 모델을 개발하여 RNA와 단백질 복합체의 구조 설계를 가능하게 했습니다. 이 모델은 RNA의 새로운 구조를 생성하고, 이를 실험적으로 검증하기 위해 SHAPE-seq와 전자 현미경을 사용했습니다. 또한, 이 모델을 이용하여 단백질-核酸 복합체의 구조 설계도 가능하게 했습니다.",
+      "quantitative_results": "연구진은 새로운 RNA 구조를 설계하고 실험적으로 검증하여, 그 결과가 설계 모델과 거의 일치함을 보여주었습니다. 이는 단백질 구조 설계의 원칙을 RNA에 확장할 수 있음을 입증했습니다.",
+      "novelty": "이 연구는 RNA의 복잡한 세대적 구조를 설계하는 데 성공한 것은 물론, 단백질-核酸 복합체의 구조 설계에도 성공함으로써, RNA의 구조 설계와 단백질-核酸 복합체의 구조 설계에 대한 새로운 접근법을 제시했습니다. 이는 기존 연구에서 보장되지 않았던 것입니다.",
+      "limitations": "연구진은 RNA의 구조를 설계하는 데 성공했지만, RNA의 생물학적 기능을 이해하는 데 필요한 모든 정보를 제공하지 못했습니다. 또한, 이 연구는 실험적으로 검증된 단백질-核酸 복합체의 구조를 보여주지만, 실제 생물학적 환경에서의 성능을 확인하기는 아직 미흡합니다.",
+      "future_research": "이 연구는 RNA의 구조 설계와 단백질-核酸 복합체의 구조 설계에 대한 새로운 접근법을 제시했습니다. 그러나, 이 접근법이 실제 생물학적 환경에서의 성능을 어떻게 나타낼지, 그리고 RNA의 생물학적 기능을 어떻게 이해할 수 있는지에 대한 추가 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.1002/pmic.70212",
+    "title": "A Huge Year for Proteomics and Proteomics-Clinical Applications.",
+    "topic": "Protein",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Trevorrow P, Corthals G.",
+    "doi": "10.1002/pmic.70212",
+    "pmid": "43146770",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146770/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1111/nph.71772",
+    "title": "Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance.",
+    "topic": "Protein",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Kourelis J, Bentham A, Bozkurt T.",
+    "doi": "10.1111/nph.71772",
+    "pmid": "43149525",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149525/",
+    "abstract": "Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops is effective but constrained by a limited receptor repertoire, rapid pathogen evolution and incomplete knowledge of required ancillary components. Engineering synthetic receptors with novel recognition specificities offers an alternative, yet progress has been hampered by insufficient structural insight into activation mechanisms. Advances in artificial intelligence (AI), particularly protein structure-prediction tools, are transforming how we understand and manipulate plant immunity. These tools enable rapid in silico modelling of immune receptors, effectors and their complexes, generating structural hypotheses that guide rational protein design. This Tansley review synthesises progress in three interconnected areas: AI-driven structure prediction, protein-protein interaction modelling and computational protein design for plant immunity. We discuss how these approaches enable discovery of cognate receptor-effector pairs, inference of activation mechanisms and rational bioengineering of receptors and their targets. Beyond mutagenesis of existing recognition surfaces, we discuss emerging strategies, including de novo synthetic binders for NLR integrated domains, molecular decoys as effector traps and PROTAC-inspired effector degradation. Finally, we outline community reporting standards and open-source tools to ensure reproducibility.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 식물의 면역 반응을 이해하고 조작하는 방법에 대한 연구를 중심으로 합니다. 특히, 패턴 인식 수용체와 내부적인 핵산-바디 리스본 수용체를 통해 박테리아나 박테리아 효소를 인식하여 질병 저항을 유도하는 식물의 면역 반응에 초점을 맞추고 있습니다. 이는 식물에 이러한 수용체를 전달하는 방법을 개선하고, 새로운 수용체를 설계하여 질병 저항을 향상시키는 방법을 연구합니다.",
+      "methods": "이 연구는 인공지능 기술, 특히 단백질 구조 예측 도구를 활용하여 식물 면역 반응을 이해하고 조작하는 방법을 연구합니다. 이는 단백질 수용체, 효소 및 그들의 복합체를 유기적으로 모델링하여 구조적 가정을 생성하고, 이 가정을 바탕으로 단백질 설계를 수행하는 방법을 포함합니다. 또한, 새로운 수용체의 생성, 효소를 잡아먹는 분자 decoy, 효소를 제거하는 PROTAC 기법 등 다양한 새로운 전략을 제안합니다.",
+      "quantitative_results": "논문에서는 AI 기술이 식물 면역 반응에 대한 이해와 조작에 어떻게 활용되는지에 대한 정보를 제공합니다. 그러나 논문에서는 실험 조건이나 수치를 제공하지 않았습니다.",
+      "novelty": "이 논문은 인공지능 기술을 활용한 단백질 구조 예측, 단백질-단백질 상호 작용 모델링 및 단백질 설계에 대한 연구를 포함하여, 식물 면역 반응에 대한 이해와 조작에 있어 새로운 접근법을 제시합니다. 이는 기존 연구와 비교하여 심도가 깊고, 다양한 새로운 전략을 제안합니다.",
+      "limitations": "논문에서는 인공지능 기술의 한계와 구조 예측의 한계를 명시하지 않았습니다. 또한, 실험 조건이나 실험 결과에 대한 정보도 제공되지 않았습니다. 그러나 이러한 한계는 인공지능 기술의 발전과 식물 면역 반응에 대한 이해의 깊이에 따라 달라질 수 있습니다.",
+      "future_research": "이 논문은 인공지능 기술을 활용한 단백질 구조 예측, 단백질-단백질 상호 작용 모델링 및 단백질 설계에 대한 연구를 포함하여, 식물 면역 반응에 대한 이해와 조작에 있어 새로운 접근법을 제시합니다. 이러한 연구는 후속 연구로 이어질 수 있으며, 단백질 구조 예측의 향상, 새로운 효소 잡아먹기 decoy의 개발, 효소 제거를 위한 PROTAC 기법의 개발 등이 될 수 있습니다."
+    }
+  },
+  {
+    "id": "doi:10.64898/2026.12.05.771612",
+    "title": "Spatial Proteomics Data Analysis in Python: A Practical Guide to the SPACEc Pipeline",
+    "topic": "Protein",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Kampchen TN, van der Voort G, Holzel M, Nolan G, Tan Y.",
+    "doi": "10.64898/2026.12.05.771612",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.05.771612",
+    "abstract": "Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 SPACEc Python 패키지를 사용하여 공간 단백질 분석 데이터를 분석하는 방법을 설명합니다. 이 패키지는 사용자 친화적이고, 공간 단백질 데이터의 전 과정을 분석할 수 있도록 도와줍니다.",
+      "methods": "두 개의 공개 데이터 세트를 사용하여 데이터 준비, 품질 통제, 세포 유형 식별, 공간 분석을 가르키는 가이드를 제공합니다. 이 섹션은 SPACEc 버전 2.0.0에서 업데이트된 세포 유형 식별 기능을 보여줍니다. 이 코드 스크립트는 원시 이미지를 표와 데이터로 변환하여 출판 가능한 형태로 만듭니다.",
+      "quantitative_results": "이 논문에서는 SPACEc 패키지를 사용하여 공간 단백질 데이터를 분석하는 방법을 설명하고, 두 개의 공개 데이터 세트를 사용하여 데이터 준비, 품질 통제, 세포 유형 식별, 그리고 공간 분석을 가르킵니다. 이 연구는 SPACEc 버전 2.0.0에서 업데이트된 세포 유형 식별 기능을 보여줍니다.",
+      "novelty": "이 연구는 SPACEc Python 패키지를 사용하여 공간 단백질 데이터를 분석하는 가이드를 제공하여 다른 연구자들에게 도움이 될 것입니다. 또한, SPACEc 버전 2.0.0에서 업데이트된 세포 유형 식별 기능을 포함하여, 이는 SPACEc 패키지의 기능을 향상시킵니다.",
+      "limitations": "이 연구는 SPACEc 패키지를 사용하여 공간 단백질 데이터를 분석하는 가이드를 제공합니다. 이 연구는 SPACEc 패키지의 사용을 위한 기본적인 지식이 필요하며, 이는 이 연구에서 확인할 수 없는 사항입니다. 또한, 이 연구는 SPACEc 패키지의 특정 버전에서만 적용되는 기능을 설명합니다.",
+      "future_research": "후속 연구는 SPACEc 패키지를 사용하여 공간 단백질 데이터를 분석하는 방법을 더 깊이 연구하고, 다른 공간 단백질 분석 데이터 세트를 사용하여 SPACEc 패키지를 테스트하는 것을 제안합니다."
+    }
+  },
+  {
+    "id": "doi:10.1016/j.ymthe.2026.11.027",
+    "title": "Preclinical development of a microRNA-134 inhibitor for disease modification in focal drug-resistant epilepsy.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Riera-Ponsati L, Mamad O, Dietz AG, Hansen SN, Reynisdottir T, Tamayo CP, Higgins J, Mayer C, Bajo JS, Støvring H, Donnelly E, Kauppinen S, Henshall DC, Erler JT, Klitgaard H.",
+    "doi": "10.1016/j.ymthe.2026.11.027",
+    "pmid": "43148563",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148563/",
+    "abstract": "Epilepsy affects more than 50 million people worldwide, yet one-third of patients remain resistant to existing treatments, emphasizing the urgent need for novel therapeutic approaches with distinct mechanisms of action. Here, we report on the preclinical development of a locked nucleic acid (LNA)-modified antisense oligonucleotide (ASO) inhibitor of miR-134, a microRNA strongly implicated in epileptogenesis and drug resistance. Through a multi-tiered screening strategy, we identified an ASO, designated as NMT.001, as a potent, specific, and well-tolerated inhibitor of miR-134. A single dose of NMT.001 administered in the intra-amygdala kainic acid mouse model of drug-resistant epilepsy produced sustained seizure suppression, long-term seizure freedom, and rescued epilepsy-related comorbidities. Transcriptomic and morphometric analyses were consistent with transient de-repression of miR-134 targets preceding broader remodeling of dendritic structure within the epileptic hippocampus in NMT.001-treated mice. Widespread and durable uptake in the non-human primate (NHP) brain, including cortical and hippocampal regions, together with robust miR-134 suppression in human neurons, supports the translational potential of NMT.001 as a disease-modifying therapy for epilepsy.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 중추성 약물 저항성 뇌세정증 환자들에게 새로운 치료법을 개발하기 위한 연구입니다. 이는 현재의 치료법 중 약 1/3의 환자들이 저항한다는 점에서 중요한 의의가 있습니다.",
+      "methods": "이 연구는 뮤크로닉核酸(LNA)를 사용한 반핵산(ASO) 물질을 개발하여 miR-134을 억제하는 inhibitor를 개발했습니다. 이 연구는 여러 단계의 검증을 통해 NMT.001이라는 inhibitor가 miR-134을 효과적으로 억제하는 것을 확인했습니다. 이 inhibitor는 약물 저항성 뇌세정증 모델에서 효과적으로 작동했습니다.",
+      "quantitative_results": "NMT.001는 한 번의 용량으로 약물 저항성 뇌세정증 모델에서 지속적인 뇌세정증을 억제하고, 장기적으로 뇌세정증을 없애는 데 성공했습니다. 또한, NMT.001는 miR-134의 타겟을 일시적으로 재조정하고, 뇌세정증과 관련된 병리학적 증상을 치료하는 데 도움이 되었습니다.",
+      "novelty": "이 연구는 miR-134을 억제하는 inhibitor를 개발하는 데 성공했습니다. 이는 miR-134이 뇌세정증과 약물 저항성을 일으키는 중요한 역할을 한다는 것을 입증하는 것입니다. 이 연구는 miR-134을 억제하는 inhibitor의 효과를 확인하는 데 있어 새로운 방법을 제공합니다.",
+      "limitations": "이 연구는 miR-134을 억제하는 inhibitor의 효과를 확인하는 데 있어 새로운 방법을 제공합니다. 그러나, 이 연구는 miR-134을 억제하는 inhibitor의 실제 치료 효과를 확인하기 위해 추가적인 연구가 필요합니다. 또한, 이 연구는 miR-134을 억제하는 inhibitor가 인간 환자에게 효과적으로 작동하는지 확인하기 위해 추가적인 연구가 필요합니다.",
+      "future_research": "이 연구는 miR-134을 억제하는 inhibitor가 치료 효과를 보일 수 있는지 확인하기 위한 추가 연구가 필요합니다. 또한, 이 inhibitor가 인간 환자에게 효과적으로 작동하는지 확인하기 위한 추가 연구가 필요합니다."
+    }
+  },
+  {
     "id": "doi:10.1021/acsnano.6c00485",
     "title": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.",
     "topic": "Drug delivery",
@@ -68,7 +192,7 @@
     "pmid": "43135947",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43135947/",
-    "abstract": "Objective This review critically evaluates the expanding role of AI in advancing nanomedicine, emphasizing formulation design, nanoparticle engineering, process optimization, pharmacokinetic and pharmacodynamic prediction, and the clinical translation of AI-guided nanotherapeutics. It highlights recent advances in ML, DL, and generative AI that support data-driven decision-making throughout nanomedicine development. Significance of the Review: AI has emerged as a transformative tool for accelerating the development of nanomedicines by addressing the complexity of nanoparticle systems governed by multiple physicochemical and biological variables. Through large-scale data analysis, nonlinear predictive modeling, and in silico simulations, AI enhances formulation efficiency, reduces experimental workload, shortens development timelines, and supports personalized therapeutic strategies. Key Findings: AI has significantly improved nanocarrier design, formulation optimization, drug-delivery performance prediction, and personalized therapy. Widely used approaches include ensemble ML algorithms for formulation screening, deep neural networks for nanoparticle characterization, and reinforcement learning and Bayesian optimization for process optimization. Recent applications include lipid nanoparticles for mRNA vaccines, digital twin-assisted virtual clinical trials, and predictive modeling of nano-bio interactions. Emerging technologies such as explainable AI, federated learning, and quantum computing further enhance model transparency, data security, and computational efficiency. Conclusions AI is transforming nanomedicine by enabling faster, more accurate, and patient-centered therapeutic development. Despite challenges related to data quality, reproducibility, regulatory compliance, and ethics, continued technological advances and interdisciplinary collaboration are expected to accelerate the successful clinical translation of AI-driven nanomedicine.",
+    "abstract": "Objective This review critically evaluates the expanding role of AI in advancing nanomedicine, emphasizing formulation design, nanoparticle engineering, process optimization, pharmacokinetic and pharmacodynamic prediction, and the clinical translation of AI-guided nanotherapeutics. It highlights recent advances in ML, DL, and generative AI that support data-driven decision-making throughout nanomedicine development. Significance of the review AI has emerged as a transformative tool for accelerating the development of nanomedicines by addressing the complexity of nanoparticle systems governed by multiple physicochemical and biological variables. Through large-scale data analysis, nonlinear predictive modeling, and in silico simulations, AI enhances formulation efficiency, reduces experimental workload, shortens development timelines, and supports personalized therapeutic strategies. Key findings AI has significantly improved nanocarrier design, formulation optimization, drug-delivery performance prediction, and personalized therapy. Widely used approaches include ensemble ML algorithms for formulation screening, deep neural networks for nanoparticle characterization, and reinforcement learning and Bayesian optimization for process optimization. Recent applications include lipid nanoparticles for mRNA vaccines, digital twin-assisted virtual clinical trials, and predictive modeling of nano-bio interactions. Emerging technologies such as explainable AI, federated learning, and quantum computing further enhance model transparency, data security, and computational efficiency. Conclusions AI is transforming nanomedicine by enabling faster, more accurate, and patient-centered therapeutic development. Despite challenges related to data quality, reproducibility, regulatory compliance, and ethics, continued technological advances and interdisciplinary collaboration are expected to accelerate the successful clinical translation of AI-driven nanomedicine.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 인공지능(AI)이 신약학 분야의 발전에 미치는 영향을 평가하고, 특히 신약학의 핵심 분야인 약물 전달 분야에서의 AI 활용을 주요 연구 대상으로 한다. AI는 복잡한 나노시스템의 물리화학적 및 생물학적 변수를 해결하는 데 도움이 된다.",
@@ -802,6 +926,20 @@
     }
   },
   {
+    "id": "doi:10.1016/j.bioactmat.2026.11.014",
+    "title": "Biological barriers and material design principles for productive intracellular delivery of nucleic acid therapeutics.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-28",
+    "journal": "",
+    "authors": "Naeem A, Zhang T, Yang Y, Yang M, Huang Y.",
+    "doi": "10.1016/j.bioactmat.2026.11.014",
+    "pmid": "43150957",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150957/",
+    "abstract": "Nucleic acid therapeutics enable sequence-specific modulation of targets that are difficult to address with conventional drugs. However, delivery systems that perform well in vitro often fail to achieve comparable performance in vivo because cellular uptake does not necessarily translate into productive intracellular delivery. Intact nucleic acid must reach its site of action, which is the cytosol for small interfering RNA (siRNA) and messenger RNA (mRNA), and generally the nucleus for splice-switching oligonucleotides and genome-editing cargos. This requires passage through interdependent barriers involving systemic or local tissue distribution, cellular internalization and endosomal trafficking, where recycling, degradation and productive release compete. The relative importance of these barriers depends on administration route, cargo modality and target cell. Safety further constrains delivery, as carrier properties that enhance cellular interaction and endosomal release may also cause membrane damage, complement activation and innate immune responses. Although endosomal entrapment remains a major limitation, low escape efficiency does not necessarily preclude therapeutic activity. N-acetylgalactosamine (GalNAc)-conjugated siRNAs demonstrate how receptor-mediated uptake, chemical stability and catalytic RNA interference can compensate for limited endosomal escape. This review examines the relationships between material properties, including particle size, surface chemistry, ligand presentation and ionizable lipid apparent pKa, and quantitative measures of delivery. Approved platforms are considered to illustrate how administration route and cargo chemistry determine the principal delivery barriers. Carrier design and evaluation must ultimately prioritize functional pharmacological outcomes and manufacturability rather than uptake or endosomal escape alone.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13811305",
     "title": "Surface Chemistry-Based Nanomedicine Design in Oral Drug Delivery",
     "topic": "Drug delivery",
@@ -1163,6 +1301,20 @@
     "pmcid": "PMC13817778",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43115851/",
     "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.3389/fonc.2026.1979341",
+    "title": "GPCRs in the regulation of the immune tumor microenvironment of non-small cell lung cancer: impact on immunotherapy.",
+    "topic": "Immunity",
+    "date": "2026-11-23",
+    "journal": "",
+    "authors": "Kienzl M, Schicho R.",
+    "doi": "10.3389/fonc.2026.1979341",
+    "pmid": "43151638",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43151638/",
+    "abstract": "G protein-coupled receptors (GPCRs) are well-known pharmacological targets, and the number of new drugs acting via GPCRs is steadily rising. Their usefulness as targets for many diseases has long been recognized; however, their value for cancer therapy has only recently emerged. GPCRs play a key role in regulating and shaping the immune cell profile of the tumor microenvironment (TME), and they are highly amenable to manipulation with small molecules. Interference with these receptors in cancer may even improve response to immunotherapy with checkpoint inhibitors. In particular, targeting GPCRs in combination therapy could be helpful to improve antitumor immunity tumors with a low success rate for checkpoint inhibitor therapy, such as tumors of non-small cell lung cancer (NSCLC). A review of the recent literature indicates that antagonism of adenosine, prostaglandin, cannabinoid, and other receptors has moved into focus as a potential way to overcome immune evasion, enabling the formation of a 'hot' TME. Some of the antagonists have been already tested in clinical trials with NSCLC patients. In this review, we highlight the most promising GPCRs, whose inhibition/activation could slow tumor progression in NSCLC, and improve checkpoint inhibitor therapy. We further discuss the clinical application of drugs targeting these GPCRs in NSCLC, and their feasibility of combining them with immunotherapy.",
     "summary": "초록 기반 요약"
   },
   {
