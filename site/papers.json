@@ -1,5 +1,107 @@
 [
   {
+    "id": "PMC:PMC13846625",
+    "title": "RHO protein prenylation paradox in immune cell function and inflammation",
+    "topic": "Immunity",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Awan A, Kohil A, Akula M, Khan O.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13846625",
+    "url": "https://europepmc.org/articles/PMC13846625",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1002/adhm.72010",
+    "title": "Nanomedicine for Alzheimer's Disease: From Blood-Brain Barrier Penetration to Pathway-Specific Interventions.",
+    "topic": "Drug delivery",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Wang S, Chen H, Yin C, Lv Z, Luo W, Li X, Li F, Zhang Y, Li J, Hou H.",
+    "doi": "10.1002/adhm.72010",
+    "pmid": "43162418",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162418/",
+    "abstract": "Alzheimer's disease (AD) involves progressive neurodegeneration and several interacting pathological processes. Treatment is complicated by the restricted passage of many therapeutic agents across the blood-brain barrier (BBB). Nanomedicines can be engineered to improve brain delivery, regulate drug release, and combine agents that act on different disease mechanisms. However, most have been evaluated only in preclinical models, and sustained therapeutic efficacy remains to be established. Long-term safety, reproducible manufacturing, and heterogeneity in treatment response also require attention before clinical translation. This review summarizes advances in brain-targeted delivery and controlled release, pathway-specific interventions, and diagnostic and theranostic applications of AD nanomedicines. We discuss the translational challenges and future directions emerging from these studies. The review aims to provide a theoretical basis for the rational design of AD nanomedicines and their development into safer, more effective treatments.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "알파스테로이드 증후군은 신경학적 기능의 진행적 손상과 여러 상호작용하는 질환 과정이 포함됩니다. 치료는 혈액-뇌 장벽(BBB)을 통해 많은 치료제가 뇌로 통과하지 못하는 복잡성을 가지고 있습니다. 나노의약품은 뇌 전달을 개선하고 약물 분리 제어를 규제하며, 다양한 질환 메커니즘에 작용하는 다양한 치료제를 결합할 수 있습니다. 그러나 대부분은 전임상 모델에서만 평가되었으며, 지속적인 치료 효과는 아직 확인되지 않았습니다. BBB의 장기 안전성, 재현 가능한 제조 과정, 치료 응답의 다양성 등은 임상 전환 전까지 주의가 필요합니다. 이 리뷰는 알파스테로이드 증후군의 나노의약품을 위한 뇌 대상 전달 및 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 요약합니다. 우리는 이 연구에서 나타난 전환적 도전과 미래 방향을 논의합니다. 이 리뷰는 알파스테로이드 증후군의 나노의약품의 합리적인 설계와 임상적 효과를 높이고 안전한 치료제 개발에 대한 이론적 기반을 제공합니다.",
+      "methods": "알파스테로이드 증후군 치료의 복잡성을 이해하기 위해, 이 연구는 전임상 모델에서 나노의약품의 뇌 전달과 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다. 이 연구는 나노의약품의 뇌 대상 전달 및 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다. 이 연구는 나노의약품의 뇌 대상 전달 및 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다. 이 연구는 나노의약품의 뇌 대상 전달 및 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다.",
+      "quantitative_results": "보고된 수치와 대조군 비교는 없습니다.",
+      "novelty": "이 연구는 알파스테로이드 증후군 치료의 복잡성을 이해하기 위해, 전임상 모델에서 나노의약품의 뇌 전달과 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다. 이 연구는 알파스테로이드 증후군 치료의 복잡성을 이해하기 위해, 전임상 모델에서 나노의약품의 뇌 전달과 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다. 이 연구는 알파스테로이드 증후군 치료의 복잡성을 이해하기 위해, 전임상 모델에서 나노의약품의 뇌 전달과 제어 분리, 특정 경로 치료, 진단 및 치료학적 응용의 진보를 조사했습니다.",
+      "limitations": "이 연구는 실제 보고된 한계와 확인할 수 없는 정보를 명시하지 않았습니다. 이 연구는 실제 보고된 한계와 확인할 수 없는 정보를 명시하지 않았습니다. 이 연구는 실제 보고된 한계와 확인할 수 없는 정보를 명시하지 않았습니다. 이 연구는 실제 보고된 한계와 확인할 수 없는 정보를 명시하지 않았습니다.",
+      "future_research": "후속 연구는 알파스테로이드 증후군의 나노의약품의 합리적인 설계와 임상적 효과를 높이고 안전한 치료제 개발에 대한 이론적 기반을 제공하는 데 초점을 맞추어야 합니다. 후속 연구는 알파스테로이드 증후군의 나노의약품의 합리적인 설계와 임상적 효과를 높이고 안전한 치료제 개발에 대한 이론적 기반을 제공하는 데 초점을 맞추어야 합니다. 후속 연구는 알파스테로이드 증후군의 나노의약품의 합리적인 설계와 임상적 효과를 높이고 안전한 치료제 개발에 대한 이론적 기반을 제공하는 데 초점을 맞추어야 합니다."
+    }
+  },
+  {
+    "id": "doi:10.1021/jacs.6c12497",
+    "title": "Site-Resolved Decoding of Structure-Glycosylation Crosstalk.",
+    "topic": "Protein",
+    "date": "2026-12-09",
+    "journal": "",
+    "authors": "Lu H, Shi X, Fields L, Zhang H, Wang D, Welham NV, Li L.",
+    "doi": "10.1021/jacs.6c12497",
+    "pmid": "43156022",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156022/",
+    "abstract": "Proteome-wide analysis of the crosstalk between protein structural dynamics and post-translational modifications (PTMs) is emerging as a critical frontier in structural proteomics, offering new insights into protein structure and function. Among PTMs, glycosylation plays a pivotal role in modulating protein behavior; however, its influence on protein structure remains largely unexplored at a system-wide level. In this study, we present a site-resolved structural proteomics strategy that integrates limited proteolysis mass spectrometry (LiP-MS) with N-glycoproteomics to investigate the structural impact of N-glycosylation. We identified LiP-sensitive cleavage sites in 10 proteins, which were located within ±40 amino acids of N-glycosylation sites. These findings were validated through N-glycoproteomics experiments, supporting the biological relevance of our approach. Native de-N-glycosylation resulted in the disappearance of over 68% of previously observed LiP cleavage sites, while new sites emerged, highlighting the dynamic role of N-glycosylation in shaping protein structures. This is the first report demonstrating glycosylation-associated structural remodeling in a vitamin A deficiency model using structural proteomics. Our findings underscore the utility of advanced mass spectrometry-based proteomics in revealing PTM-governed structural modules and provide new insights into how vitamin A deficiency modulates protein architecture across tissues.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질의 구조적 동적과 포스트 트랜슬레이션 수정 사이의 교차작용을 해석하기 위한 새로운 접근법을 제시합니다. 특히, 단백질의 포스 지용화가 단백질의 구조에 미치는 영향에 초점을 맞추고 있습니다.",
+      "methods": "이 연구에서는 제한적 단백질 분해 효소 질량 분광법(LiP-MS)과 N-포스 지용화 단백질 분석(N-glycoproteomics)을 결합하여 N-포스 지용화의 구조적 영향을 조사했습니다. 10개의 단백질에서 LiP 민감한 cleavage site를 식별했습니다.",
+      "quantitative_results": "N-포스 지용화가 단백질의 구조를 어떻게 변화시키는지에 대한 새로운 통찰을 제공합니다. N-포스 지용화가 단백질의 구조를 어떻게 변화시키는지에 대한 새로운 통찰을 제공합니다.",
+      "novelty": "이 연구는 비타민 A 부족 모델에서 단백질의 구조를 어떻게 변화시키는지에 대한 첫 번째 보고서입니다. 이 연구는 단백질의 포스 지용화가 어떻게 단백질의 구조를 변화시키는지에 대한 새로운 통찰을 제공합니다.",
+      "limitations": "이 연구는 단백질의 포스 지용화가 어떻게 단백질의 구조를 변화시키는지에 대한 새로운 통찰을 제공합니다. 그러나 이 연구는 단백질의 포스 지용화가 어떻게 단백질의 구조를 변화시키는지에 대한 새로운 통찰을 제공합니다.",
+      "future_research": "후속 연구는 비타민 A 부족 모델에서 단백질의 구조를 어떻게 변화시키는지에 대한 더 깊은 이해를 제공하는 새로운 실험을 수행할 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1128/iai.00299-26",
+    "title": "Metabolites on the frontlines of the biofilm-immune battlefield.",
+    "topic": "Immunity",
+    "date": "2026-12-09",
+    "journal": "",
+    "authors": "Arumugam P, Kielian T.",
+    "doi": "10.1128/iai.00299-26",
+    "pmid": "43158685",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158685/",
+    "abstract": "Biofilm formation promotes bacterial persistence within the host and chronic infection. Biofilm-related infections present diagnostic and therapeutic challenges in clinical settings due to antibiotic tolerance and circumventing the immune response. Both bacteria and immune cells undergo metabolic reprogramming during biofilm infections that can influence disease outcomes. Host metabolites are key components of the immune response to infections that regulate inflammation and bacterial survival. Mounting evidence indicates that bacteria adapt to host-derived immunometabolites in ways that enhance biofilm formation and persistence, which may represent novel targets for therapeutic intervention. This review will discuss biofilm-leukocyte metabolic crosstalk and biofilm adaptation to immune cell metabolites to cause persistent infection.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 박테리아가 생체 내에서 생식구조를 형성하여 지속적인 감염을 일으키는 방식과, 이에 대응하는 면역반응의 메타블로틱 변화에 대해 다룹니다. 이 연구는 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 초점을 맞추고 있습니다.",
+      "methods": "논문에서는 박테리아와 면역세포 간의 메타블로틱 상호작용과 박테리아가 면역세포의 메타블로틱 물질을 어떻게 적응하는지에 대해 논의합니다. 이는 박테리아가 지속적인 감염을 일으키는 방식에 대한 이해를 높이는 데 도움이 됩니다.",
+      "quantitative_results": "논문에서는 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 대한 증거가 제시되었습니다. 그러나 논문에서는 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 대한 수치적인 결과를 제공하지 않았습니다.",
+      "novelty": "이 논문은 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 대한 새로운 이론을 제시하며, 이는 박테리아가 생체 내에서 생식구조를 형성하는 방식에 대한 이해를 높이는 데 도움이 될 수 있습니다.",
+      "limitations": "논문에서는 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 대한 연구가 아직 진행 중이며, 이에 대한 증거는 아직 부족합니다. 또한, 이 연구는 박테리아와 면역세포 간의 메타블로틱 상호작용에 대한 세부적인 이해를 제공하지는 않습니다.",
+      "future_research": "후속 연구는 박테리아가 생체로부터의 면역 메타블로틱 물질을 어떻게 적응하는지에 대한 더 깊은 이해를 위해 박테리아와 면역세포 간의 메타블로틱 상호작용에 대한 실험적 연구가 필요합니다. 또한, 박테리아가 생체 내에서 생식구조를 형성하는 방식에 대한 더 많은 이해를 위해 박테리아의 생식구조 형성 과정에 대한 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.64898/2026.12.08.772389",
+    "title": "Spatial characterization of immune cell rewiring by TLR 7-targeting nanoparticle immunotherapy underlying response and resistance in glioma models",
+    "topic": "Immunity",
+    "date": "2026-12-09",
+    "journal": "",
+    "authors": "Boztepe B, Scheck J, Alaa Edeen J, Hatscher Lr, Sinn R, Janarthana Babu G, Fischer M, Jana R, Enbergs N, Karimian-Jazi K, Schwarz D, Agardy DA, Woellner A, Perez V, Juenger S, Osidach AR, Pan C, Meister S, Ciamarone F, Althammer F, Poschke I, Schulz C, Bunse T, Bunse L, Wick W, Venkataramani V, Herold-Mende C, Rodell C, Abdollahi A, Heiland S, Schapiro D, Bendszus M, Platten M, Weidenfeld I, Breckwoldt MO.",
+    "doi": "10.64898/2026.12.08.772389",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.08.772389",
+    "abstract": "Background: Gliomas are notoriously resistant towards therapeutic intervention including immunotherapy. Scarce T cell infiltration, the recruitment of blood-borne macrophages and microglia drive immunosuppression and establish an immunosuppressive tumor microenvironment (TME). Thus, overcoming resistance by targeting the TME and mechanistically deciphering how treatment spatiotemporally rewires the immune system, is essential to improve outcome. Methods: We scrutinize cyclodextrin nanoparticles encapsulating resiquimod (CDNP-R848) in four syngeneic murine glioma models (Gl261, SB28, CT2A, 005) to characterize mechanisms of response and resistance based on spatial analysis with functional readouts. We leveraged a multimodal imaging platform consisting of in vivo MRI, correlative ex vivo whole brain tissue clearing followed by light-sheet microscopy and multiplexed immunofluorescence phenotyping. Results: we show how CDNP-R848 rewires the cellular architecture of myeloid- and T cells across spatial scales. Specifically, our data reveals that response is driven by myeloid repolarization of blood-borne, CCR2+ macrophages which drive IL-12 dependent T cell recruitment via white matter tracts. We identify the corpus callosum and alveus as routes for immune cell recruitment. Resistance across models is characterized by large numbers of CD206+ M2-like macrophages, and a model-dependent depletion of intratumoral T cells. Mechanistically, adaptive immunity is required for tumor control, as Rag2-/- mice show accelerated tumor progression and abrogation of CDNP-R848 therapeutic efficacy. Glioma regression was driven by IL-12 induction and depletion of IL-12 from the TME abrogated therapy response by inhibition of the IL-12/IL-10 axis. Conclusion: We demonstrate that TLR7-activtion elicit myeloid repolarization in human macrophages, possibly enabling clinical translation of this myeloid-targeting immunotherapy.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 glioma의 전이성과 저항성을 이해하고, TLR7 타겟화를 통해 면역 시스템을 어떻게 공간적으로 재편리하는지 분석하는 데 중점을 둔다. 이를 통해 glioma 치료의 효과를 향상시키는 데 필요한 정보를 얻을 수 있다.",
+      "methods": "네 가지 동물 모델을 사용하여 cyclodextrin nanoparticles (CDNP-R848)를 포함하는 resiquimod (R848)를 투여하여 면역 시스템의 공간적 변화를 분석했다. 이 실험은 MRI, 전기적 측정, 전이성 조직 처리, 빛 세척, 면역 발현 분석 등 다양한 방법을 사용했다.",
+      "quantitative_results": "CCR2+ 백혈병 세포가 IL-12을 통해 T 세포를 유도하고, corpus callosum과 alveus가 이 세포를 유도하는 경로를 제공했다. 또한, CD206+ M2형 백혈병 세포가 저항을 일으키고, Rag2-/- 마우스는 CDNP-R848 치료 효과가 가속화되었다.",
+      "novelty": "이 연구는 TLR7 활성화가 백혈병 세포의 재편리에 있어 인간 백혈병 세포에서도 일어나는지 확인했다. 이는 이 백혈병 세포를 타겟으로 한 면역 치료의 임상 적용 가능성을 증명하는 데 도움이 될 수 있다.",
+      "limitations": "이 연구는 동물 모델에서의 결과를 인간 환자에 대한 실제 치료에 확장하는 데 필요한 추가 연구가 필요하다. 또한, 이 연구는 백혈병 세포의 재편리가 면역 시스템의 전체적인 변화에 미치는 영향을 이해하는 데 필요한 추가 연구가 필요하다.",
+      "future_research": "이 연구는 백혈병 세포의 재편리가 glioma의 면역 시스템에 미치는 영향을 이해하는 데 필요한 추가 연구를 제안한다. 또한, 이 연구는 백혈병 세포를 타겟으로 한 면역 치료의 임상 적용 가능성을 확인하는 데 필요한 추가 연구를 제안한다."
+    }
+  },
+  {
     "id": "doi:10.1039/d6lc00791k",
     "title": "COMPLX: an autonomous robotic-microfluidic platform for combinatorial access to a million-scale lipid nanoparticle formulation space.",
     "topic": "Drug delivery",
@@ -8,7 +110,7 @@
     "authors": "Diggines B, Fletcher M, Hunter MR, Brooks NJ, Stevens MM, Elani Y.",
     "doi": "10.1039/d6lc00791k",
     "pmid": "43150858",
-    "pmcid": "",
+    "pmcid": "PMC13845399",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43150858/",
     "abstract": "Lipid nanoparticles are an essential technology for drug delivery and biophysical research, but the discovery of diverse formulations remains constrained by the throughput, flexibility, and reagent demands of current screening workflows. Recent platforms have shown that microfluidic mixing can efficiently generate small compositional libraries (∼10 2 ) by varying the ratios of a fixed set of components; however, next-generation discovery requires efficient exploration of much larger libraries (10 4 -10 6 ) of diverse particles across both chemical identity and multicomponent formulation space. To address this, here we present COMPLX (C̲O̲M̲binatorial P̲ipeline L̲ipidX̲plorer), an open-source robotic-microfluidic platform that can select from 45 component stocks, enabling programmable access to up to 14 190 distinct ternary combinations, each comprising up to 231 lipid nanoparticle compositions; an addressable design space of 2 445 345 unique formulations. We validate the platform and its core capabilities, including low-volume collection (down to 5 μL per sample in 384-well plates) and effective mRNA-LNP synthesis, before demonstrating its ability to autonomously formulate sequential discrete ternary composition spaces. By converting synthetic lipid libraries into experimentally accessible, data-rich formulation libraries, COMPLX provides a scalable solution for high-dimensional lipid nanoparticle screening. In turn, this platform can enable the screening breadth and throughput required for the discovery of particles to deliver next-generation cargoes with improved cell-type targeting and specificity.",
     "summary": "초록 기반 요약",
@@ -19,6 +121,42 @@
       "novelty": "COMPLX 플랫폼은 기존의 플랫폼보다 훨씬 더 큰 구성물 공간을 제공하며, 이는 다양한 구성물의 발굴을 위한 고차원적인 검사의 필요성을 충족한다. 또한, 저자는 COMPLX 플랫폼이 mRNA-LNP의 효과적인 제조와 자동화된 구성물 조합 공간의 형성에 대한 효율성을 입증했다고 주장한다.",
       "limitations": "저자는 COMPLX 플랫폼의 한계를 명시하지 않았으며, 이는 COMPLX 플랫폼이 현재의 연구에서 확인할 수 없는 사항일 수 있다. 예를 들어, COMPLX 플랫폼이 어떤 구성물 조합을 생성할 수 있는지, 어떤 구성물 조합이 실험에서 실패할 수 있는지 등에 대한 정보는 COMPLX 플랫폼의 사용을 통해 확인할 수 없다.",
       "future_research": "후속 연구는 COMPLX 플랫폼의 효율성을 향상시키고, 다양한 구성물의 발굴을 위한 더 큰 구성물 공간을 제공하는 새로운 구성물 조합 방법을 개발하는 것을 포함할 수 있다. 또한, COMPLX 플랫폼이 어떤 구성물 조합이 실험에서 실패할 수 있는지, 어떤 구성물 조합이 실험에서 성공할 수 있는지에 대한 데이터를 생성하는 것도 포함할 수 있다."
+    }
+  },
+  {
+    "id": "doi:10.1038/s41582-026-01305-9",
+    "title": "Tau-targeting antisense oligonucleotide slows Alzheimer disease.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-08",
+    "journal": "",
+    "authors": "Fyfe I.",
+    "doi": "10.1038/s41582-026-01305-9",
+    "pmid": "43155186",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155186/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.trecan.2026.11.006",
+    "title": "Type 2 immunity across the cancer-immunity cycle.",
+    "topic": "Immunity",
+    "date": "2026-12-08",
+    "journal": "",
+    "authors": "Li R, Feng B, Tang L.",
+    "doi": "10.1016/j.trecan.2026.11.006",
+    "pmid": "43154961",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154961/",
+    "abstract": "CD8 T cells are central mediators of antitumor immunity and major determinants of responses to cancer immunotherapy. However, the chronically inflamed tumor microenvironment progressively impairs the effector function, persistence, and adaptability of CD8 T cells. Traditionally viewed as a tissue-repair-associated program, type 2 immunity is increasingly recognized as a coordinated tissue-inflammatory program that reshapes multiple stages of the cancer-immunity cycle and determines whether chronic tumor inflammation resolves into suppression or sustained CD8 T cell antitumor immunity. In this review, we discuss how type 2 immunity regulates CD8 T cell priming, trafficking, intratumoral fitness, and memory in cancer, and highlight emerging therapeutic strategies that harness type 2 immune pathways to improve cancer immunotherapy.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 CD8 T 세포가 암 치료에 중요한 역할을 하지만, 암 환경에서 지속적으로 염증이 진행됨으로써 그 기능이 저해되는 문제점을 다루고 있습니다. 이는 암 치료의 효과성을 높이기 위한 새로운 치료 전략을 제시합니다.",
+      "methods": "논문에서는 암 치료에 대한 CD8 T 세포의 역할과 암 환경에서의 염증 과정을 중심으로 연구를 진행하였습니다. 이는 암 치료의 과정에서 암 세포와 CD8 T 세포 간의 상호 작용을 이해하는데 초점을 맞추고 있습니다.",
+      "quantitative_results": "논문에서는 암 환경에서의 염증 과정이 CD8 T 세포의 기능을 저해하는 양상을 보였으며, 이를 개선하기 위한 새로운 치료 전략이 제시되었습니다.",
+      "novelty": "이 논문은 암 치료에 있어 암 환경에서의 염증 과정이 암 치료의 효과성을 높이는 데 중요한 역할을 한다는 새로운 관점을 제시하였습니다. 이는 기존의 암 치료 전략에서 새로운 접근 방식을 제시하는 것입니다.",
+      "limitations": "논문에서는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 연구 결과를 보여주었습니다. 하지만, 이 연구는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 정확한 수치를 제공하지 않았습니다. 이에 대한 더 깊은 연구가 필요합니다.",
+      "future_research": "후속 연구에서는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 정확한 수치를 제공하는 연구가 필요합니다. 또한, 암 치료에 있어 암 환경에서의 염증 과정을 개선하기 위한 새로운 치료 전략을 실험적으로 검증하는 연구도 필요합니다."
     }
   },
   {
@@ -90,7 +228,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.05.771612",
-    "abstract": "Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
+    "abstract": "ABSTRACT Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 SPACEc Python 패키지를 사용하여 공간 단백질 분석 데이터를 분석하는 방법을 설명합니다. 이 패키지는 사용자 친화적이고, 공간 단백질 데이터의 전 과정을 분석할 수 있도록 도와줍니다.",
@@ -124,6 +262,20 @@
     }
   },
   {
+    "id": "doi:10.1002/advs.78826",
+    "title": "C-Glycoside Lipid Nanoparticle-Mediated Targeting of CLEC10A for Antigen-Presenting Cell-Directed mRNA Cancer Vaccination.",
+    "topic": "Drug delivery",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Tsukamoto R, Kudo N, Yoshida Y, Yoritate M, Kiyotani K, Tanihara T, Kikunaga Y, Teraoka H, Nishi T, Fukuoka K, Sakamoto M, Yoshii K, Hamamura K, Mayanagi K, Denda-Nagai K, Irimura T, Kusakabe T, Kunisawa J, Watanabe A, Schreiber K, Schreiber H, Kondo H, Nakamura Y, Ohdo S, Hirai G, Matsunaga N.",
+    "doi": "10.1002/advs.78826",
+    "pmid": "43146439",
+    "pmcid": "PMC13842589",
+    "url": "https://europepmc.org/articles/PMC13842589",
+    "abstract": "Messenger RNA (mRNA) therapeutics are versatile platforms for vaccines and cancer immunotherapy; however, their clinical efficacy is limited by nonspecific biodistribution and inefficient delivery to target immune cells. Conventional lipid nanoparticles (LNPs) exhibit high liver tropism, restricting effective antigen presentation. Here, a C-glycoside-linked lipid nanoparticle (KGL004-LNP) that enables selective mRNA delivery to antigen-presenting cells (APCs) through glycan-mediated recognition is reported. KGL004-LNP enhances mRNA delivery efficiency in phagocytic cells primarily through increased cellular uptake. Proteomic and glycan-binding analyses identify the C-type lectin receptor CLEC10A as the key mediator, which is confirmed by knockdown studies. In vivo, KGL004-LNP shows localized biodistribution with minimal liver accumulation and preferential targeting of Clec10a-expressing APCs. A neoantigen mRNA vaccine based on KGL004-LNP induces robust antigen-specific T cell responses, suppresses tumor growth, and prolongs survival in a murine model, whereas these effects are abolished in CLEC10A-deficient mice. These findings establish glycan-mediated receptor targeting as a design principle for LNPs and provide a platform for APC-directed mRNA cancer vaccination.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1021/acsnano.6c00485",
     "title": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.",
     "topic": "Drug delivery",
@@ -154,7 +306,7 @@
     "authors": "Liu F, Jia S, Zhang Q, Yin Y, Zhang X, Lyu C, Wang G, Shao Z, Wang S, Li H, Song W, Qu Y, Lu Y, Zheng S, Lu S, Yu R, Liu B, Zhang J.",
     "doi": "10.1080/19420862.2026.2769709",
     "pmid": "43136181",
-    "pmcid": "",
+    "pmcid": "PMC13847432",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43136181/",
     "abstract": "Recombinant protein therapeutics commonly suffer from proteolytic fragmentation, which severely compromises product quality and shelf-life. Bispecific antibodies (bsAbs) are particularly prone to such cleavage events due to their intrinsic structural flexibility. In this work, we systematically characterized a reproducible fragmentation phenomenon observed in a recombinant bsAb under thermal stress testing. Orthogonal analytical techniques collectively revealed substantial monomer loss and progressive accumulation of fragmented species upon thermal stress. Notably, this degradative pathway was unaffected by formulation excipients, agitation stress, or freeze-thaw cycling. Mass spectrometric mapping pinpointed two conserved cleavage sites located within the Fc CH2 domain. Combined results from selective protease inhibitor screening, mass spectrometry-based host cell protein proteomics, and cathepsin D spiking study unambiguously identified cathepsin D, an aspartyl protease, as the primary enzyme responsible for bsAb breakdown. Given the technical limitations of completely eliminating trace residual HCP proteases during industrial biomanufacturing, we validated several practical mitigation approaches: elevated formulation pH, reduced protein concentration, and lyophilization all effectively attenuated proteolytic fragmentation. Moreover, co-formulation with hyaluronidase enables low-concentration subcutaneous injection without exacerbating cleavage, addressing delivery hurdles of high-dose autoimmune bsAbs. Collectively, this study outlines a systematic workflow for identifying the proteolytic cause of antibody fragmentation and evaluates formulation-side mitigation strategies that may be useful for teams encountering similar challenges in early-stage bsAb development.",
     "summary": "초록 기반 요약",
@@ -202,6 +354,20 @@
       "limitations": "논문에서는 데이터의 질, 재현성, 규제 준수, 그리고 윤리적 문제 등에 대한 한계를 명시하지 않았다. 이러한 한계는 연구자들이 AI를 활용할 때 고려해야 할 중요한 사항이며, 이는 논문에서 확인할 수 없는 사항이다.",
       "future_research": "이 논문은 AI를 활용한 약물 전달 분야의 발전을 위한 후속 연구를 제안한다. 이는 AI 기법의 더 깊은 이해와 활용, 그리고 AI 기법이 약물 전달 분야에서의 발전에 미치는 영향을 더 명확하게 이해하는 데 도움이 될 것이다."
     }
+  },
+  {
+    "id": "doi:10.2174/0126673878503245261120053235",
+    "title": "A Descriptive Review on Transdermal Patch Containing Drug-Loaded Nanoparticles for the Treatment and Prevention of Squamous Cell Carcinoma of the Oral Cavity.",
+    "topic": "Drug delivery",
+    "date": "2026-12-04",
+    "journal": "",
+    "authors": "Singh A, Kaur G, Tiwari RK, Agarwal R, Agarwal M, Singh RP, Ravi KK, Kumar B.",
+    "doi": "10.2174/0126673878503245261120053235",
+    "pmid": "43155867",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155867/",
+    "abstract": "Oral Squamous Cell Carcinoma (OSCC) is a significant oral cavity malignancy and a key therapeutic challenge. Traditional therapies, such as surgery, chemotherapy, and radiotherapy, can produce systemic toxicity and side effects. Local drug delivery can potentially enhance therapeutic outcomes by allowing more drugs to reach the tumor site and less to be present systemically. The use of nanoparticles for drug delivery systems has received considerable attention owing to their ability to enhance solubility, stability, cell uptake, and controlled release of drugs. Drugloaded nanoparticles can also be incorporated into mucoadhesive buccal patches to further increase drug retention at the site of application. These systems can offer extended contact with the oral mucosa and enable local drug delivery. This review highlights the possibilities of nanoparticle-loaded mucoadhesive patches in OSCC treatment and prevention. It provides an overview of the pathophysiology and risk factors of OSCC; the limitations of conventional therapies; types of nanoparticles; drug delivery mechanisms; mucoadhesive polymers; formulation strategies; and evaluation approaches. Special focus is placed on the significance of nanoparticles in drug delivery and the possibility of mucoadhesive patches for locally acting drug therapy. Current challenges are also discussed, such as mucosal barriers, formulation stability and toxicity, manufacturing, and clinical translation. The use of mucoadhesive patches loaded with nanoparticles is a promising strategy for the localized management of OSCC; however, more pre-clinical and clinical studies are needed to determine the safety, efficacy, and therapeutic potential of this approach.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13824179",
@@ -736,7 +902,7 @@
     "authors": "Yates JR.",
     "doi": "10.7171/001c.172478",
     "pmid": "43140426",
-    "pmcid": "",
+    "pmcid": "PMC13833382",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43140426/",
     "abstract": "This Perspective is based on my lecture delivered at the 2026 ABRF Conference upon receiving the ABRF Award for Outstanding Contributions to Biomolecular Technologies. It traces a career shaped by the convergence of mass spectrometry, genomics, and proteomics. Beginning with an unlikely path from a major in zoology, through an organic chemistry course, to Donald Hunt's laboratory at the University of Virginia, I recount the early development of tandem mass spectrometry (MS/MS) for protein sequencing, including the 1986 PNAS paper establishing collision-induced dissociation as a method for peptide sequencing and the debates surrounding the adoption of triple quadrupole mass spectrometers. I then describe how the emergence of genome sequencing projects inspired the creation of SEQUEST, an algorithm that matches tandem mass spectra directly to protein sequence databases, and how the convergence of electrospray ionization, database searching, data-dependent acquisition, and multidimensional liquid chromatography gave rise to shotgun proteomics and Multidimensional Protein Identification Technology (MudPIT). The Perspective further explores the extension of these approaches to the analysis of post-translational modifications and protein structure, culminating in recent work that resolved conformational defects in the ΔF508 CFTR mutant. Reflecting on more than three decades of research, I consider the transformative impact of sustained public investment in basic science, the indispensable role of mentorship, and the recurring pattern by which advances in instrumentation enable entirely new biological questions to be asked.",
     "summary": "초록 기반 요약",
@@ -748,6 +914,20 @@
       "limitations": "논문에서는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다. 이 연구는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다.",
       "future_research": "논문은 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다. 이 연구는 ΔF508 CFTR mutant의 구조적 문제를 해결하기 위한 데이터를 제공하며, 이는 기존의 단백질 분석 방법과는 다른 접근법을 제시합니다. 이는 새로운 질문을 제기하고 있습니다."
     }
+  },
+  {
+    "id": "doi:10.1007/s11427-026-3506-y",
+    "title": "RNA therapeutics expanded: recent advances and emerging platforms.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Zhang C, Zhang B.",
+    "doi": "10.1007/s11427-026-3506-y",
+    "pmid": "43161430",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161430/",
+    "abstract": "RNA therapeutics have undergone substantial expansion in recent years, building upon the clinical success of mRNA vaccines. Key advances include antibody-oligonucleotide conjugates (AOCs) for improved extrahepatic delivery, personalized mRNA vaccines for oncology and HIV, in vivo mRNA-based CAR T-cell engineering, and programmable RNA editing platforms that enable precise and reversible transcript correction. These developments highlight the versatility of RNA-based approaches, which combine target specificity with relatively rapid design and manufacturing cycles, offering potential utility across oncology, infectious diseases, genetic disorders, and autoimmune conditions. Integration of artificial intelligence and machine learning is further accelerating progress in delivery optimization and target prediction. This review provides an update on recent technological and clinical developments in RNA therapeutics, with emphasis on emerging platforms and the translational challenges that remain to be addressed.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1093/gpbjnl/qzag107",
@@ -1064,6 +1244,20 @@
     }
   },
   {
+    "id": "doi:10.1016/j.jacbts.2026.101705",
+    "title": "From Plasma to Plaque: Pathway-Anchored Proteomics and the Search for Coronary Subphenotypes.",
+    "topic": "Protein",
+    "date": "2026-11-26",
+    "journal": "",
+    "authors": "Goonewardena SN, Menees DS.",
+    "doi": "10.1016/j.jacbts.2026.101705",
+    "pmid": "43097982",
+    "pmcid": "PMC13835646",
+    "url": "https://europepmc.org/articles/PMC13835646",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13826314",
     "title": "Search-software choice shapes the discoverable androgen receptor proximal interactome in DIA proteomics",
     "topic": "Protein",
@@ -1312,7 +1506,7 @@
     "authors": "Kienzl M, Schicho R.",
     "doi": "10.3389/fonc.2026.1979341",
     "pmid": "43151638",
-    "pmcid": "",
+    "pmcid": "PMC13842773",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43151638/",
     "abstract": "G protein-coupled receptors (GPCRs) are well-known pharmacological targets, and the number of new drugs acting via GPCRs is steadily rising. Their usefulness as targets for many diseases has long been recognized; however, their value for cancer therapy has only recently emerged. GPCRs play a key role in regulating and shaping the immune cell profile of the tumor microenvironment (TME), and they are highly amenable to manipulation with small molecules. Interference with these receptors in cancer may even improve response to immunotherapy with checkpoint inhibitors. In particular, targeting GPCRs in combination therapy could be helpful to improve antitumor immunity tumors with a low success rate for checkpoint inhibitor therapy, such as tumors of non-small cell lung cancer (NSCLC). A review of the recent literature indicates that antagonism of adenosine, prostaglandin, cannabinoid, and other receptors has moved into focus as a potential way to overcome immune evasion, enabling the formation of a 'hot' TME. Some of the antagonists have been already tested in clinical trials with NSCLC patients. In this review, we highlight the most promising GPCRs, whose inhibition/activation could slow tumor progression in NSCLC, and improve checkpoint inhibitor therapy. We further discuss the clinical application of drugs targeting these GPCRs in NSCLC, and their feasibility of combining them with immunotherapy.",
     "summary": "초록 기반 요약"
@@ -5642,7 +5836,7 @@
     "authors": "Roy R, Kerl K.",
     "doi": "10.1093/neuonc/noag168",
     "pmid": "42872492",
-    "pmcid": "",
+    "pmcid": "PMC13842061",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42872492/",
     "abstract": "Pediatric brain tumors (PBTs) remain a leading cause of cancer-related mortality in children, underscoring the need for more effective therapeutic strategies. These tumors arise from disrupted neurodevelopmental programs and evolve within a developmentally constrained immune landscape that is tolerogenic, epigenetically plastic, and susceptible to tumor-mediated co-option. Increasing evidence indicates that, besides molecular heterogeneity, the tumor immune microenvironment critically influences clinical outcomes. Despite its therapeutic promise, immunotherapy has yet to demonstrate consistent clinical benefit in most PBTs, highlighting the need for rational multimodal strategies guided by deeper understanding of tumor-immune interactions in the developing brain. To provide a comprehensive perspective on fetal immune ontogeny and its tumor-driven dysregulation, we used medulloblastoma, pediatric gliomas, atypical teratoid/rhabdoid tumors, and ependymoma as representative entities. Drawing on insights from developmental neurobiology, tumor immunology, and emerging multi-omic studies, we outline how PBTs exploit physiological immune maturation programs to establish immune evasion, sustain chronic inflammation, and promote therapy resistance. We further discuss emerging multimodal immunotherapeutic strategies and next-generation chimeric antigen receptor (CAR) T-cell approaches currently under clinical investigation. In addition, we highlight therapeutic avenues such as targeting tumor-associated myeloid populations and key inflammatory regulators that may offer promising opportunities for future clinical translation. We believe this Review will help address current limitations in preclinical models, improve patient stratification, and guide rational design of therapeutic strategies.",
     "summary": "초록 기반 요약",
