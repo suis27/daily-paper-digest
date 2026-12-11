@@ -36,6 +36,72 @@
     }
   },
   {
+    "id": "doi:10.1093/protein/gzag037",
+    "title": "Rapid sequence-based screening of structure-disrupting protein mutations.",
+    "topic": "Protein",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Oh J, Roy RS, Qian X, Yoon BJ.",
+    "doi": "10.1093/protein/gzag037",
+    "pmid": "43165153",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165153/",
+    "abstract": "Recent advances in AI-based protein structure prediction have dramatically reduced the cost of obtaining three-dimensional protein models and have become integral to modern protein engineering workflows. However, full structure prediction remains computationally prohibitive in high-throughput settings for mutation-based protein engineering, where thousands of candidate variants may need to be evaluated. In many such scenarios, the primary objective is not to resolve the complete structure of a candidate mutant, but rather to identify whether the introduced mutations are likely to induce substantial structural changes for rapid down-selection of candidates that conserve the wildtype structure. Protein language models (PLMs), trained solely on unlabeled natural protein sequence data, are known to encode rich structural information within their hidden representations. Motivated by this observation, we investigate a range of sequence-based ranking metrics derived from PLMs as efficient surrogates for structural deformation prediction. Through systematic evaluation across multiple proteins, mutation regimes, and structure-prediction backbones, we show that embedding distance-particularly the $L^{1}$ distance between representations-provides a robust and computationally efficient signal for identifying structure-disrupting mutations. Our results demonstrate that sequence-level screening can substantially reduce the need for expensive structure prediction while preserving sensitivity to large structural perturbations, thereby providing the means to significantly speed up mutation-based protein design.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 AI 기반 단백질 구조 예측의 발전을 통해 단백질 변이 기반 엔지니어링의 비용을 크게 줄이고, 구조 변화를 예측하는 데 필요한 복잡한 계산을 줄이기 위한 방법을 개발하고자 함이다. 특히, 단백질 변이가 구조 변화를 일으키는지 여부를 빠르게 판별하는 데 초점을 맞추고 있다.",
+      "methods": "연구자들은 단백질 언어 모델을 사용하여 단백질의 순서를 기반으로 한 순위 지표를 개발하고, 이를 통해 구조 변화를 예측하는 데 사용할 수 있는 신속하고 효율적인 신호를 찾는 데 집중했다. 이들은 다양한 단백질, 변이 조건 및 구조 예측 기반 백본을 통해 평가되었다.",
+      "quantitative_results": "연구 결과는 단백질의 순서가 구조 변화를 일으키는 변이를 식별하는 데 유연하고 계산적으로 효율적인 신호를 제공한다는 것을 보여주었다. 이는 구조 예측을 비용 효율적으로 줄이고, 큰 구조적 변화를 감지하는 데 필요한 민감성을 유지하면서 변이 기반 단백질 설계를 크게 가속화할 수 있다는 것을 보여준다.",
+      "novelty": "이 연구는 단백질 언어 모델을 순서 기반 순위 지표로 사용하여 구조 변화를 예측하는 데 사용할 수 있는 신속하고 효율적인 신호를 제공하는 새로운 접근법을 제시한다. 이는 단백질 변이 기반 엔지니어링의 비용을 크게 줄이고, 구조 변화를 빠르게 판별하는 데 필요한 복잡한 계산을 줄이는 데 기여할 것이다.",
+      "limitations": "연구자들은 단백질 언어 모델이 단백질의 구조 정보를 완전히 이해하는 데 필요한 양적 정보를 제공하지 않는다는 한계를 명시했다. 또한, 구체적인 변이 유형이나 구조 변화의 크기에 대한 정보는 연구에서 확인할 수 없다고 밝혔다.",
+      "future_research": "후속 연구는 이 연구의 결과를 더 많은 단백질과 다양한 변이 조건에 적용하여 더 넓은 범위에서의 효과를 확인하고, 구조 변화를 예측하는 신속하고 효율적인 방법을 개발하는 데 집중할 수 있다."
+    }
+  },
+  {
+    "id": "doi:10.1002/pmic.70213",
+    "title": "Advancing Proteomics With DIA and AI: A Review and Insights From the Third AOHUPO Online Educational Series.",
+    "topic": "Protein",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Zhou M, Guo G, Zeng WF, Hashim Z, Ma W, Xu J, Wu W, Chi H, Liu C, Shao W, Ye Z, Wang H, Ye H, Zheng J, Guo T, Grey AC, Molloy MP, Kwon HJ, Ishihama Y, Low TY, Xu P, He F, Poon TCW.",
+    "doi": "10.1002/pmic.70213",
+    "pmid": "43168103",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43168103/",
+    "abstract": "Since 2021, the Asia-Oceania Human Proteome Organization (AOHUPO) has hosted its Online Educational Series (OES) to promote education and collaboration in proteomics. The third event, held in November 2024, centered on Data-Independent Acquisition (DIA) and Artificial Intelligence (AI). It featured eight seminars and a panel discussion by global experts, and attracted 698 registrants from 25 countries and regions. This article distills key insights from the speakers, summarizes the proceedings, and weaves in major advancements in DIA and AI proteomics to create a timely, comprehensive educational resource. It provides an in-depth overview of DIA proteomics, from its inception in 2004 to key evolutions like SWATH MS and direct DIA, which deliver superior reproducibility, sensitivity, and reduced bias compared to Data-Dependent Acquisition (DDA). DIA workflows are detailed, encompassing library-based and library-free approaches, alongside analytical tools supporting post-translational modification (PTM) studies, deep plasma profiling, and single-cell proteomics. Recent breakthroughs leveraging AI via deep learning are highlighted, enhancing efficiency, quantification, PTM prediction, de novo peptide sequencing, immunopeptide prediction and identification, and exploration of the \"dark proteome\". Quality control in DIA-based quantitative proteomics receives emphasis, addressing system suitability, batch effects, and traditional plus AI-driven fault detection methods essential for clinical reproducibility and plasma standardization. Expert panel insights are incorporated. Additionally, the article explores AI's expanding influence in proteomics, covering structural biology, database-driven protein/peptide identification, de novo peptide sequencing, and protein language models, with applications in protein-protein interaction prediction, peptide drug design, antibody-antigen modelling, T cell receptor-epitope binding prediction, and DIA workflows. Finally, it examines persistent challenges and promising future directions in this dynamic field, with particular attention to the evolving needs of proteomics education and multi-omics integration across the Asia-Oceania region.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 DIA와 AI를 활용한 단백질 분석의 발전을 조망하고, 이를 통해 단백질 연구의 새로운 이해를 제공하고자 합니다. 이를 위해 전문가들의 발표와 세미나 내용을 요약하고, DIA와 AI의 단백질 분석에 대한 중요한 진보를 소개합니다.",
+      "methods": "DIA와 AI를 활용한 단백질 분석의 발전을 조망하며, DIA의 역사와 진화, DIA와 DDA의 비교, PTM 연구, 단백질 단일 셀 분석, AI를 활용한 분석 방법, 질량 분석 기반 단백질/단백질 인식, 단백질 언어 모델 등 다양한 방법을 다룹니다.",
+      "quantitative_results": "이 논문에서는 DIA와 AI의 단백질 분석에 대한 진보를 소개하며, 이는 DDA와의 비교를 통해 단백질 분석의 향상을 보여줍니다.",
+      "novelty": "이 논문에서는 DIA와 AI를 활용한 단백질 분석의 진보를 소개하며, 이는 기존 연구와 비교하여 새로운 이해를 제공합니다. 특히, AI를 활용한 분석 방법의 효율성, 정량화, PTM 예측, 신생 단백질 분석, 면역단백질 예측 및 식별 등이 주요한 진보입니다.",
+      "limitations": "이 논문에서는 AI를 활용한 단백질 분석의 한계를 제시하며, 이는 AI의 활용 범위와 한계를 이해하는 데 도움이 됩니다. 또한, AI의 구체적인 구현 방법과 결과를 확인할 수 없다는 한계가 있습니다.",
+      "future_research": "이 논문은 AI의 확장적 영향에 대한 연구를 제안하며, 단백질-단백질 상호 작용 예측, 단백질-단백질 설계, 항원-항체 모델링, T세포 리ceptor- epitope 결합 예측, DIA 작업 프로세스 등에 대한 연구가 포함됩니다. 또한, 이 분야의 지속적인 발전과 다량자 분석의 통합에 대한 연구도 중요합니다."
+    }
+  },
+  {
+    "id": "doi:10.21203/rs.3.rs-11803196/v1",
+    "title": "A framework for testing the safety and immunomodulatory potential of Polistes dominula venom peptides in allergic asthma",
+    "topic": "Immunity",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Ali AT.",
+    "doi": "10.21203/rs.3.rs-11803196/v1",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.21203/rs.3.rs-11803196/v1",
+    "abstract": "Abstract Background: Allergic asthma is a chronic inflammatory airway disease in which type 2 inflammation plays a central role in many patients. Inhaled corticosteroids and biologic therapies have improved outcomes, but durable modification of the underlying allergic immune response remains challenging. Allergen immunotherapy demonstrates that controlled antigen exposure can modify allergic disease, and venom immunotherapy is a well-established model of tolerance induction in Hymenoptera venom allergy. However, venom immunotherapy-induced tolerance is largely allergen-specific and cannot be assumed to extend to unrelated aeroallergens. Main body: The aim is to propose a testable, safety-first framework for evaluating venom-derived peptides as candidate immunomodulators in allergic asthma. We hypothesize that selected peptides derived from Polistes dominula venom may possess intrinsic immunomodulatory properties capable of promoting regulatory immune pathways and reducing pathological type 2 inflammation. Candidates would be protein-derived designed peptides from the venom proteome. A secondary hypothesis is that appropriately selected peptides may contribute to selective modification of allergen-associated immune responses when encountered alongside a relevant allergen such as house dust mite (HDM). We propose a three-stage experimental framework: (1) molecular discovery using venom proteomic data and computational prioritization; (2) human immune-cell evaluation, with safety clearance (basophil and mast-cell activation) required before functional and specificity studies; and (3) experimental proof of concept in HDM-induced allergic airway inflammation in mice, with reproducible basophil or mast-cell activation as a stop rule for any candidate. The framework explicitly distinguishes generalized immune suppression, peptide-specific immune regulation, and allergen-associated immune regulation, with illustrative safety and efficacy criteria to be finalized in a registered protocol. A short-term reduction in the house dust mite response is called allergen-associated regulation only if it persists after washout and rechallenge with unrelated responses preserved. Conclusions: This hypothesis does not claim that wasp venom or venom-derived peptides can cure asthma. It identifies venom molecular diversity as a potential source of novel immunomodulatory molecules and proposes a testable pathway for their discovery and validation. This hypothesis-based review is an unvalidated research proposal: no candidate peptides have been selected or tested, and the thresholds and schedules described are illustrative.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 알레르기성 호흡기염 환자들의 알레르기 반응을 조절할 수 있는 단백질 합성물의 안전성과 면역 조절 잠재력을 평가하기 위한 실험 설계를 제안합니다. 이는 알레르기성 호흡기염 치료에 대한 새로운 잠재력을 탐색하고, 기존 연구에서 보장되지 않은 안전성과 효과성을 확인하기 위한 것입니다.",
+      "methods": "이 연구는 벌의 벌레 합성물 데이터와 계산 기반 우선 순위를 사용하여 단백질 합성물의 분자 발견 단계를 포함합니다. 인간 면역 세포의 평가를 통해 안전성을 확인하고, 알레르기 성 호흡기염을 유발하는 관련 알레르겐과 함께 발견된 단백질 합성물이 알레르기 반응을 어떻게 조절하는지 확인합니다. 이 연구는 세포의 기저면역 조절, 단백질 합성물의 특정 면역 조절, 알레르기 성 반응을 유발하는 알레르겐에 대한 면역 조절을 구분합니다.",
+      "quantitative_results": "이 연구에서는 벌의 벌레 합성물 데이터를 사용하여 벌의 벌레 합성물이 알레르기 성 호흡기염을 조절할 수 있는 잠재력을 평가했습니다. 이 결과는 아직 확인되지 않았습니다.",
+      "novelty": "이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 조절할 수 있는 잠재력을 탐색하는 새로운 방법을 제안합니다. 이는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 새로운 잠재력을 탐색하는 것입니다.",
+      "limitations": "이 연구는 아직 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하지 않았습니다. 또한, 이 연구는 아직 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하지 않았습니다.",
+      "future_research": "이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하기 위해 추가 연구가 필요합니다. 이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하기 위해 추가 연구가 필요합니다."
+    }
+  },
+  {
     "id": "doi:10.1021/jacs.6c12497",
     "title": "Site-Resolved Decoding of Structure-Glycosylation Crosstalk.",
     "topic": "Protein",
@@ -102,6 +168,28 @@
     }
   },
   {
+    "id": "doi:10.1016/j.bioorg.2026.110881",
+    "title": "Antibody-oligonucleotide conjugates: From conjugation chemistry to precision nucleic acid therapeutics.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-09",
+    "journal": "",
+    "authors": "Pandey A, Jain N, Saoji SD, Mutalik S.",
+    "doi": "10.1016/j.bioorg.2026.110881",
+    "pmid": "43166246",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166246/",
+    "abstract": "Antibody-oligonucleotide conjugates (AOCs) combine antibody-mediated targeting with the sequence-specific activity of therapeutic oligonucleotides. This review connects conjugation and linker chemistry with biological performance, manufacturing, and analytical control, incorporating sustainability criteria and potential artificial intelligence applications. Published studies were critically reviewed to compare AOC conjugation strategies and linker designs with respect to biological performance, manufacturability, and analytical control. Preclinical comparisons illustrate the importance of molecular design: increasing siRNA loading from one to two molecules per antibody increased plasma clearance approximately fivefold, while external attachment of a 5-kDa polyethylene glycol chain improved skeletal-muscle delivery approximately fivefold in selected constructs. Major conjugation strategies and cleavable and non-cleavable linkers are critically compared in relation to product heterogeneity, plasma stability, intracellular processing, and payload activity. Manufacturing considerations encompass purification, characterization, formulation, and lifecycle control. Sustainability criteria and validation requirements for artificial intelligence are also examined. By distinguishing established AOC evidence from approaches requiring further validation, this review provides a basis for selecting conjugation strategies that balance biological function, product quality, process robustness, and environmental performance.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 항바이오 병합체인 아노비우트-오로나이도 병합체(AOCs)의 병합화와 링크어 화에 대한 연구를 중심으로, 이를 통해 약물 전달 시스템의 효율성을 향상시키고, 생물학적 성능, 제조, 분석 제어를 개선하는 데 초점을 맞추고 있습니다.",
+      "methods": "논문은 병합화와 링크어 화에 대한 화학적 접근법을 분석하였으며, 생물학적 성능, 제조 과정, 분석 제어를 포함한 다양한 측면을 고려하였습니다. 또한, 생물학적 성능, 제조성, 분석 제어를 개선하기 위한 다양한 병합화 전략과 링크어 설계를 비교하였습니다.",
+      "quantitative_results": "논문에서는 siRNA의 항바이오 병합체에의 로딩량이 한 개에서 두 개로 증가할 때, 혈청 clearance가 약 5배 증가하였으며, 5kDa의 폴리에스테르 글리콜이 외부에 결합될 때, 특정 구조체의 근육 조직에의 전달이 약 5배 증가하였음을 보여주었습니다.",
+      "novelty": "이 논문은 병합화와 링크어 화에 대한 새로운 접근법을 제시하였으며, 이는 기존 연구에서 병합화와 링크어 화에 대한 연구가 이루어진 것과는 차별화된 측면을 가지고 있습니다.",
+      "limitations": "논문에서는 병합화와 링크어 화에 대한 다양한 측면을 고려하였으나, 병합화와 링크어 화에 대한 실험 조건, 병합화와 링크어 화에 대한 생물학적 성능, 병합화와 링크어 화에 대한 제조성, 병합화와 링크어 화에 대한 분석 제어에 대한 정보는 확인할 수 없는 사항으로 제시되었습니다.",
+      "future_research": "논문은 병합화와 링크어 화에 대한 다양한 측면을 고려하였으나, 병합화와 링크어 화에 대한 실험 조건, 병합화와 링크어 화에 대한 생물학적 성능, 병합화와 링크어 화에 대한 제조성, 병합화와 링크어 화에 대한 분석 제어에 대한 정보는 아직 확인되지 않은 사항으로 제시되었습니다. 이러한 한계를 극복하기 위해, 병합화와 링크어 화에 대한 실험 조건, 병합화와 링크어 화에 대한 생물학적 성능, 병합화와 링크어 화에 대한 제조성, 병합화와 링크어 화에 대한 분석 제어에 대한 연구가 필요합니다."
+    }
+  },
+  {
     "id": "doi:10.1039/d6lc00791k",
     "title": "COMPLX: an autonomous robotic-microfluidic platform for combinatorial access to a million-scale lipid nanoparticle formulation space.",
     "topic": "Drug delivery",
@@ -158,6 +246,20 @@
       "limitations": "논문에서는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 연구 결과를 보여주었습니다. 하지만, 이 연구는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 정확한 수치를 제공하지 않았습니다. 이에 대한 더 깊은 연구가 필요합니다.",
       "future_research": "후속 연구에서는 암 환경에서의 염증 과정이 암 치료에 미치는 영향에 대한 정확한 수치를 제공하는 연구가 필요합니다. 또한, 암 치료에 있어 암 환경에서의 염증 과정을 개선하기 위한 새로운 치료 전략을 실험적으로 검증하는 연구도 필요합니다."
     }
+  },
+  {
+    "id": "doi:10.1016/j.colsurfb.2026.116398",
+    "title": "Disentangling protein structural, interactome, and membrane lipid remodeling in Saccharomyces cerevisiae responses to enzyme coronas of nanocatalysts.",
+    "topic": "Protein",
+    "date": "2026-12-08",
+    "journal": "",
+    "authors": "Zheng ZY, Xie G, Liu WL, Shen ZH, Feng CH.",
+    "doi": "10.1016/j.colsurfb.2026.116398",
+    "pmid": "43166321",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166321/",
+    "abstract": "The enzyme corona redefines the biological identity of nanobiocatalysts, yet how its chemical properties are decoded by microbes at the levels of protein structure, interaction, and abundance, remains largely unknown. Tri-enzyme nanobiocatalysts (nano-Fe₃O₄@SiO₂-APTES covalently decorated with endoglucanase, cellobiohydrolase I, and β-glucosidase) engineered at three enzyme-to-carrier ratios (20, 100, 180 mg g-1), which differed in ζ-potential, the apparent elastic modulus of the nanocarrier-corona composite and surface hydrophobicity, were prepared. Upon incubation in fermentation broth, the nanobiocatalysts acquired a chemically detectable secondary fermentation corona which is partly composed of biomass-derived phenolics. This thin fermentation corona did not significantly alter the surface properties of enzyme coronas within 72 h. During wheat bran fermentation, nanobiocatalysts with different enzyme-to-carrier ratios but equalized total enzyme activity selectively altered ethanol yields without perturbing quorum-sensing signal molecules. Quantitative proteomics detected significant abundance changes in only 3.2% of detected proteins, whereas limited proteolysis-mass spectrometry (LiP-MS) revealed structural remodeling in 14.1% of the proteome, indicating a nearly 4.4-fold larger response. Chemical cross-linking mass spectrometry (XL-MS) identified numerous potential interactions absent from BioGRID and STRING. Notably, structural, potential interaction, and abundance alterations revealed parallel and non-redundant regulatory mechanisms. Structurally remodeled proteins that could not be attributed to potential interaction rewiring were predominantly enzymes, including the sterol biosynthetic enzyme ERG26; consistently, lipidomics confirmed corona-dependent remodeling of plasma membrane lipids. Collectively, structural proteomics demonstrates markedly greater sensitivity than abundance-based proteomics in reporting cellular responses, revealing multiple mechanisms by which S. cerevisiae translates nano-interfacial cues into proteome-wide functional adaptation. The affected proteins also provide candidate targets for compatibility engineering.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1038/s41592-026-03340-2",
@@ -228,7 +330,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.05.771612",
-    "abstract": "ABSTRACT Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
+    "abstract": "Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 SPACEc Python 패키지를 사용하여 공간 단백질 분석 데이터를 분석하는 방법을 설명합니다. 이 패키지는 사용자 친화적이고, 공간 단백질 데이터의 전 과정을 분석할 수 있도록 도와줍니다.",
@@ -930,6 +1032,20 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1002/ddr.70407",
+    "title": "Advances in Brain-Targeted Drug Delivery Strategies for the Central Nervous System.",
+    "topic": "Drug delivery",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Zhao Y, Cui Y, Zhao Z.",
+    "doi": "10.1002/ddr.70407",
+    "pmid": "43164739",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164739/",
+    "abstract": "Central nervous system (CNS) diseases, including brain tumors, neurodegenerative disorders, and cerebrovascular conditions, present significant clinical challenges due to protective brain barrier systems, especially the blood-brain barrier (BBB), which restricts the delivery of most therapeutic agents to the brain. This article provides a comprehensive review of the structural and functional characteristics of the brain barrier, the physicochemical factors influencing drug permeation across the BBB and the recent strategies developed to increase drug delivery to the CNS. The key approaches discussed include chemical delivery systems, such as dihydropyridine and thiamine disulfide-based prodrug platforms; receptor-mediated transport targeting insulin, transferrin, and low-density lipoprotein receptors; and carrier-mediated systems exploiting glucose (GLUT1), amino acid (LAT1), choline (CHT), monocarboxylate (MCT), nucleoside (CNT), and vitamin C (SVCT2) transporters. Additionally, this review highlights emerging nanotechnological solutions, including ligand-modified liposomes and nanoparticles, which offer improved brain targeting, controlled release, and reduced systemic toxicity. Despite considerable progress, most brain-targeted delivery systems remain in preclinical stages, underscoring the need for continued research to translate these innovations into clinically effective therapies for CNS disorders.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1093/gpbjnl/qzag107",
     "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
     "topic": "Protein",
@@ -1269,6 +1385,20 @@
     "pmcid": "PMC13826314",
     "url": "https://europepmc.org/articles/PMC13826314",
     "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.3389/fbioe.2026.1952437",
+    "title": "Artificial intelligence meets nanomedicine: a new era in cancer treatment and diagnosis.",
+    "topic": "Drug delivery",
+    "date": "2026-11-25",
+    "journal": "",
+    "authors": "Singh A, Kumar P, Siddharth, Kukreti R, Saso L, Kaushik M.",
+    "doi": "10.3389/fbioe.2026.1952437",
+    "pmid": "43163118",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163118/",
+    "abstract": "Artificial intelligence (AI), particularly in the field of nanomedicine, is rapidly revolutionizing the design, prediction, and application of nanoparticles at the nanoscale with great precision in oncology. Cancer is one of the primary causes of death worldwide, and though nanomedicine offers great promise in the treatment and diagnosis of various types of cancer, yet there are a number of challenges associated with it. The complexity of the tumor microenvironment, uncontrolled nanoparticle-cell interactions, and variable therapeutic outcomes present a complex problem that requires advanced analytical capabilities to solve them. AI, particularly machine learning (ML) and deep learning (DL), provides sophisticated methodologies to address these challenges through the analysis of extensive biological datasets, forecasting the biodistribution of nanoparticles, and discovering novel therapeutic targets. AI-based nanomedicine in oncology is transforming drug delivery systems like liposomes, polymeric nanoparticles, dendrimers, quantum dots, and exosomes by enhancing precision, minimizing toxicity, and enabling real-time monitoring of therapeutic outcomes. AI-driven predictive models have expedited the development of nanoparticle-based imaging probes and biosensors for cancer diagnosis. The integration of AI with high-throughput screening, molecular dynamics simulations, omics-based methodologies, and patient-derived data has uncovered novel prospects for cancer nanomedicine, customizable to specific genetic and phenotypic traits. However, several challenges must be resolved prior to the application of AI-driven nanomedicine in addressing the intricate issues related to the diagnosis and treatment of diverse cancer types. This review discusses that how AI and nanotechnology work together in oncology, especially when it comes to designing drugs, delivering them, and diagnosing different types of cancer.",
     "summary": "초록 기반 요약"
   },
   {
