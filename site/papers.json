@@ -1,5 +1,27 @@
 [
   {
+    "id": "doi:10.64898/2026.12.09.772657",
+    "title": "RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics",
+    "topic": "Nucleic acids",
+    "date": "2026-12-11",
+    "journal": "",
+    "authors": "Chang R, Li Y, Fang Y, Zhang K.",
+    "doi": "10.64898/2026.12.09.772657",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.09.772657",
+    "abstract": "Efficient nuclear delivery remains a key challenge for oligonucleotide therapeutics targeting nuclear RNA. Inspired by naturally occurring RNA localization mechanisms, we developed RNA hexamer motifs that recruit endogenous nucleocytoplasmic shuttling RNA-binding proteins (RBPs) to promote nuclear accumulation. Using hnRNPA1 as a model RBP, we identified a high-affinity RNA hexamer, R1, and generated chemically optimized derivatives. RBP profiling and functional perturbation studies implicated hnRNPA1 and hnRNPA2B1 in R1-mediated nuclear accumulation, while transcriptome-wide analyses revealed limited perturbations in gene expression and alternative splicing. Motif incorporation enhanced antisense oligonucleotide- and small interfering RNA-mediated modulation of nuclear RNA targets in vitro and in vivo. Integration of R1 with a bottlebrush polymer-assisted delivery platform increased exon 53 skipping approximately threefold across muscle tissues in a mouse model of Duchenne muscular dystrophy relative to the corresponding R1-free formulation. These findings establish RNA-based nuclear targeting as a modular delivery strategy, extending the sequence programmability of oligonucleotide therapeutics from molecular target recognition to subcellular localization.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 핵산 therapeutics의 효율적인 세포 내 배출을 향상시키기 위한 새로운 방법을 개발하고자 합니다. 특히, 핵산 therapeutics가 대상 RNA를 타겟으로 하는 세포 내 배출 문제를 해결하기 위한 것입니다.",
+      "methods": "이 연구에서는 핵산 therapeutics의 세포 내 배출을 향상시키기 위해 핵산 hexamer motif를 개발하였습니다. 이 motif는 naturally occurring RNA localization mechanism을 모방하여 핵산 therapeutics를 효과적으로 배출할 수 있는 핵산 binding protein을 유도하였습니다. 이 연구에서는 핵산 therapeutics를 배출하는 핵산 binding protein인 hnRNPA1을 모델로 사용하였습니다.",
+      "quantitative_results": "이 연구에서는 hnRNPA1과 hnRNPA2B1을 통해 핵산 therapeutics가 핵으로 이동하는 것을 확인하였습니다. 또한, 이 연구에서는 핵산 therapeutics가 핵으로 이동하는 것을 증명하기 위해 배출을 위한 플랫폼을 개발하였습니다.",
+      "novelty": "이 연구는 핵산 therapeutics의 세포 내 배출을 향상시키는 새로운 방법을 제시하였습니다. 이 방법은 핵산 therapeutics의 세포 내 배출을 핵산 binding protein을 통해 유도하는 것입니다. 이 연구는 핵산 therapeutics의 세포 내 배출을 향상시키는 새로운 방법을 제시하였습니다.",
+      "limitations": "이 연구에서는 핵산 therapeutics의 세포 내 배출을 유도하는 핵산 binding protein의 작용을 확인하였습니다. 그러나 이 연구에서는 이 핵산 binding protein이 실제로 핵산 therapeutics를 유도하는 방법을 구체적으로 설명하지 않았습니다. 또한, 이 연구에서는 이 방법이 실제 환경에서 효과적인 방법임을 확인하지 않았습니다.",
+      "future_research": "이 연구에서는 이 방법이 실제 환경에서 효과적인 방법임을 확인하기 위해 추가적인 연구가 필요합니다. 또한, 이 방법이 다른 핵산 therapeutics에 적용될 수 있는지 확인하기 위한 연구도 필요합니다."
+    }
+  },
+  {
     "id": "PMC:PMC13846625",
     "title": "RHO protein prenylation paradox in immune cell function and inflammation",
     "topic": "Immunity",
@@ -258,8 +280,16 @@
     "pmid": "43166321",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43166321/",
-    "abstract": "The enzyme corona redefines the biological identity of nanobiocatalysts, yet how its chemical properties are decoded by microbes at the levels of protein structure, interaction, and abundance, remains largely unknown. Tri-enzyme nanobiocatalysts (nano-Fe₃O₄@SiO₂-APTES covalently decorated with endoglucanase, cellobiohydrolase I, and β-glucosidase) engineered at three enzyme-to-carrier ratios (20, 100, 180 mg g-1), which differed in ζ-potential, the apparent elastic modulus of the nanocarrier-corona composite and surface hydrophobicity, were prepared. Upon incubation in fermentation broth, the nanobiocatalysts acquired a chemically detectable secondary fermentation corona which is partly composed of biomass-derived phenolics. This thin fermentation corona did not significantly alter the surface properties of enzyme coronas within 72 h. During wheat bran fermentation, nanobiocatalysts with different enzyme-to-carrier ratios but equalized total enzyme activity selectively altered ethanol yields without perturbing quorum-sensing signal molecules. Quantitative proteomics detected significant abundance changes in only 3.2% of detected proteins, whereas limited proteolysis-mass spectrometry (LiP-MS) revealed structural remodeling in 14.1% of the proteome, indicating a nearly 4.4-fold larger response. Chemical cross-linking mass spectrometry (XL-MS) identified numerous potential interactions absent from BioGRID and STRING. Notably, structural, potential interaction, and abundance alterations revealed parallel and non-redundant regulatory mechanisms. Structurally remodeled proteins that could not be attributed to potential interaction rewiring were predominantly enzymes, including the sterol biosynthetic enzyme ERG26; consistently, lipidomics confirmed corona-dependent remodeling of plasma membrane lipids. Collectively, structural proteomics demonstrates markedly greater sensitivity than abundance-based proteomics in reporting cellular responses, revealing multiple mechanisms by which S. cerevisiae translates nano-interfacial cues into proteome-wide functional adaptation. The affected proteins also provide candidate targets for compatibility engineering.",
-    "summary": "초록 기반 요약"
+    "abstract": "The enzyme corona redefines the biological identity of nanobiocatalysts, yet how its chemical properties are decoded by microbes at the levels of protein structure, interaction, and abundance, remains largely unknown. Tri-enzyme nanobiocatalysts (nano-Fe₃O₄@SiO₂-APTES covalently decorated with endoglucanase, cellobiohydrolase I, and β-glucosidase) engineered at three enzyme-to-carrier ratios (20, 100, 180 mg g -1 ), which differed in ζ-potential, the apparent elastic modulus of the nanocarrier-corona composite and surface hydrophobicity, were prepared. Upon incubation in fermentation broth, the nanobiocatalysts acquired a chemically detectable secondary fermentation corona which is partly composed of biomass-derived phenolics. This thin fermentation corona did not significantly alter the surface properties of enzyme coronas within 72 h. During wheat bran fermentation, nanobiocatalysts with different enzyme-to-carrier ratios but equalized total enzyme activity selectively altered ethanol yields without perturbing quorum-sensing signal molecules. Quantitative proteomics detected significant abundance changes in only 3.2% of detected proteins, whereas limited proteolysis-mass spectrometry (LiP-MS) revealed structural remodeling in 14.1% of the proteome, indicating a nearly 4.4-fold larger response. Chemical cross-linking mass spectrometry (XL-MS) identified numerous potential interactions absent from BioGRID and STRING. Notably, structural, potential interaction, and abundance alterations revealed parallel and non-redundant regulatory mechanisms. Structurally remodeled proteins that could not be attributed to potential interaction rewiring were predominantly enzymes, including the sterol biosynthetic enzyme ERG26; consistently, lipidomics confirmed corona-dependent remodeling of plasma membrane lipids. Collectively, structural proteomics demonstrates markedly greater sensitivity than abundance-based proteomics in reporting cellular responses, revealing multiple mechanisms by which S. cerevisiae translates nano-interfacial cues into proteome-wide functional adaptation. The affected proteins also provide candidate targets for compatibility engineering.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 세포의 생물학적 성질을 재정의하는 염기 코로나를 어떻게 미생물이 단백질 구조, 상호 작용 및 양적 변화 수준에서 해독하는지에 대해 이해하고자 합니다. 이를 위해 세 개의 염기-바이오 카탈라이즈 물질을 사용하여 세포를 조작한 세 가지의 염기-Fe₃O₄@SiO₂-APTES 결합을 준비했습니다.",
+      "methods": "이 실험은 세포의 생물학적 성질을 재정의하는 염기 코로나를 어떻게 미생물이 단백질 구조, 상호 작용 및 양적 변화 수준에서 해독하는지에 대해 이해하고자 합니다. 이를 위해 세 가지의 염기-Fe₃O₄@SiO₂-APTES 결합을 준비했습니다. 이 세 가지의 염기-Fe₃O₄@SiO₂-APTES 결합은 세포와 카탈라이즈 물질의 비율이 20, 100, 180 mg g⁻¹으로 다릅니다. 이 세 가지의 염기-Fe₃O₄@SiO₂-APTES 결합은 ζ-potential, nanocarrier-corona 복합체의 실제 탄력적 강도 및 표면 수분성에 차이가 있습니다.",
+      "quantitative_results": "이 연구는 수치 분석을 통해 단백질의 양적 변화가 3.2%로, 단백질의 구조적 변화가 14.1%로 나타났습니다. 이는 단백질의 양적 변화보다 구조적 변화가 훨씬 더 큰 반응을 보여줍니다. 또한, 이 연구는 BioGRID와 STRING에서 확인할 수 없는 여러 가지 잠재적 상호 작용을 확인했습니다.",
+      "novelty": "이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다. 또한, 이 연구는 세포의 생물학적 성질을 재정의하는 염기 코로나가 세포의 플라스마 막의 지방을 어떻게 재정의하는지에 대한 정보를 제공합니다.",
+      "limitations": "이 연구는 BioGRID와 STRING에서 확인할 수 없는 잠재적 상호 작용을 확인했습니다. 또한, 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다.",
+      "future_research": "이 연구는 후속 연구를 제안합니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다."
+    }
   },
   {
     "id": "doi:10.1038/s41592-026-03340-2",
@@ -375,7 +405,15 @@
     "pmcid": "PMC13842589",
     "url": "https://europepmc.org/articles/PMC13842589",
     "abstract": "Messenger RNA (mRNA) therapeutics are versatile platforms for vaccines and cancer immunotherapy; however, their clinical efficacy is limited by nonspecific biodistribution and inefficient delivery to target immune cells. Conventional lipid nanoparticles (LNPs) exhibit high liver tropism, restricting effective antigen presentation. Here, a C-glycoside-linked lipid nanoparticle (KGL004-LNP) that enables selective mRNA delivery to antigen-presenting cells (APCs) through glycan-mediated recognition is reported. KGL004-LNP enhances mRNA delivery efficiency in phagocytic cells primarily through increased cellular uptake. Proteomic and glycan-binding analyses identify the C-type lectin receptor CLEC10A as the key mediator, which is confirmed by knockdown studies. In vivo, KGL004-LNP shows localized biodistribution with minimal liver accumulation and preferential targeting of Clec10a-expressing APCs. A neoantigen mRNA vaccine based on KGL004-LNP induces robust antigen-specific T cell responses, suppresses tumor growth, and prolongs survival in a murine model, whereas these effects are abolished in CLEC10A-deficient mice. These findings establish glycan-mediated receptor targeting as a design principle for LNPs and provide a platform for APC-directed mRNA cancer vaccination.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 mRNA 치료제의 임상적 효능이 제한적인 이유로 인해, 면역세포에 효율적으로 mRNA를 전달하는 방법을 개발하기 위해 수행되었다. 특히, mRNA 치료제의 임상적 효능을 향상시키기 위해 면역세포를 직접적으로 공격하는 mRNA 치료제의 개발이 중요하다는 점에서 이 연구가 수행되었다.",
+      "methods": "이 연구에서는 C-glycoside-linked lipid nanoparticle (KGL004-LNP)을 사용하여 mRNA를 면역세포인 항원 전달 세포(APCs)로 선택적으로 전달하는 방법을 개발하였다. 이를 위해, KGL004-LNP는 mRNA의 효율적인 전달을 증가시키는 방법으로, 이를 통해 면역세포에 특정하게 전달할 수 있는 C-type lectin receptor CLEC10A를 식별하였다.",
+      "quantitative_results": "KGL004-LNP는 phagocytic cell에서 mRNA의 효율적인 전달을 증가시키는 것으로 나타났으며, 이를 통해 CLEC10A를 표현하는 APCs로 mRNA를 선택적으로 전달할 수 있었다. 또한, KGL004-LNP는 인체 모델에서 neoantigen mRNA를 기반으로 한 mRNA 치료제가 항원 특이적인 T세포 반응을 유도하고 암 성장을 억제하며 생존 기간을 연장하는 것을 확인하였다.",
+      "novelty": "이 연구는 mRNA 치료제의 임상적 효능을 향상시키기 위해 면역세포를 직접적으로 공격하는 mRNA 치료제의 개발에 대한 새로운 접근법을 제시하였다. 또한, C-glycoside-linked lipid nanoparticle (KGL004-LNP)를 사용하여 mRNA를 면역세포로 선택적으로 전달하는 방법을 개발하였다.",
+      "limitations": "이 연구에서는 CLEC10A의 역할을 확인하기 위해 CLEC10A를 침체시킨 실험을 수행하였으나, 이는 초록에서 확인할 수 없다고 명시하였다. 또한, 이 연구는 KGL004-LNP의 장기적인 안전성과 효능에 대한 추가 연구가 필요하다는 한계를 제시하였다.",
+      "future_research": "이 연구는 mRNA 치료제의 임상적 효능을 향상시키기 위해 면역세포를 직접적으로 공격하는 mRNA 치료제의 개발에 대한 새로운 접근법을 제시하였다. 따라서, KGL004-LNP를 사용하여 mRNA를 면역세포로 선택적으로 전달하는 방법을 더 깊이 연구하고, 장기적인 안전성과 효능을 확인하는 연구가 필요하다."
+    }
   },
   {
     "id": "doi:10.1021/acsnano.6c00485",
@@ -469,7 +507,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43155867/",
     "abstract": "Oral Squamous Cell Carcinoma (OSCC) is a significant oral cavity malignancy and a key therapeutic challenge. Traditional therapies, such as surgery, chemotherapy, and radiotherapy, can produce systemic toxicity and side effects. Local drug delivery can potentially enhance therapeutic outcomes by allowing more drugs to reach the tumor site and less to be present systemically. The use of nanoparticles for drug delivery systems has received considerable attention owing to their ability to enhance solubility, stability, cell uptake, and controlled release of drugs. Drugloaded nanoparticles can also be incorporated into mucoadhesive buccal patches to further increase drug retention at the site of application. These systems can offer extended contact with the oral mucosa and enable local drug delivery. This review highlights the possibilities of nanoparticle-loaded mucoadhesive patches in OSCC treatment and prevention. It provides an overview of the pathophysiology and risk factors of OSCC; the limitations of conventional therapies; types of nanoparticles; drug delivery mechanisms; mucoadhesive polymers; formulation strategies; and evaluation approaches. Special focus is placed on the significance of nanoparticles in drug delivery and the possibility of mucoadhesive patches for locally acting drug therapy. Current challenges are also discussed, such as mucosal barriers, formulation stability and toxicity, manufacturing, and clinical translation. The use of mucoadhesive patches loaded with nanoparticles is a promising strategy for the localized management of OSCC; however, more pre-clinical and clinical studies are needed to determine the safety, efficacy, and therapeutic potential of this approach.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "본 연구는 말초 패치에 드레싱된 물질로 드롭된 나노입자로 말초성 쌍상성 치매 치료 및 예방에 대한 가능성을 강조하고 있습니다. 이를 위해 말초성 치매의 병리학적 및 위험 요인, 전통적 치료의 한계, 나노입자 유형, 드레싱 기법, 평가 방법 등에 대한 개요를 제공합니다.",
+      "methods": "본 연구는 말초성 치매의 병리학적 및 위험 요인, 전통적 치료의 한계, 나노입자 유형, 드레싱 기법, 평가 방법 등에 대한 개요를 제공합니다. 또한, 말초성 치매 치료 및 예방에 대한 가능성을 강조하고 있습니다.",
+      "quantitative_results": "보고된 수치와 대조군 비교는 없습니다.",
+      "novelty": "본 연구는 말초성 치매 치료 및 예방에 대한 가능성을 강조하고 있습니다. 이는 기존 연구 대비 차별점입니다.",
+      "limitations": "초록에서 명시된 한계는 확인할 수 없는 사항입니다. 이는 초록에서 확인할 수 없다고 명시합니다.",
+      "future_research": "후속 연구는 말초성 치매 치료 및 예방에 대한 가능성을 확인하기 위한 더 많은 전임 임상 및 임상 연구가 필요합니다. 이 제안은 후속 연구 제안입니다."
+    }
   },
   {
     "id": "PMC:PMC13824179",
@@ -1029,7 +1075,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43161430/",
     "abstract": "RNA therapeutics have undergone substantial expansion in recent years, building upon the clinical success of mRNA vaccines. Key advances include antibody-oligonucleotide conjugates (AOCs) for improved extrahepatic delivery, personalized mRNA vaccines for oncology and HIV, in vivo mRNA-based CAR T-cell engineering, and programmable RNA editing platforms that enable precise and reversible transcript correction. These developments highlight the versatility of RNA-based approaches, which combine target specificity with relatively rapid design and manufacturing cycles, offering potential utility across oncology, infectious diseases, genetic disorders, and autoimmune conditions. Integration of artificial intelligence and machine learning is further accelerating progress in delivery optimization and target prediction. This review provides an update on recent technological and clinical developments in RNA therapeutics, with emphasis on emerging platforms and the translational challenges that remain to be addressed.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "RNA therapeutics의 최근 발전과 새로운 플랫폼을 소개하고, 그에 따른 전문적 이해를 높이기 위한 연구를 수행한다. 이는 mRNA 백신의 임상 성공을 바탕으로, 새로운 항체-오리노키드네이트 결합체(AOCs), 개인화된 mRNA 백신, 인 Vivo mRNA 기반 CAR T 세포 엔지니지, 프로그래밍 가능한 RNA 수정 플랫폼 등이 개발되었다. 이 연구는 AI와 머신 러닝의 활용을 통해 RNA therapeutics의 전달 최적화와 타겟 예측이 가속화되었다.",
+      "methods": "RNA therapeutics의 발전을 위한 다양한 연구 방법들이 소개되었다. 이들은 mRNA 백신의 임상 성공을 바탕으로, 새로운 플랫폼을 개발하고, AI와 머신 러닝을 활용하여 전달 최적화와 타겟 예측을 가속화했다. 이 연구는 다양한 분야에서의 잠재적 활용을 강조하고 있다.",
+      "quantitative_results": "보고된 수치와 대조군 비교는 논문에서 제공되지 않았다. 그러나 이 연구는 RNA therapeutics의 임상 성공을 바탕으로, 다양한 플랫폼의 발전을 소개하고 있다.",
+      "novelty": "기존 연구 대비 차별점은 AI와 머신 러닝의 활용이 있다. 이는 RNA therapeutics의 전달 최적화와 타겟 예측을 가속화하는 새로운 방법을 제시한다. 또한, 다양한 분야에서의 잠재적 활용을 강조하고 있다.",
+      "limitations": "논문에서 명시되지 않은 한계는 AI와 머신 러닝의 활용에 대한 확인 불가능한 정보가 있다. 이 연구는 AI와 머신 러닝의 활용이 RNA therapeutics의 발전에 미치는 영향을 더 자세히 연구해야 한다는 한계를 제시한다.",
+      "future_research": "후속 연구 제안은 AI와 머신 러닝의 활용을 통해 RNA therapeutics의 발전을 가속화하는 연구를 제안한다. 이는 AI와 머신 러닝을 활용한 전달 최적화와 타겟 예측을 위한 연구가 필요하다는 것을 강조한다."
+    }
   },
   {
     "id": "doi:10.1002/ddr.70407",
@@ -1374,6 +1428,20 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.3389/ftubr.2026.1988091",
+    "title": "Tuberculosis vaccines: unresolved immunologic questions in the search for protective immunity.",
+    "topic": "Immunity",
+    "date": "2026-11-26",
+    "journal": "",
+    "authors": "Moonan PK, Mathew SO, Weis SE, Holtz TH, Behar SM, Ranganathan UD, Simecka JW.",
+    "doi": "10.3389/ftubr.2026.1988091",
+    "pmid": "43169210",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169210/",
+    "abstract": "Tuberculosis (TB) remains a leading cause of infectious mortality worldwide despite long-standing availability of Bacillus Calmette-Guérin (BCG) vaccination. Recent advances in vaccinology, immunology, and molecular engineering have expanded the TB vaccine pipeline, yet fundamental questions regarding protective immunity remain unresolved. This review examines TB vaccine development through a translational immunology framework focused on correlates of protection, antigen selection, inflammatory regulation, macrophage biology, and tissue-localized immunity. Rather than cataloging vaccine candidates alone, we consider how unresolved biologic assumptions may explain both progress and persistent limitations across current vaccine strategies. Collectively, current evidence suggests that the central challenge in TB vaccinology is no longer simply generating stronger immune responses but generating biologically appropriate immunity capable of recognizing infected cells, functioning within pulmonary tissue microenvironments, and limiting pathology while containing infection.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13826314",
     "title": "Search-software choice shapes the discoverable androgen receptor proximal interactome in DIA proteomics",
     "topic": "Protein",
@@ -1532,6 +1600,20 @@
       "limitations": "논문은 정규화된 nucleic acid payload 지표를 사용하여 RNA 분자의 수를 보고하는 방법을 제시한다. 그러나, 정규화된 payload 지표의 정확한 가치를 확인할 수 없다는 한계가 있다. 또한, 이 방법은 RNA 분자의 수를 보고하는 데에만 사용될 수 있으며, RNA의 종류와 LNP의 성질에 대한 정보는 보고되지 않았다.",
       "future_research": "후속 연구는 정규화된 nucleic acid payload 지표를 사용하여 RNA 분자의 수를 보고하는 방법을 더 깊이 연구하고, 이 방법이 다양한 RNA 분자의 수를 보고하는 데에 효과적인지 확인하는 것이 필요하다."
     }
+  },
+  {
+    "id": "doi:10.1021/acsomega.6c06483",
+    "title": "Graphene Oxide-Based Drug Delivery for Neurodegenerative Diseases: Mechanisms, Applications, and Challenges.",
+    "topic": "Drug delivery",
+    "date": "2026-11-24",
+    "journal": "",
+    "authors": "Doan L, Le NYH, Huynh KG.",
+    "doi": "10.1021/acsomega.6c06483",
+    "pmid": "43169852",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169852/",
+    "abstract": "Neurodegenerative diseases such as Alzheimer's and Parkinson's remain major challenges in modern medicine due to the protective nature of the blood-brain barrier (BBB), which limits drug delivery to the brain. Graphene oxide (GO), a two-dimensional nanomaterial with a large surface area, tunable surface chemistry, and high drug-loading capacity, has emerged as a potential vehicle for targeted neurological drug delivery. This review summarizes GO synthesis methods, particularly Hummers and modified Hummers techniques, emphasizing their effects on structural characteristics and drug-loading performance. GO's abundant oxygen-containing functional groups facilitate surface modification and ligand conjugation, which may support BBB-associated transport and brain-targeted delivery. Recent studies demonstrate GO's applications in transporting neuroprotective agents, such as dopamine and antioxidant drugs, with controlled release profiles that enhance treatment efficacy for neurodegenerative diseases. Advantages include improved bioavailability, reduced systemic toxicity, and potential for multifunctional theranostic platforms. However, concerns regarding long-term toxicity, aggregation in physiological environments, and regulatory approval remain significant barriers to clinical translation. Future research should focus on optimizing synthesis for biocompatibility, developing stimuli-responsive smart delivery systems, and conducting comprehensive in vivo safety and efficacy evaluations. Overall, GO holds strong potential as an innovative nanocarrier to advance treatment strategies for neurodegenerative disorders.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13786015",
