@@ -1,5 +1,33 @@
 [
   {
+    "id": "PMC:PMC13855813",
+    "title": "Plasma metabolomics and Olink proteomics reveal the therapeutic effects of budesonide enteric capsules in immunoglobulin A nephropathy",
+    "topic": "Protein",
+    "date": "2026-12-12",
+    "journal": "",
+    "authors": "Zhang X, Fan L, Shen Z, Cao L, Jiang W, Lin X, Tong T, Yang S, Wang Y, Miao X, Chen H, Hu S, Xiang X.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13855813",
+    "url": "https://europepmc.org/articles/PMC13855813",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13856839",
+    "title": "Perioperative immunotherapy in mismatch repair-deficient colon cancer: spatial immunity, metabolic escape and residual disease",
+    "topic": "Immunity",
+    "date": "2026-12-12",
+    "journal": "",
+    "authors": "Zhang F, Huo R, Yang X, Qiao Z.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13856839",
+    "url": "https://europepmc.org/articles/PMC13856839",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.64898/2026.12.09.772657",
     "title": "RNA Hexamer Motifs Promote RNA-Binding Protein-Mediated Nuclear Shuttling of Oligonucleotide Therapeutics",
     "topic": "Nucleic acids",
@@ -20,6 +48,42 @@
       "limitations": "이 연구에서는 핵산 therapeutics의 세포 내 배출을 유도하는 핵산 binding protein의 작용을 확인하였습니다. 그러나 이 연구에서는 이 핵산 binding protein이 실제로 핵산 therapeutics를 유도하는 방법을 구체적으로 설명하지 않았습니다. 또한, 이 연구에서는 이 방법이 실제 환경에서 효과적인 방법임을 확인하지 않았습니다.",
       "future_research": "이 연구에서는 이 방법이 실제 환경에서 효과적인 방법임을 확인하기 위해 추가적인 연구가 필요합니다. 또한, 이 방법이 다른 핵산 therapeutics에 적용될 수 있는지 확인하기 위한 연구도 필요합니다."
     }
+  },
+  {
+    "id": "doi:10.1021/acs.jmedchem.6c02970",
+    "title": "Proteome-Wide Mapping of Functional Lysine Residues with Enol Ester-Based Covalent Electrophiles.",
+    "topic": "Protein",
+    "date": "2026-12-11",
+    "journal": "",
+    "authors": "Duan K, Huang L, Zhou J, Hong T, Fan Y, Wei J, Xu F, Li S, Zheng J, Li Z.",
+    "doi": "10.1021/acs.jmedchem.6c02970",
+    "pmid": "43171552",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171552/",
+    "abstract": "Lysine residues are critical for protein structure and function, yet their ligandability and activity remain poorly characterized, hindering efforts to target \"undruggable\" proteins. We describe a new library of α-carbonyl vinyl ester covalent electrophiles that selectively label proteome-wide lysine residues. Using combined in-gel and isotopic tandem orthogonal proteomics, we profiled their reactivity and selectivity, identifying over 2400 lysine sites, many functionally unannotated and missing from existing probe datasets. We validated this platform for fragment-based ligand discovery, discovering covalent fragments targeting functional lysines, including XPO2 Lys782 and CDK2/5 Lys33, and confirmed their capacity to modulate protein activity. This work establishes a versatile platform for lysine-directed covalent ligand discovery and a strategy to target difficult-to-reach proteins via functional lysine residues.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질의 구조와 기능에 중요한 위치를 차지하는 리신 아미노산의 활성성을 이해하고, 이를 통해 '드루gable' 단백질을 표적화하는 데 도움이 되는 새로운 플랫폼을 개발하고자 합니다.",
+      "methods": "연구진은 α-카보닐 글리세릴酯 기반의 코발트 electrophile 라이브리와 combined in-gel 및 isotopic tandem orthogonal proteomics을 사용하여 단백질 전체에서 리신 아미노산을 선택적으로 표시하는 데 성공했습니다. 이 연구에서는 새로운 플랫폼을 통해 리신 아미노산을 표적화한 코발트 라이브리 디스커버리에 대한 효율성을 확인했습니다.",
+      "quantitative_results": "연구진은 단백질 전체에서 약 2400개의 리신 아미노산 위치를 식별했으며, 이들 중 많은 부분은 기존의 probe 데이터셋에서 확인되지 않았습니다. 이들 중 일부는 XPO2 Lys782 및 CDK2/5 Lys33와 같은 기능적인 리신 아미노산을 표적화하는 코발트 라이브리로 확인되었습니다.",
+      "novelty": "이 연구는 기존의 연구와 비교하여 단백질 전체에서 리신 아미노산을 표적화하는 데 필요한 새로운 플랫폼을 제공합니다. 이 플랫폼은 '드루gable' 단백질을 표적화하는 데 사용될 수 있습니다.",
+      "limitations": "연구진은 리신 아미노산의 활성성을 이해하는데 필요한 추가 연구가 필요하다고 밝혔습니다. 또한, 이 연구에서 확인되지 않은 리신 아미노산의 기능을 확인하는 데 필요한 추가 실험이 필요합니다.",
+      "future_research": "후속 연구는 리신 아미노산의 기능을 더 잘 이해하고, 이를 통해 '드루gable' 단백질을 표적화하는 데 사용할 수 있는 새로운 코발트 라이브리의 효율성을 확인하는 데 중점을 두어야 합니다."
+    }
+  },
+  {
+    "id": "PMC:PMC13860339",
+    "title": "Spatial proteomics reveals mechanisms of cell-intrinsic tryptophan metabolism controlling ovarian cancer survival",
+    "topic": "Protein",
+    "date": "2026-12-11",
+    "journal": "",
+    "authors": "Xu T, Metousis A, Zhang X, Kainacher L, Steigenberger B, Madden K, Bilecz A, Alcazar I, Schweizer L, Duteil C, Rossini S, Lengyel E, Obermayr E, Shulman Z, Nordmann T, Lindberg E, Reichart D, Mann M, Murray P.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13860339",
+    "url": "https://europepmc.org/articles/PMC13860339",
+    "abstract": "",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13846625",
@@ -360,7 +424,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.05.771612",
-    "abstract": "Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation, and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
+    "abstract": "ABSTRACT Spatial proteomics techniques characterize the protein expression of individual cells in detail while preserving the context of their tissue environment. Analyzing spatial proteomics data requires specialized computational tools and considerable technical expertise. Here, we present a comprehensive protocol for using SPACEc, a user-friendly Python package for the end-to-end analysis of spatial proteomics data. Using two publicly available datasets, we guide the user through data preparation, quality control, cell type annotation and spatial analysis. This chapter demonstrates updated features for cell type annotation introduced in SPACEc version 2.0.0 and contains executable code snippets to process raw images into figures and data suitable for publication.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 SPACEc Python 패키지를 사용하여 공간 단백질 분석 데이터를 분석하는 방법을 설명합니다. 이 패키지는 사용자 친화적이고, 공간 단백질 데이터의 전 과정을 분석할 수 있도록 도와줍니다.",
@@ -1097,6 +1161,28 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43164739/",
     "abstract": "Central nervous system (CNS) diseases, including brain tumors, neurodegenerative disorders, and cerebrovascular conditions, present significant clinical challenges due to protective brain barrier systems, especially the blood-brain barrier (BBB), which restricts the delivery of most therapeutic agents to the brain. This article provides a comprehensive review of the structural and functional characteristics of the brain barrier, the physicochemical factors influencing drug permeation across the BBB and the recent strategies developed to increase drug delivery to the CNS. The key approaches discussed include chemical delivery systems, such as dihydropyridine and thiamine disulfide-based prodrug platforms; receptor-mediated transport targeting insulin, transferrin, and low-density lipoprotein receptors; and carrier-mediated systems exploiting glucose (GLUT1), amino acid (LAT1), choline (CHT), monocarboxylate (MCT), nucleoside (CNT), and vitamin C (SVCT2) transporters. Additionally, this review highlights emerging nanotechnological solutions, including ligand-modified liposomes and nanoparticles, which offer improved brain targeting, controlled release, and reduced systemic toxicity. Despite considerable progress, most brain-targeted delivery systems remain in preclinical stages, underscoring the need for continued research to translate these innovations into clinically effective therapies for CNS disorders.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 뇌 기능 장애, 뇌종양, 뇌혈관 질환 등 뇌를 치료하는 데 어려움을 겪는 중추神經系統 질환에 대한 보다 효과적인 약물 전달 전략을 소개하고 있습니다. 이는 뇌의 보호적 뇌벽, 특히 뇌혈관벽(BBB)이 약물의 뇌로 전달을 제한하기 때문입니다.",
+      "methods": "논문은 뇌벽의 구조와 기능적 특성을 평가하고, 약물이 뇌벽을 통해 전달되는 물리화학적 요인을 분석하며, 뇌를 치료하는 데 사용되는 약물 전달 전략의 최신 발전을 소개합니다. 이 전략에는 화학 전달 시스템, 수용체 기반 전송 targeting, 운반자 기반 시스템 등이 포함됩니다.",
+      "quantitative_results": "논문은 뇌벽의 구조와 기능적 특성을 상세히 설명하고, 약물이 뇌벽을 통해 전달되는 물리화학적 요인에 대한 정보를 제공합니다. 이는 뇌를 치료하는 데 사용되는 약물 전달 전략의 최신 발전을 소개합니다.",
+      "novelty": "논문은 뇌벽을 통해 약물이 전달되는 새로운 방법을 소개하며, 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다. 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다.",
+      "limitations": "논문은 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개하며, 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다. 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다.",
+      "future_research": "논문은 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개하며, 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다. 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다. 논문은 후속 연구를 제안하며, 이는 뇌를 치료하는 데 사용되는 약물 전달 시스템의 최신 발전을 소개합니다."
+    }
+  },
+  {
+    "id": "PMC:PMC13860236",
+    "title": "Proteomics of the Liver Microsomes in an Animal Model After Drug Administration",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Fedyna P, Szafran-Pilch K, Kotlińska J, Mielczarek P.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13860236",
+    "url": "https://europepmc.org/articles/PMC13860236",
+    "abstract": "",
     "summary": "초록 기반 요약"
   },
   {
@@ -1287,7 +1373,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43150957/",
     "abstract": "Nucleic acid therapeutics enable sequence-specific modulation of targets that are difficult to address with conventional drugs. However, delivery systems that perform well in vitro often fail to achieve comparable performance in vivo because cellular uptake does not necessarily translate into productive intracellular delivery. Intact nucleic acid must reach its site of action, which is the cytosol for small interfering RNA (siRNA) and messenger RNA (mRNA), and generally the nucleus for splice-switching oligonucleotides and genome-editing cargos. This requires passage through interdependent barriers involving systemic or local tissue distribution, cellular internalization and endosomal trafficking, where recycling, degradation and productive release compete. The relative importance of these barriers depends on administration route, cargo modality and target cell. Safety further constrains delivery, as carrier properties that enhance cellular interaction and endosomal release may also cause membrane damage, complement activation and innate immune responses. Although endosomal entrapment remains a major limitation, low escape efficiency does not necessarily preclude therapeutic activity. N-acetylgalactosamine (GalNAc)-conjugated siRNAs demonstrate how receptor-mediated uptake, chemical stability and catalytic RNA interference can compensate for limited endosomal escape. This review examines the relationships between material properties, including particle size, surface chemistry, ligand presentation and ionizable lipid apparent pKa, and quantitative measures of delivery. Approved platforms are considered to illustrate how administration route and cargo chemistry determine the principal delivery barriers. Carrier design and evaluation must ultimately prioritize functional pharmacological outcomes and manufacturability rather than uptake or endosomal escape alone.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 핵산 치료제의 세포 내 유리화를 위한 효율적인 전달 시스템에 대한 연구를 목표로 합니다. 세포 내 유리화는 핵산 치료제의 효과적인 작용을 위해 필수적입니다. 그러나 이는 전기적, 세포 내 유리화 및 엔돌린 전송 등 여러 장벽을 통과해야 하며, 이는 세포 내 유리화를 성공적으로 이끌 수 없습니다. 이 연구는 이러한 장벽과 치료제 전달 시스템의 물질 특성 간의 관계을 이해하고 이를 통해 치료제 전달을 개선하는 방법을 제시합니다.",
+      "methods": "이 연구는 핵산 치료제의 세포 내 유리화를 위한 다양한 물질 특성과 전달 시스템의 설계를 분석했습니다. 이는 세포 내 유리화를 성공적으로 이끌 수 있는 물질 특성과 전달 시스템의 설계를 이해하는 데 도움이 됩니다. 이 연구는 GalNAc-연결된 siRNA의 예를 통해 이론을 설명했습니다.",
+      "quantitative_results": "이 논문에서는 세포 내 유리화를 성공적으로 이끌 수 있는 물질 특성과 전달 시스템의 설계를 이해하는 데 도움이 되는 수치를 보고했습니다. 그러나 이 연구는 실제로 보고된 수치와 대조군 비교를 수행하지 않았습니다.",
+      "novelty": "이 논문은 GalNAc-연결된 siRNA의 예를 통해 세포 내 유리화를 성공적으로 이끌 수 있는 물질 특성과 전달 시스템의 설계를 이해하는 데 도움이 되는 이론을 제시했습니다. 이는 기존 연구에서 보고된 내용과 다릅니다.",
+      "limitations": "이 연구는 실제로 보고된 수치와 대조군 비교를 수행하지 않았습니다. 또한, 이 연구는 세포 내 유리화를 성공적으로 이끌 수 있는 물질 특성과 전달 시스템의 설계를 이해하는 데 도움이 되는 이론을 제시했습니다. 그러나 이 연구는 실제로 이러한 물질 특성과 전달 시스템의 설계를 확인할 수 없습니다.",
+      "future_research": "이 연구는 GalNAc-연결된 siRNA의 예를 통해 세포 내 유리화를 성공적으로 이끌 수 있는 물질 특성과 전달 시스템의 설계를 이해하는 데 도움이 되는 이론을 제시했습니다. 이는 후속 연구를 위한 좋은 시작점이 될 수 있습니다. 후속 연구는 이러한 물질 특성과 전달 시스템의 설계를 확인하고 이를 통해 치료제 전달을 개선하는 방법을 연구할 수 있습니다."
+    }
   },
   {
     "id": "PMC:PMC13811305",
@@ -1324,6 +1418,20 @@
       "limitations": "이 논문에서는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다.",
       "future_research": "이 연구는 공간적 단백질 분석이 프로티스 연구에 어떻게 적용될 수 있는지에 대한 이해를 제공한다. 이는 다양한 세포 구조, 특화된 기관체 및 상호 작용에 대한 이해를 제공한다. 이 연구는 공간적 단백질 분석의 잠재적 응용, 도전 및 미래 기회를 제시한다."
     }
+  },
+  {
+    "id": "PMC:PMC13859194",
+    "title": "Proteomics Reveals Selective Remodeling of the Growth-Phase Response by Subinhibitory Carbenicillin in Salmonella",
+    "topic": "Protein",
+    "date": "2026-11-27",
+    "journal": "",
+    "authors": "Savaliya J, Thapa S, Nguyen L, Chao T, Hansmeier N.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13859194",
+    "url": "https://europepmc.org/articles/PMC13859194",
+    "abstract": "",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1002/advs.78685",
@@ -1436,10 +1544,18 @@
     "authors": "Moonan PK, Mathew SO, Weis SE, Holtz TH, Behar SM, Ranganathan UD, Simecka JW.",
     "doi": "10.3389/ftubr.2026.1988091",
     "pmid": "43169210",
-    "pmcid": "",
+    "pmcid": "PMC13853234",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169210/",
     "abstract": "Tuberculosis (TB) remains a leading cause of infectious mortality worldwide despite long-standing availability of Bacillus Calmette-Guérin (BCG) vaccination. Recent advances in vaccinology, immunology, and molecular engineering have expanded the TB vaccine pipeline, yet fundamental questions regarding protective immunity remain unresolved. This review examines TB vaccine development through a translational immunology framework focused on correlates of protection, antigen selection, inflammatory regulation, macrophage biology, and tissue-localized immunity. Rather than cataloging vaccine candidates alone, we consider how unresolved biologic assumptions may explain both progress and persistent limitations across current vaccine strategies. Collectively, current evidence suggests that the central challenge in TB vaccinology is no longer simply generating stronger immune responses but generating biologically appropriate immunity capable of recognizing infected cells, functioning within pulmonary tissue microenvironments, and limiting pathology while containing infection.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "TB 백신 개발 과정을 통한 보호적 면역 생성에 대한 기본적인 질문이 해결되지 않았다는 점을 강조하고, 이를 해결하기 위한 새로운 접근 방식을 제안합니다.",
+      "methods": "이 논문은 TB 백신 개발 과정을 통한 보호적 면역 생성에 대한 이해를 위한 전이적 면역학적 시각을 사용합니다. 이 시각은 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다.",
+      "quantitative_results": "이 논문은 TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다.",
+      "novelty": "이 논문은 기존 연구 대비, TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다.",
+      "limitations": "이 논문은 TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다.",
+      "future_research": "이 논문은 TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다."
+    }
   },
   {
     "id": "PMC:PMC13826314",
@@ -1467,6 +1583,28 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43163118/",
     "abstract": "Artificial intelligence (AI), particularly in the field of nanomedicine, is rapidly revolutionizing the design, prediction, and application of nanoparticles at the nanoscale with great precision in oncology. Cancer is one of the primary causes of death worldwide, and though nanomedicine offers great promise in the treatment and diagnosis of various types of cancer, yet there are a number of challenges associated with it. The complexity of the tumor microenvironment, uncontrolled nanoparticle-cell interactions, and variable therapeutic outcomes present a complex problem that requires advanced analytical capabilities to solve them. AI, particularly machine learning (ML) and deep learning (DL), provides sophisticated methodologies to address these challenges through the analysis of extensive biological datasets, forecasting the biodistribution of nanoparticles, and discovering novel therapeutic targets. AI-based nanomedicine in oncology is transforming drug delivery systems like liposomes, polymeric nanoparticles, dendrimers, quantum dots, and exosomes by enhancing precision, minimizing toxicity, and enabling real-time monitoring of therapeutic outcomes. AI-driven predictive models have expedited the development of nanoparticle-based imaging probes and biosensors for cancer diagnosis. The integration of AI with high-throughput screening, molecular dynamics simulations, omics-based methodologies, and patient-derived data has uncovered novel prospects for cancer nanomedicine, customizable to specific genetic and phenotypic traits. However, several challenges must be resolved prior to the application of AI-driven nanomedicine in addressing the intricate issues related to the diagnosis and treatment of diverse cancer types. This review discusses that how AI and nanotechnology work together in oncology, especially when it comes to designing drugs, delivering them, and diagnosing different types of cancer.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인공지능과 nanomedicine가 암의 치료와 진단에 대한 새로운 시대를 열고 있음을 설명한다. 특히 암 치료와 진단에 대한 약물 전달 분야에서 인공지능의 역할과 그에 따른 새로운 기법들을 다룬다.",
+      "methods": "논문은 인공지능, 특히 머신 러닝과 딥 러닝을 이용해 암의 병변 미세 환경, 불규제적인 난소-세포 상호작용, 그리고 변동적인 치료 결과 등에 대한 분석을 통해 해결해야 하는 복잡한 문제들을 해결한다. 또한, 암 치료와 진단에 사용되는 다양한 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시한다.",
+      "quantitative_results": "논문에서는 인공지능 기술이 암 치료와 진단에 사용되는 다양한 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시했다. 이는 암 치료와 진단에 있어 중요한 발전을 가져올 것으로 보인다.",
+      "novelty": "이 논문은 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시했다는 점에서 기존 연구와 차별화된다. 이는 암 치료와 진단에 있어 중요한 발전을 가져올 것으로 보인다.",
+      "limitations": "논문에서는 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시했다는 점에서 기존 연구와 차별화된다. 이는 암 치료와 진단에 있어 중요한 발전을 가져올 것으로 보인다. 그러나 논문에서는 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시했다는 점에서 기존 연구와 차별화된다. 이는 암 치료와 진단에 있어 중요한 발전을 가져올 것으로 보인다. 그러나 논문에서는 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시했다는 점에서 기존 연구와 차별화된다. 이는 암 치료와 진단에 있어 중요한 발전을 가져올 것으로 보인다.",
+      "future_research": "후속 연구는 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시하는 것에 대한 연구를 제안한다. 또한, 인공지능과 nanomedicine가 암 치료와 진단에 사용되는 약물 전달 시스템을 개선하고, 치료 결과를 실시간으로 모니터링할 수 있는 새로운 방법들을 제시하는 것에 대한 연구를 제안한다."
+    }
+  },
+  {
+    "id": "doi:10.3390/molecules31234290",
+    "title": "A Stabilizing Isoxazolidine Modification for Nucleic Acids Accessible via Solid-Phase Synthesis.",
+    "topic": "Nucleic acids",
+    "date": "2026-11-25",
+    "journal": "",
+    "authors": "Fan X, Yang Y, Yang K, Ye R, Hu Y, Li J, Liu G, Chen J.",
+    "doi": "10.3390/molecules31234290",
+    "pmid": "43176723",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176723/",
+    "abstract": "Nucleic acid therapeutics are limited by poor nuclease stability, creating a demand for novel modifications. Herein, we designed and synthesized an isoxazolidine-derived abasic monomer analog and its phosphoramidite building block for solid-phase oligonucleotide synthesis. These phosphoramidite and ethyleneoxy-linked CPG supports afforded full-length sequences with >99% coupling efficiency. The modification enhanced single-strand nuclease resistance in a stereochemistry-dependent manner: 3'-exonuclease stability followed S > racemic > R, while both pure R and S configurations outperformed the racemate against 5'-exonuclease. In 50% fetal bovine serum, no significant improvement in double-stranded siRNA stability was observed among configurations. Importantly, isoxazolidine-modified siRNAs retained gene-silencing activity comparable to natural and abasic dR H -modified controls. These findings demonstrate that isoxazolidine modification can enhance nuclease resistance without compromising siRNA potency, offering a promising scaffold for nucleic acid therapeutics.",
     "summary": "초록 기반 요약"
   },
   {
