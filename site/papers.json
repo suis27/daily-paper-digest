@@ -1,5 +1,19 @@
 [
   {
+    "id": "PMC:PMC13864161",
+    "title": "A large-scale proteomics investigation identifies novel proteins associated with depression and anxiety",
+    "topic": "Protein",
+    "date": "2026-12-14",
+    "journal": "",
+    "authors": "Liu H, Cheng B, Wei W, Qin L, Zhang F.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13864161",
+    "url": "https://europepmc.org/articles/PMC13864161",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13855813",
     "title": "Plasma metabolomics and Olink proteomics reveal the therapeutic effects of budesonide enteric capsules in immunoglobulin A nephropathy",
     "topic": "Protein",
@@ -25,6 +39,64 @@
     "pmcid": "PMC13856839",
     "url": "https://europepmc.org/articles/PMC13856839",
     "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.ejps.2026.107747",
+    "title": "High-throughput quantification of concentration- and salt-induced onset of aggregation in aqueous oligonucleotide solutions using second harmonic scattering.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-12",
+    "journal": "",
+    "authors": "Sowa M, Steinkemper A, Massaras A, Tarun OB.",
+    "doi": "10.1016/j.ejps.2026.107747",
+    "pmid": "43180027",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180027/",
+    "abstract": "Oligonucleotide therapeutics have undergone rapid growth over the past decade, with marketed products increasing from just a few to over twenty, and hundreds more programs in clinical development across diverse classes and therapeutic areas. As these therapies move toward high-concentration formulations, physicochemical characterisation of aqueous oligonucleotide solutions has become essential for both manufacturing robustness and formulation design, yet quantitative data on miscibility limits and aggregation behaviour remain scarce. Herein, we report a high-throughput optical method based on non-resonant second harmonic scattering (SHS) for detecting the operational onset of aggregation at formulation-relevant concentrations and with low sample volume. The method exploits two complementary signatures of solute clustering, namely a departure of the mean SH intensity from its linear monomer baseline, and a sharp rise in the between-well standard deviation, in a high-throughput plate format. We demonstrate the approach on bovine serum albumin (BSA), an antisense oligonucleotide (ASO), and a small interfering RNA (siRNA), establishing aggregation thresholds in native aqueous solutions and in the presence of multiple salts, and evaluating reversibility under process-relevant conditions. The results indicate that the method can serve as a screening tool for high-concentration oligonucleotide formulation development.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 고concentration의 oligonucleotide 투여제의 물리화학적 특성을 정확하게 측정하고, 이를 통해 약물 제형 개발에 대한 효율적인 검사를 가능하게 하기 위함이다. 이를 위해, 두 번째 호파상 scattering 방법을 사용하여 oligonucleotide, antisense oligonucleotide, small interfering RNA의 물리적 결합을 측정하는 데 사용된다.",
+      "methods": "이 연구에서는 비 resonant 두 번째 호파상 scattering 방법을 사용하여 oligonucleotide의 물리적 결합을 고throughput plate format에서 측정한다. 이 방법은 두 가지 서로 다른 속성을 활용한다. 첫 번째는 두 번째 호파상의 평균 강도가 일자 단일체의 기본선을 벗어나는 것을, 두 번째는 두 개의 챔버 사이의 표준 편차가 급격히 증가하는 것을 활용한다.",
+      "quantitative_results": "이 연구는 bovine serum albumin, antisense oligonucleotide, small interfering RNA의 물리적 결합을 측정하며, 이 결과는 oligonucleotide의 물리적 결합을 위한 기준을 제공한다. 또한, 이 방법은 물리적 결합이 어떻게 작용하는지에 대한 이해를 제공한다.",
+      "novelty": "이 연구는 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 두 번째 호파상 scattering 방법을 고throughput plate format에서 사용하는 것이 처음이다. 이 방법은 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 기존 방법보다 더 빠르고 효율적이다.",
+      "limitations": "이 연구는 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 두 번째 호파상 scattering 방법을 사용하기 때문에, 이 방법이 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 다른 방법보다 정확하지 않을 수 있다. 또한, 이 연구는 oligonucleotide의 물리적 결합이 어떻게 작용하는지에 대한 이해를 제공한다.",
+      "future_research": "이 연구는 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 두 번째 호파상 scattering 방법을 사용하여 oligonucleotide의 물리적 결합을 측정하는 데 사용되는 다른 방법과의 비교를 수행하는 후속 연구를 제안한다."
+    }
+  },
+  {
+    "id": "doi:10.1016/j.phrs.2026.109828",
+    "title": "Whole-body imaging of immunotherapy dynamics and lesion heterogeneity in non-small cell lung cancer.",
+    "topic": "Immunity",
+    "date": "2026-12-12",
+    "journal": "",
+    "authors": "Huang H, Guo Y, Ren Y, Gong B, Peng S, Li J, Yang L.",
+    "doi": "10.1016/j.phrs.2026.109828",
+    "pmid": "43180161",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180161/",
+    "abstract": "Immunotherapy has reshaped the management of non-small cell lung cancer (NSCLC), but primary tumors, tumor-draining lymph nodes, and distant metastases can respond differently, and tumor control can coexist with treatment-related lung injury. This whole-body immune response varies across lesions, anatomical compartments, and time. This Review integrates evidence from positron emission tomography (PET), single-photon emission computed tomography (SPECT), and multimodal imaging to examine this state at three interconnected levels. Immune checkpoint tracers assess target accessibility, while imaging with radiolabeled therapeutic antibodies shows how drug uptake varies across lesions. Immune-cell and functional imaging provide readouts of cell distribution, proliferation, and cytotoxic effector activity during treatment. Imaging can also characterize resistance-associated features of the tumor microenvironment and assess treatment-related inflammation in non-tumoral tissues. We discuss perioperative imaging-pathology validation in resectable disease, the assessment of tumor control alongside lung injury in unresectable stage III disease, and the identification of mixed responses and oligoprogression in metastatic disease. Treating the whole-body immune state as a longitudinal clinical variable may convert spatially dispersed imaging signals into lesion-level biological insights and inform follow-up imaging, tissue sampling, and local intervention. Further clinical translation will require harmonized quantitative imaging across centers, lesion-level imaging-biology validation, and prospective evaluation of clinical utility.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 비소세포 폐암(NSCLC)에서 항암치료의 동태와 종양의 다양성에 대한 전신적 이미징을 분석하여, 항암 치료의 효과성과 부작용을 이해하고 개선하기 위한 연구입니다. 이 연구는 전신적 이미징을 통해 종양의 다양성과 항암 치료의 동태를 이해하고, 종양의 저항성 및 치료 관련 염증을 평가하는 데 도움이 될 것입니다.",
+      "methods": "이 연구는 PET, SPECT, 그리고 다중 모달 이미징을 사용하여 비소세포 폐암의 전신적 반응을 검토합니다. 이 연구는 항암 치료의 약물 투여가 종양 내에서 어떻게 분포하는지, 그리고 항체 표적화로 투여된 약물이 어떻게 투여되는지에 대한 정보를 제공합니다. 또한, 이 연구는 항체 표적화로 투여된 약물이 종양 내에서 어떻게 작동하는지, 그리고 항체와 유기체의 동태를 어떻게 변화하는지에 대한 정보를 제공합니다.",
+      "quantitative_results": "이 연구는 비소세포 폐암의 전신적 반응을 이해하고, 종양의 동태와 약물의 투여에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다.",
+      "novelty": "이 연구는 비소세포 폐암의 전신적 반응을 이해하고, 종양의 동태와 약물의 투여에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다.",
+      "limitations": "이 연구는 비소세포 폐암의 전신적 반응을 이해하고, 종양의 동태와 약물의 투여에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다.",
+      "future_research": "이 연구는 비소세포 폐암의 전신적 반응을 이해하고, 종양의 동태와 약물의 투여에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다. 이 연구는 비소세포 폐암의 종양 내에서 항체 표적화로 투여된 약물이 어떻게 분포하는지, 그리고 약물이 어떻게 작동하는지에 대한 정보를 제공합니다."
+    }
+  },
+  {
+    "id": "doi:10.1002/exp2.70266",
+    "title": "Targeted Delivery of siRNA by Novel Peptide-Modified Lipid Nanoparticles for Treatment of Acute Lung Injury.",
+    "topic": "Drug delivery",
+    "date": "2026-12-12",
+    "journal": "",
+    "authors": "Zeng H, Bao Z, Sun S, Tian C, Liu Y, Hu Z, Liu Y, Zhang H, Meng Q.",
+    "doi": "10.1002/exp2.70266",
+    "pmid": "43180889",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180889/",
+    "abstract": "Lung-targeted delivery of small interfering RNA (siRNA) drugs presents a promising approach for the treatment of acute lung injury (ALI). Nevertheless, the clinical application of siRNA in managing ALI has been significantly constrained primarily due to a pronounced deficiency in efficient, low-toxicity, and lung-targeting siRNA delivery systems. The novel lipid nanoparticle delivery system based on imidazolyl lipid (ODI-LNP) is an effective siRNA delivery vector due to its superior pH-buffering capacity and enhanced endosomal escape ability. In this work, we designed and synthesized a series of novel N-lipidation peptides for E-selectin-mediated targeting of inflammatory endothelial cells as the targeted ligand components of ODI-LNP for lung-targeted delivery. Among them, the E-selectin-targeting C12-E7 ODI-LNP showed stronger cellular uptake and endosomal escape ability, as well as a higher lung/liver ratio than other peptide-modified LNPs (p-LNPs). Moreover, C12-E7 ODI-LNP encapsulating siTNF-α elicited a reduction of inflammatory factors and reactive oxygen species (ROS), demonstrating ameliorative effects on lung function and tissue damage in the lipopolysaccharide (LPS)-induced ALI model. In conclusion, C12-E7 ODI-LNP can be used as a suitable vector for lung-targeted delivery of siRNA drugs, which hold great potential for clinical application.",
     "summary": "초록 기반 요약"
   },
   {
@@ -84,6 +156,28 @@
     "url": "https://europepmc.org/articles/PMC13860339",
     "abstract": "",
     "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1186/s11671-026-05159-4",
+    "title": "Phage nanoparticle synergy as an emerging strategy for targeting challenging bacterial infections.",
+    "topic": "Drug delivery",
+    "date": "2026-12-11",
+    "journal": "",
+    "authors": "Moghadam MT, Seyedi ZP, Vaziri SS, Gandom Abad RM, Ashoobi MT, Mohebi S.",
+    "doi": "10.1186/s11671-026-05159-4",
+    "pmid": "43170910",
+    "pmcid": "PMC13862680",
+    "url": "https://europepmc.org/articles/PMC13862680",
+    "abstract": "The rise of antibiotic-resistant bacterial infections poses a critical global health challenge, prompting the exploration of alternative therapeutic strategies. This review examines the integration of bacteriophages and nanoparticles as a synergistic approach to combating multidrug-resistant (MDR) pathogens. Bacteriophages offer high specificity and self-replicating antibacterial activity; however, they face limitations such as immune clearance and environmental instability. Nanoparticles can enhance phage therapy by improving stability, enabling targeted delivery, and allowing controlled release, while also providing intrinsic antimicrobial properties. This review highlights nanotechnology-enabled phage delivery systems, including lipid-based carriers, polymeric nanoparticles, dendrimers, nanofibers, and inorganic nanoparticles, and discusses studies demonstrating enhanced antibacterial and anti-biofilm activity through phage-nanoparticle combinations. Recent advances in these delivery systems have shown improved therapeutic efficacy and biofilm disruption. Furthermore, numerous studies have reported strong antibacterial synergy between various nanoparticles (such as silver, zinc oxide, and chitosan) and bacteriophages against antibiotic-resistant bacteria, particularly MDR Gram-positive and Gram-negative strains. Challenges such as pharmacokinetic complexities, formulation stability, and regulatory considerations are also addressed. By synthesizing current progress and identifying key design considerations, this review provides a comprehensive overview of phage-nanoparticle strategies for addressing resistant bacterial infections.Clinical trial number: Not applicable.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 항생제 저항성 균주로 인한 전 세계적인 건강 문제를 해결하기 위해 바이러스포자와 나노입자 간의 상호작용을 활용하는 새로운 치료 전략을 검토하고 있습니다. 바이러스포자와 나노입자는 항생제 저항성 균주를 효과적으로 치료하는 데 도움이 됩니다. 그러나 바이러스포자에 대한 면역 청소와 환경적 안정성의 문제를 해결하기 위해 나노입자와의 상호작용을 활용하는 것이 중요합니다.",
+      "methods": "논문은 바이러스포자와 나노입자 간의 상호작용을 통해 항생제 저항성 균주를 치료하는 방법을 검토합니다. 논문은 다양한 나노입자(예: 지르코사이드, 아연오xy드, 챠스탄)와 바이러스포자 간의 상호작용을 통해 항생제 저항성 균주에 대한 항생제 효과와 박테리아 박테리아 밴플름 효과를 증명합니다. 또한, 최근의 발전으로 이 방법은 치료 효능과 밴플름 방해에 대한 개선이 이루어졌습니다.",
+      "quantitative_results": "논문은 바이러스포자와 나노입자 간의 상호작용을 통해 항생제 저항성 균주에 대한 효과적인 치료를 제공하는 다양한 나노입자(예: 지르코사이드, 아연오xy드, 챠스탄)와 바이러스포자를 포함한 연구 결과를 보여줍니다. 이러한 연구 결과는 바이러스포자와 나노입자 간의 상호작용이 항생제 저항성 균주에 대한 효과적인 치료를 제공하는 데 도움이 된다는 것을 입증합니다.",
+      "novelty": "이 논문은 바이러스포자와 나노입자 간의 상호작용을 통해 항생제 저항성 균주에 대한 치료를 개선하는 새로운 전략을 제시합니다. 이는 기존 연구에서 보여주지 않았던 새로운 방법입니다.",
+      "limitations": "논문은 바이러스포자와 나노입자 간의 상호작용을 통해 항생제 저항성 균주에 대한 치료를 개선하는 방법을 검토합니다. 그러나 이 연구는 아직 임상 시험을 통과하지 않았으며, 이는 아직 확인할 수 없는 정보입니다. 또한, 이 연구는 바이러스포자와 나노입자 간의 상호작용이 항생제 저항성 균주에 대한 효과적인 치료를 제공하는 데 도움이 된다는 것을 입증하는 데 초점을 맞추고 있습니다.",
+      "future_research": "이 논문은 바이러스포자와 나노입자 간의 상호작용을 통해 항생제 저항성 균주에 대한 치료를 개선하는 새로운 전략을 제시합니다. 이는 후속 연구를 통해 더 깊이 연구되어야 할 주제입니다. 이 연구는 바이러스포자와 나노입자 간의 상호작용이 항생제 저항성 균주에 대한 효과적인 치료를 제공하는 데 도움이 된다는 것을 입증하는 데 초점을 맞추고 있습니다. 이 연구는 임상 시험을 통과하고, 효과적인 치료를 제공하는 데 도움이 될 수 있는 새로운 치료 전략을 개발하는 데 대한 후속 연구를 제안합니다."
+    }
   },
   {
     "id": "PMC:PMC13846625",
@@ -185,6 +279,28 @@
       "novelty": "이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 조절할 수 있는 잠재력을 탐색하는 새로운 방법을 제안합니다. 이는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 새로운 잠재력을 탐색하는 것입니다.",
       "limitations": "이 연구는 아직 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하지 않았습니다. 또한, 이 연구는 아직 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하지 않았습니다.",
       "future_research": "이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하기 위해 추가 연구가 필요합니다. 이 연구는 벌의 벌레 합성물이 알레르기 성 호흡기염을 치료하는 데 사용될 수 있는 잠재력을 확인하기 위해 추가 연구가 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.1126/science.aej0828",
+    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Okoh JT, Mays JL, Han D, Brumley E, Park J, Janaki-Raman S, Kantz ED, Biscocho I, He L, Zhu PJ, Waters JL, Dooling SW, Zhou H, DeBeaubien NA, Jackson LN, Karalis V, Kuncha SK, Liu Y, Reineke LC, Subramanian A, Jafar-Nejad P, Walter P, Chin J, Costa-Mattioli M.",
+    "doi": "10.1126/science.aej0828",
+    "pmid": "43165656",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165656/",
+    "abstract": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-function variants in DEPDC5 , which activate mTORC1 by disrupting the GATOR1 complex, are common genetic causes of epilepsy. Using Depdc5 -deficient mice and human neurons, we found that seizures and cognitive deficits arise from distinct mechanisms downstream of mTORC1. The mTORC1 inhibitor rapamycin delayed seizure onset but failed to improve cognition, whereas integrated stress response (ISR) inhibition selectively rescued the memory deficits without suppressing epilepsy. Conversely, genetic deletion of Raptor, an mTORC1 scaffold, reset mTORC1 and ISR signaling, fully rescuing seizures, cognitive deficits, and lifespan. Guided by this insight, we developed a Raptor-targeting antisense oligonucleotide that reversed seizures, restored cognition, and extended lifespan in Depdc5 -deficient mice, establishing next-generation disease-modifying strategies.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 mTORC1 메커니즘을 통해 발생하는 신경학적 질환인 중추성 발작과 인지 장애를 이해하고, 이를 치료하는 새로운 전략을 개발하기 위한 연구입니다. 특히, DEPDC5의 결함으로 인한 mTORC1 활성화를 이용하여 중추성 발작과 인지 장애의 분리된 원인을 규명하고, 이를 바탕으로 새로운 치료 전략을 개발하는 것이 목적입니다.",
+      "methods": "논문에서는 DEPDC5 결함을 가진 동물 모델과 인공 인공신경망을 사용하여 mTORC1의 활성화와 중추성 발작과 인지 장애의 관련성을 연구하였습니다. 또한, mTORC1 약물인 라파미신과 인체 신경세포를 이용하여 중추성 발작의 발생을 늦추는 효과와 인지 장애를 치료하는 효과를 비교하였습니다.",
+      "quantitative_results": "논문에서는 라파미신이 중추성 발작의 발생을 늦추는 효과가 있었으나, 인지 장애를 치료하는 효과는 없었습니다. 반면, ISR 억제는 인지 장애를 치료하는 효과가 있었으나, 중추성 발작을 치료하는 효과는 없었습니다. 또한, Raptor의 유전자 삭제는 중추성 발작과 인지 장애를 완전히 치료하는 효과가 있었습니다.",
+      "novelty": "이 논문은 mTORC1의 활성화와 중추성 발작과 인지 장애의 관련성을 이해하고, 이를 바탕으로 새로운 치료 전략을 개발하는 데 기여하였습니다. 특히, Raptor의 유전자 삭제를 이용한 치료 방법은 기존 연구에서 보고되지 않았습니다.",
+      "limitations": "논문에서는 라파미신의 효과에 대한 실험 조건이 명시되지 않았습니다. 또한, 인체에서의 효과를 확인하기 위한 추가 연구가 필요합니다.",
+      "future_research": "이 논문을 바탕으로, 라파미신과 ISR 억제제, Raptor 유전자 삭제를 이용한 치료 방법을 인체에서 확인하는 연구가 필요합니다. 또한, 이러한 치료 방법이 다른 질환에도 적용될 수 있는지 연구하는 연구도 필요합니다."
     }
   },
   {
@@ -1580,7 +1696,7 @@
     "authors": "Singh A, Kumar P, Siddharth, Kukreti R, Saso L, Kaushik M.",
     "doi": "10.3389/fbioe.2026.1952437",
     "pmid": "43163118",
-    "pmcid": "",
+    "pmcid": "PMC13849055",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43163118/",
     "abstract": "Artificial intelligence (AI), particularly in the field of nanomedicine, is rapidly revolutionizing the design, prediction, and application of nanoparticles at the nanoscale with great precision in oncology. Cancer is one of the primary causes of death worldwide, and though nanomedicine offers great promise in the treatment and diagnosis of various types of cancer, yet there are a number of challenges associated with it. The complexity of the tumor microenvironment, uncontrolled nanoparticle-cell interactions, and variable therapeutic outcomes present a complex problem that requires advanced analytical capabilities to solve them. AI, particularly machine learning (ML) and deep learning (DL), provides sophisticated methodologies to address these challenges through the analysis of extensive biological datasets, forecasting the biodistribution of nanoparticles, and discovering novel therapeutic targets. AI-based nanomedicine in oncology is transforming drug delivery systems like liposomes, polymeric nanoparticles, dendrimers, quantum dots, and exosomes by enhancing precision, minimizing toxicity, and enabling real-time monitoring of therapeutic outcomes. AI-driven predictive models have expedited the development of nanoparticle-based imaging probes and biosensors for cancer diagnosis. The integration of AI with high-throughput screening, molecular dynamics simulations, omics-based methodologies, and patient-derived data has uncovered novel prospects for cancer nanomedicine, customizable to specific genetic and phenotypic traits. However, several challenges must be resolved prior to the application of AI-driven nanomedicine in addressing the intricate issues related to the diagnosis and treatment of diverse cancer types. This review discusses that how AI and nanotechnology work together in oncology, especially when it comes to designing drugs, delivering them, and diagnosing different types of cancer.",
     "summary": "초록 기반 요약",
@@ -1602,7 +1718,7 @@
     "authors": "Fan X, Yang Y, Yang K, Ye R, Hu Y, Li J, Liu G, Chen J.",
     "doi": "10.3390/molecules31234290",
     "pmid": "43176723",
-    "pmcid": "",
+    "pmcid": "PMC13860996",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176723/",
     "abstract": "Nucleic acid therapeutics are limited by poor nuclease stability, creating a demand for novel modifications. Herein, we designed and synthesized an isoxazolidine-derived abasic monomer analog and its phosphoramidite building block for solid-phase oligonucleotide synthesis. These phosphoramidite and ethyleneoxy-linked CPG supports afforded full-length sequences with >99% coupling efficiency. The modification enhanced single-strand nuclease resistance in a stereochemistry-dependent manner: 3'-exonuclease stability followed S > racemic > R, while both pure R and S configurations outperformed the racemate against 5'-exonuclease. In 50% fetal bovine serum, no significant improvement in double-stranded siRNA stability was observed among configurations. Importantly, isoxazolidine-modified siRNAs retained gene-silencing activity comparable to natural and abasic dR H -modified controls. These findings demonstrate that isoxazolidine modification can enhance nuclease resistance without compromising siRNA potency, offering a promising scaffold for nucleic acid therapeutics.",
     "summary": "초록 기반 요약"
@@ -1748,7 +1864,7 @@
     "authors": "Doan L, Le NYH, Huynh KG.",
     "doi": "10.1021/acsomega.6c06483",
     "pmid": "43169852",
-    "pmcid": "",
+    "pmcid": "PMC13853573",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169852/",
     "abstract": "Neurodegenerative diseases such as Alzheimer's and Parkinson's remain major challenges in modern medicine due to the protective nature of the blood-brain barrier (BBB), which limits drug delivery to the brain. Graphene oxide (GO), a two-dimensional nanomaterial with a large surface area, tunable surface chemistry, and high drug-loading capacity, has emerged as a potential vehicle for targeted neurological drug delivery. This review summarizes GO synthesis methods, particularly Hummers and modified Hummers techniques, emphasizing their effects on structural characteristics and drug-loading performance. GO's abundant oxygen-containing functional groups facilitate surface modification and ligand conjugation, which may support BBB-associated transport and brain-targeted delivery. Recent studies demonstrate GO's applications in transporting neuroprotective agents, such as dopamine and antioxidant drugs, with controlled release profiles that enhance treatment efficacy for neurodegenerative diseases. Advantages include improved bioavailability, reduced systemic toxicity, and potential for multifunctional theranostic platforms. However, concerns regarding long-term toxicity, aggregation in physiological environments, and regulatory approval remain significant barriers to clinical translation. Future research should focus on optimizing synthesis for biocompatibility, developing stimuli-responsive smart delivery systems, and conducting comprehensive in vivo safety and efficacy evaluations. Overall, GO holds strong potential as an innovative nanocarrier to advance treatment strategies for neurodegenerative disorders.",
     "summary": "초록 기반 요약"
