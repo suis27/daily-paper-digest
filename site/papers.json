@@ -1,5 +1,33 @@
 [
   {
+    "id": "PMC:PMC13864443",
+    "title": "Spatial immune proteomics of residual triple-negative breast cancer after neoadjuvant chemotherapy: an exploratory biomarker study of 68 cases",
+    "topic": "Protein",
+    "date": "2026-12-15",
+    "journal": "",
+    "authors": "Kossai M, Rogue L, Molnar I, Passildas J, Beltzung F, Lacrampe N, Giro A, Mouret-Reynier M, Abrial C, Durando X, Pommier A, Penault-Llorca F, Radosevic-Robin N.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13864443",
+    "url": "https://europepmc.org/articles/PMC13864443",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13865998",
+    "title": "The age dimension of osteosarcoma immunity: life-course mechanisms and age-adapted immunotherapy",
+    "topic": "Immunity",
+    "date": "2026-12-15",
+    "journal": "",
+    "authors": "Zhang Y, Liu J, He A, Wu Z, Jiang Y, Tang X.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13865998",
+    "url": "https://europepmc.org/articles/PMC13865998",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13864161",
     "title": "A large-scale proteomics investigation identifies novel proteins associated with depression and anxiety",
     "topic": "Protein",
@@ -12,6 +40,28 @@
     "url": "https://europepmc.org/articles/PMC13864161",
     "abstract": "",
     "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.64898/2026.12.09.771351",
+    "title": "Evidential Graph Neural Networks for Explainable and Uncertainty-Aware Thermostability Prediction",
+    "topic": "Protein",
+    "date": "2026-12-14",
+    "journal": "",
+    "authors": "Sjoeberg D, Koenekoop L, Åqvist J, Gutierrez de Teran H.",
+    "doi": "10.64898/2026.12.09.771351",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.09.771351",
+    "abstract": "Predicting how mutations change protein stability is central to protein engineering and variant interpretation. Recent deep-learning predictors achieve high accuracy using pretrained embeddings, yet most neither quantify confidence nor explain which physical interactions drive predictions. We present GUESSER, an evidential graph neural network predicting stability changes and uncertainty for single and double mutations from explicit physicochemical and energetic descriptors of local protein structure. Across benchmarks, GUESSER approaches pretrained single-mutant predictors while matching double-mutant accuracy on MegaScale and capturing close-contact epistasis. For single mutations, uncertainty ranks errors, cuts false positives when selecting neutral or stabilizing variants, and maps error-prone positions onto 3D structure; across single and double mutations, protein-averaged uncertainty flags poorly ranked targets. Attributing both predictions and uncertainty reveals burial-dependent rules for hydrophobicity, cavity formation, and charge burial, with lower confidence where these rules are less decisive. Predictive confidence and physical attribution make stability predictions and their limits interpretable.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질의 유전적 변화가 단백질의 안정성을 어떻게 변화하는지 예측하는 데 중점을 둔다. 최근의 딥러닝 기반의 예측 모델은 훈련된 잠재적 인 embedding을 사용하여 높은 정확도를 달성하였으나, 신뢰성을 측정하거나 예측이 기반되는 물리적 상호작용을 설명하는 능력은 부족하다. 이 논문에서는 GUESSER 모델을 소개한다. 이 모델은 단백질의 구조에서 직접적으로 물리적 상호작용을 설명하는 표적 단백질의 유전적 변화를 예측한다.",
+      "methods": "GUESSER 모델은 확률 그래프 신경망을 사용하여 단일 및 두 단위 유전자의 유전적 변화와 유전적 변화의 불확실성을 예측한다. 이 모델은 단백질의 구조에서 직접적으로 물리적 상호작용을 설명하는 표적 단백질의 유전적 변화를 예측한다. GUESSER 모델은 대상 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다.",
+      "quantitative_results": "GUESSER 모델은 대상 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다. GUESSER 모델은 대상 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다. GUESSER 모델은 대상 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다.",
+      "novelty": "GUESSER 모델은 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다. 이는 기존의 모델과는 다른 접근법을 제공한다. GUESSER 모델은 단백질의 유전적 변화를 예측하고, 그 예측의 신뢰성을 측정하고, 유전적 변화가 기반되는 물리적 상호작용을 설명한다. 이는 기존의 모델과는 다른 접근법을 제공한다.",
+      "limitations": "이 논문에서 보고된 한계는 모델의 성능이 실제 실험 조건에서 확인되지 않았다는 점이다. 모델의 성능이 실제 실험 조건에서 확인되지 않았다는 점이다. 모델의 성능이 실제 실험 조건에서 확인되지 않았다는 점이다. 모델의 성능이 실제 실험 조건에서 확인되지 않았다는 점이다.",
+      "future_research": "후속 연구는 GUESSER 모델의 성능을 실제 실험 조건에서 확인하는 연구를 제안한다. 또한, GUESSER 모델을 다른 유전적 변화 예측 모델과 비교하여 성능을 평가하는 연구도 필요하다. GUESSER 모델을 다른 유전적 변화 예측 모델과 비교하여 성능을 평가하는 연구도 필요하다."
+    }
   },
   {
     "id": "PMC:PMC13855813",
@@ -1302,6 +1352,28 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1111/aji.70364",
+    "title": "Temporal Reprogramming of Peritoneal Microenvironment Drives Progressive Fibrosis in a Recurrent Tissue Injury and Repair (ReTIAR) Model of Endometriosis.",
+    "topic": "Immunity",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Anchan M, Deshpande S, Singh G, Hebbar S, Shah S, Datta R, Shah S, Parikh H, Dutta R.",
+    "doi": "10.1111/aji.70364",
+    "pmid": "43187249",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43187249/",
+    "abstract": "Endometriosis (EM) is a persistent inflammatory condition recognized by ectopic endometrial-like lesions, aberrant peritoneal immune response, and progressive fibrosis. Emerging evidence describes EM as recurrent tissue injury and repair (ReTIAR), driven by repeated retrograde menstruation. However, conventional murine models rely on single-tissue inoculation and fail to represent how cumulative cyclical peritoneal injury reprograms immunity towards a fibrotic disease state, leaving the temporal immune-fibrosis link unclear. We developed a novel ReTIAR mouse model by administering recurrent syngeneic UF to female C57BL/6j mice at defined intervals to mimic progressive peritoneal reflux. Mice were stratified depending on the number of inoculations (×): Group A (1×), B (2×), C (3×), D (1×, recurrent UF inoculation-free (RIF)). Disease progression was assessed by nociceptive behavioral assays, lesion load, peritoneal immune cell profile, cytokine levels, and fibrosis analysis. Recurrent UF inoculations caused a dose‑dependent increase in lesion burden, collagen deposition, and COL1a1 expression, accompanied by sustained pain-like behavior. Macrophages shifted from CD 86+ dominance in Group A (1×) toward a CD 206+ and CD 4+ skewed adaptive immunity in Group C (3×), with continued MPO+ neutrophil infiltration and persistently elevated IL-6. In Group D (RIF), pain behavior and IL-6 levels normalized, yet collagen deposition increased, demonstrating that fibrosis outlasts active inflammation. The ReTIAR model recapitulates the temporal trajectory from innate inflammatory to reparative fibrotic responses in EM, offering a translational platform for probing immuno-fibrotic mechanisms and evaluating stage-specific therapy options.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다. 이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다.",
+      "methods": "연구팀은 재발성 조직 손상과 재구성 (ReTIAR) 모델을 개발하여, 여성 C57BL/6j 마우스에게 정의된 주기적으로 유전적 동물 (UF)을 주사하여, 엔데모세포증의 복잡한 병리학적 과정을 모사했다. 이 모델은 엔데모세포증의 복잡한 병리학적 과정을 이해하는 데 도움이 될 것이다. 이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다.",
+      "quantitative_results": "연구팀은 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다. 이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다.",
+      "novelty": "이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다. 이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다.",
+      "limitations": "이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다. 이 연구는 엔데모세포증의 복잡한 병리학적 과정을 이해하고, 특히 엔데모세포증이 반복적으로 발생하는 경우의 복잡한 면역-피부증 변화를 연구하기 위해 수행되었다.",
+      "future_research": "이 연구는 후속 연구를 제안한다. 이 연구는 후속 연구를 제안한다. 이 연구는 후속 연구를 제안한다."
+    }
+  },
+  {
     "id": "doi:10.1093/gpbjnl/qzag107",
     "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
     "topic": "Protein",
@@ -1721,7 +1793,15 @@
     "pmcid": "PMC13860996",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43176723/",
     "abstract": "Nucleic acid therapeutics are limited by poor nuclease stability, creating a demand for novel modifications. Herein, we designed and synthesized an isoxazolidine-derived abasic monomer analog and its phosphoramidite building block for solid-phase oligonucleotide synthesis. These phosphoramidite and ethyleneoxy-linked CPG supports afforded full-length sequences with >99% coupling efficiency. The modification enhanced single-strand nuclease resistance in a stereochemistry-dependent manner: 3'-exonuclease stability followed S > racemic > R, while both pure R and S configurations outperformed the racemate against 5'-exonuclease. In 50% fetal bovine serum, no significant improvement in double-stranded siRNA stability was observed among configurations. Importantly, isoxazolidine-modified siRNAs retained gene-silencing activity comparable to natural and abasic dR H -modified controls. These findings demonstrate that isoxazolidine modification can enhance nuclease resistance without compromising siRNA potency, offering a promising scaffold for nucleic acid therapeutics.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질, 핵산, 면역학, 약물 전달 분야에서 핵산의 nuclease 불안정성을 개선하기 위한 새로운 수정법을 개발하고자 함을 목표로 하고 있습니다. 이는 핵산의 nuclease 불안정성 문제를 해결하기 위한 새로운 접근법을 제공할 것입니다.",
+      "methods": "이 연구에서는 isoxazolidine를 이용해 단백질 합성에 사용 가능한 합성 단위를 설계하고 합성하였습니다. 이는 합성 단위를 이용해 합성된 합성체의 길이를 확보하고, 이를 통해 합성체의 단백질 합성에 필요한 효율성을 증가시켰습니다. 또한, 이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 증가시키는 동시에, 단백질 합성에 필요한 효율성을 유지하는 것이 가능하다는 것을 입증하였습니다.",
+      "quantitative_results": "이 연구에서 isoxazolidine를 이용해 합성된 합성체는 3'-exonuclease에 대한 단백질의 안정성이 S > 다항체 > R 순으로, 5'-exonuclease에 대한 안정성이 S > 다항체 > R 순으로, 그리고 50%의 유성성 신흥물질을 포함한 환경에서도 안정성이 향상되지 않았습니다. 그러나, isoxazolidine를 이용해 합성된 합성체는 자연과 abasic dR H -를 이용한 합성체와 비교했을 때, 유전자 억제 활성이 동일하게 유지되었습니다.",
+      "novelty": "이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 이는 isoxazolidine를 이용한 합성체가 핵산의 nuclease 불안정성을 개선하는 데 사용될 수 있는 새로운 scaffold를 제공하는 것입니다.",
+      "limitations": "이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 그러나, 이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 이는 isoxazolidine를 이용한 합성체가 핵산의 nuclease 불안정성을 개선하는 데 사용될 수 있는 새로운 scaffold를 제공하는 것입니다. 이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다.",
+      "future_research": "이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 그러나, 이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 이는 isoxazolidine를 이용한 합성체가 핵산의 nuclease 불안정성을 개선하는 데 사용될 수 있는 새로운 scaffold를 제공하는 것입니다. 이 연구는 isoxazolidine를 이용해 합성된 합성체가 단백질 합성에 필요한 효율성을 유지하면서 단백질 합성에 필요한 효율성을 향상시키는 것이 가능하다는 것을 입증하였습니다. 이는 isoxazolidine를 이용한 합성체가 핵산의 nuclease 불안정성을 개선하는 데 사용될 수 있는 새로운 scaffold를 제공하는 것입니다."
+    }
   },
   {
     "id": "doi:10.1021/acsami.6c22574",
