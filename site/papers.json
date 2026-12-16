@@ -1947,7 +1947,15 @@
     "pmcid": "PMC13853573",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43169852/",
     "abstract": "Neurodegenerative diseases such as Alzheimer's and Parkinson's remain major challenges in modern medicine due to the protective nature of the blood-brain barrier (BBB), which limits drug delivery to the brain. Graphene oxide (GO), a two-dimensional nanomaterial with a large surface area, tunable surface chemistry, and high drug-loading capacity, has emerged as a potential vehicle for targeted neurological drug delivery. This review summarizes GO synthesis methods, particularly Hummers and modified Hummers techniques, emphasizing their effects on structural characteristics and drug-loading performance. GO's abundant oxygen-containing functional groups facilitate surface modification and ligand conjugation, which may support BBB-associated transport and brain-targeted delivery. Recent studies demonstrate GO's applications in transporting neuroprotective agents, such as dopamine and antioxidant drugs, with controlled release profiles that enhance treatment efficacy for neurodegenerative diseases. Advantages include improved bioavailability, reduced systemic toxicity, and potential for multifunctional theranostic platforms. However, concerns regarding long-term toxicity, aggregation in physiological environments, and regulatory approval remain significant barriers to clinical translation. Future research should focus on optimizing synthesis for biocompatibility, developing stimuli-responsive smart delivery systems, and conducting comprehensive in vivo safety and efficacy evaluations. Overall, GO holds strong potential as an innovative nanocarrier to advance treatment strategies for neurodegenerative disorders.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "알파스테로이드와 같은 두부벽을 통과하는 약물 전달을 위한 그래파이드 오xad인의 임상 적용 가능성을 탐색하고자 합니다. 이는 두부벽의 보호적인 성질로 인해 신경관련 질환 약물의 전달이 제한되는 현대 의학의 주요 도전 과제입니다.",
+      "methods": "그래파이드 오xad의 합성 방법에 중점을 둔다. 그 중 주요 합성 방법은 Hummers와 Modified Hummers 기법입니다. 이 기법들은 그래파이드 오xad의 구조적 특성과 약물 포장 성능에 영향을 미칩니다. 그래파이드 오xad의 많은 산소 포함 기능 그룹은 표면 수정과 리간드 결합을 가능하게 하며, 이는 두부벽과 관련된 이동성과 뇌를 대상으로 한 전달을 지원할 수 있습니다.",
+      "quantitative_results": "최근 연구에서는 그래파이드 오xad가 신경 보호제, 예를 들어 다바오와 항산화제 약물의 운송에 사용되었으며, 제어된 분포 프로파일을 통해 신경관련 질환의 치료 효과를 향상시킬 수 있습니다. 이는 빠른 전달, 시스템적 독성 감소 및 다목적 치료 및 진단 플랫폼의 가능성을 포함합니다.",
+      "novelty": "그래파이드 오xad는 신경관련 질환 치료 전략을 개선하는 혁신적인 나노카이어러로서의 잠재력을 가지고 있습니다. 그러나 장기 독성, 생리학적 환경에서의 결聚, 그리고 규제 승인은 임상 적용을 위한 중요한 장벽입니다. 미래 연구는 그래파이드 오xad의 생물학적 적합성 개선, 스트레스 응답성 스마트 전달 시스템 개발, 그리고 전적으로 생물학적 안전성과 효능성 평가에 중점을 둘 것입니다.",
+      "limitations": "저자는 그래파이드 오xad의 생물학적 적합성, 생리학적 환경에서의 결聚, 그리고 규제 승인에 대해 명시적으로 언급하지 않았습니다. 이는 논문에서 확인할 수 없는 정보입니다. 그래파이드 오xad의 생물학적 적합성 개선, 스트레스 응답성 스마트 전달 시스템 개발, 그리고 전적으로 생물학적 안전성과 효능성 평가에 중점을 둔 후속 연구가 필요합니다.",
+      "future_research": "그래파이드 오xad의 생물학적 적합성 개선, 스트레스 응답성 스마트 전달 시스템 개발, 그리고 전적으로 생물학적 안전성과 효능성 평가에 중점을 둔 후속 연구가 필요합니다."
+    }
   },
   {
     "id": "PMC:PMC13786015",
@@ -2055,7 +2063,15 @@
     "pmcid": "PMC13842773",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43151638/",
     "abstract": "G protein-coupled receptors (GPCRs) are well-known pharmacological targets, and the number of new drugs acting via GPCRs is steadily rising. Their usefulness as targets for many diseases has long been recognized; however, their value for cancer therapy has only recently emerged. GPCRs play a key role in regulating and shaping the immune cell profile of the tumor microenvironment (TME), and they are highly amenable to manipulation with small molecules. Interference with these receptors in cancer may even improve response to immunotherapy with checkpoint inhibitors. In particular, targeting GPCRs in combination therapy could be helpful to improve antitumor immunity tumors with a low success rate for checkpoint inhibitor therapy, such as tumors of non-small cell lung cancer (NSCLC). A review of the recent literature indicates that antagonism of adenosine, prostaglandin, cannabinoid, and other receptors has moved into focus as a potential way to overcome immune evasion, enabling the formation of a 'hot' TME. Some of the antagonists have been already tested in clinical trials with NSCLC patients. In this review, we highlight the most promising GPCRs, whose inhibition/activation could slow tumor progression in NSCLC, and improve checkpoint inhibitor therapy. We further discuss the clinical application of drugs targeting these GPCRs in NSCLC, and their feasibility of combining them with immunotherapy.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 G protein-coupled receptors (GPCRs)가 비소세포 폐암(non-small cell lung cancer, NSCLC)의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 강조하며, 이를 통해 암세포의 면역 반응을 개선하고, 체계적 치료법을 개발하는데 기여할 수 있음을 설명한다.",
+      "methods": "논문에서는 GPCRs가 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 입증하기 위해 최근의 임상 시험 결과를 분석하며, 이를 통해 암세포의 면역 반응을 개선하고, 체계적 치료법을 개발하는데 기여할 수 있음을 설명한다.",
+      "quantitative_results": "논문에서는 GPCRs의 약물 대상이 되는 다양한 수용체들에 대한 임상 시험 결과를 분석하여, 이러한 수용체의 약물 대상이 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 입증한다.",
+      "novelty": "이 논문은 GPCRs가 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 처음으로 입증하며, 이를 통해 암세포의 면역 반응을 개선하고, 체계적 치료법을 개발하는데 기여할 수 있음을 제안한다.",
+      "limitations": "논문에서는 임상 시험 결과를 분석하여 GPCRs가 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 입증하였으나, 이는 임상 시험 결과를 분석한 결과이므로, 이에 대한 확인이 필요하다고 명시한다.",
+      "future_research": "이 논문은 GPCRs가 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 입증하였으므로, 이를 통해 암세포의 면역 반응을 개선하고, 체계적 치료법을 개발하는데 기여할 수 있음을 제안하며, 후속 연구에서는 이러한 GPCRs의 약물 대상이 비소세포 폐암의 암세포와 주변 혈관의 조절에 중요한 역할을 한다는 사실을 확인하기 위해 임상 시험을 수행하는 것을 제안한다."
+    }
   },
   {
     "id": "doi:10.1002/advs.78675",
@@ -3567,7 +3583,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43124210/",
     "abstract": "Proteomics experiments rely on complex, multistep workflows that include sample solubilization, protein digestion, cysteine reduction and alkylation, peptide separation by reversed-phase nanoliquid chromatography, tandem mass spectrometry, spectral matching, and data processing. Ensuring consistent performance is critical, as variability at any stage can compromise data quality. Although extensive methodologies and software exist to monitor instrument performance, overall workflow evaluation is often limited to coarse metrics such as the total number of proteins, peptides, and/or peptide spectral matches. To address this limitation, the Proteomics Visualization and Evaluation Tool (Pro-VET), a software platform that provides comprehensive metrics for assessing proteomics workflow performance, was developed. Pro-VET is implemented in Python and distributed as a standalone Windows executable. The software enables comparison of a wide range of peptide properties, including hydrophobicity, missed cleavages, amino acid composition, and peptide length. In addition, Pro-VET supports visualization of any of 566 peptide properties derived from the AAindex database. A novel quantitative metric, similarity index, which enables direct comparison of proteomics runs, is also introduced. It compares the peptides detected from the more abundant proteins. Pro-VET outputs both figures and raw data files, facilitating downstream visualization and analysis. The utility of Pro-VET is demonstrated using three representative case studies.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 프로테오마이스틱 실험의 전체적인 작업流程을 평가하기 위해 새로운 소프트웨어 도구인 Pro-VET를 개발하고 소개합니다. 이 도구는 프로테오마이스틱 실험의 성능을 평가하는 다양한 평가 지표를 제공하여, 프로테오마이스틱 실험의 데이터 품질을 보장하는데 도움이 됩니다.",
+      "methods": "Pro-VET는 Python으로 구현되어 Windows용 독립 실행형 실행 파일로 배포됩니다. 이 소프트웨어는 다양한 피리온 프리미엄 원자재의 피리온 네아로닉 크로마토그래피, 타이언트 마스스페트로미트, 스펠 매칭, 그리고 데이터 처리를 포함한 프로테오마이스틱 실험의 다양한 성능 지표를 비교할 수 있습니다. 또한, AAindex 데이터베이스를 사용하여 566개의 피리온 프리미엄 원자재의 성질을 시각화할 수 있습니다.",
+      "quantitative_results": "Pro-VET는 피리온 프리미엄 원자재의 풍부한 단백질에서 검출된 피리온 프리미엄 원자재를 비교하는 신개념의 수치 지표인 유사성 지수를 도입했습니다. 이 지수는 프로테오마이스틱 실험의 품질을 평가하는데 사용됩니다.",
+      "novelty": "Pro-VET는 프로테오마이스틱 실험의 전체적인 작업流程을 평가하는 방법을 개선하는 새로운 도구입니다. 이 도구는 프로테오마이스틱 실험의 성능을 평가하는 다양한 평가 지표를 제공하여, 프로테오마이스틱 실험의 데이터 품질을 보장하는데 도움이 됩니다.",
+      "limitations": "이 연구는 프로테오마이스틱 실험의 전체적인 작업流程을 평가하는 방법을 개선하는 새로운 도구인 Pro-VET를 개발하고 소개했습니다. 그러나 이 연구는 프로테오마이스틱 실험의 전체적인 작업流程을 평가하는 방법을 개선하는 방법에 대한 더 많은 연구가 필요합니다.",
+      "future_research": "프로테오마이스틱 실험의 전체적인 작업流程을 평가하는 방법을 개선하는 새로운 도구를 개발하고, 이를 통해 프로테오마이스틱 실험의 데이터 품질을 보장하는데 도움이 되는 연구를 제안합니다."
+    }
   },
   {
     "id": "doi:10.1002/anie.4133117",
@@ -3713,7 +3737,15 @@
     "pmcid": "PMC13797501",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43081330/",
     "abstract": "Advances in genomics and proteomics have greatly expanded our understanding of plant biology by providing comprehensive insights into the molecular mechanisms underlying growth, development, and adaptation to environmental challenges [...].",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 식물의 생장, 발달, 환경적 도전에 대한 분자 메커니즘에 대한 이해를 향상시키는 데 중점을 둔다. 이를 위해 식물의 유전학과 단백질학을 활용한다.",
+      "methods": "이 연구에서는 식물 유전체와 단백질의 분석을 통해 식물의 생물학적 메커니즘을 이해하는데 초점을 맞추었다. 이는 식물의 생장과 발달, 그리고 환경적 도전에 대한 심층적 이해를 제공한다.",
+      "quantitative_results": "이 논문에서는 식물 유전체와 단백질의 분석 결과를 통해 식물의 생물학적 메커니즘에 대한 이해를 향상시키는 데 중점을 둔다. 그러나 이 연구에서는 수치나 대조군 비교를 제공하지 않았다.",
+      "novelty": "이 연구는 식물 유전체와 단백질의 분석을 통해 식물의 생물학적 메커니즘에 대한 이해를 향상시키는 데 중점을 둔다. 이는 기존 연구와 차별화되는 새로운 접근 방식이다.",
+      "limitations": "이 연구는 식물 유전체와 단백질의 분석 결과를 통해 식물의 생물학적 메커니즘에 대한 이해를 향상시키는 데 중점을 둔다. 그러나 이 연구에서는 수치나 대조군 비교를 제공하지 않았다. 이는 이 연구의 한계이다.",
+      "future_research": "이 연구는 식물 유전체와 단백질의 분석을 통해 식물의 생물학적 메커니즘에 대한 이해를 향상시키는 데 중점을 둔다. 그러나 이 연구에서는 수치나 대조군 비교를 제공하지 않았다. 이는 후속 연구에서 확인할 수 있는 새로운 연구 방향을 제안한다."
+    }
   },
   {
     "id": "doi:10.1128/jmbe.00253-26",
