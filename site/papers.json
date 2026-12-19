@@ -1,5 +1,19 @@
 [
   {
+    "id": "doi:10.1016/j.ejpb.2026.115325",
+    "title": "Corrigendum to \"Pharmacokinetic differences between subcutaneous injection and intradermal microneedle delivery of protein therapeutics\" [Eur. J. Pharm. Biopharm., 204 (2024), 114517].",
+    "topic": "Protein",
+    "date": "2026-12-18",
+    "journal": "",
+    "authors": "Koenitz L, Crean A, Vucen S.",
+    "doi": "10.1016/j.ejpb.2026.115325",
+    "pmid": "43206207",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43206207/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13873757",
     "title": "Paired archival proteomics characterizes histology-associated protein profiles in lung cancer brain metastasis",
     "topic": "Protein",
@@ -26,6 +40,78 @@
     "url": "https://europepmc.org/articles/PMC13874327",
     "abstract": "",
     "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1073/pnas.2625112123",
+    "title": "Overcoming systematic data biases enables accurate prediction of enzyme k cat fold changes for computational protein design.",
+    "topic": "Protein",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Rousset Y, Kroll A, Lercher MJ.",
+    "doi": "10.1073/pnas.2625112123",
+    "pmid": "43203699",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/",
+    "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant [Formula: see text] prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant-mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 현재의 모델들이 실제 유전자의 특정 변이에 대한 영향을 정확하게 예측하는 데에는 한계가 있다는 것을 보여줍니다. 이를 해결하기 위해, 유전자의 변이에 대한 특정 영향을 따로 분리하는 방법을 제시합니다.",
+      "methods": "저자들은 유전자의 변이가 어떤 방향으로 변화하는지와 유전자의 변이가 같은 활동 범위를 공유하는지 두 가지 주요 패턴을 이용해 모델을 개선했습니다. 이 패턴을 이용해 유전자의 변이에 대한 특정 영향을 예측하는 새로운 모델을 제시했습니다.",
+      "quantitative_results": "이 새로운 모델은 기존 모델보다 약간 더 정확하게 예측했습니다. 이 결과는 유전자의 변이가 특정 방향으로만 변화한다는 것을 보여주며, 이는 기존 모델이 유전자의 변이에 대한 통계적 패턴을 이용해 예측하는 것으로 보입니다.",
+      "novelty": "이 연구는 유전자의 변이에 대한 특정 영향을 정확하게 예측하는 데 필요한 새로운 접근법을 제시했습니다. 이 접근법은 유전자의 변이가 어떤 방향으로만 변화한다는 것을 확인할 수 없지만, 유전자의 변이에 대한 통계적 패턴을 이용하는 기존 모델과는 달리 유전자의 변이에 대한 실제 영향을 정확하게 예측하는 데 도움이 될 것입니다.",
+      "limitations": "저자는 유전자의 변이가 어떤 방향으로만 변화한다는 것을 확인할 수 없다고 밝혔습니다. 이 연구는 유전자의 변이에 대한 통계적 패턴을 이용해 예측하는 기존 모델과는 달리 유전자의 변이에 대한 실제 영향을 정확하게 예측하는 데 도움이 될 수 있다는 것을 보여주지만, 이는 유전자의 변이가 어떤 방향으로만 변화한다는 것을 확인할 수 없다는 한계를 가지고 있습니다.",
+      "future_research": "이 연구는 유전자의 변이에 대한 특정 영향을 정확하게 예측하는 데 필요한 새로운 접근법을 제시한 것에 대해 후속 연구를 제안합니다. 이 접근법은 유전자의 변이가 어떤 방향으로만 변화한다는 것을 확인할 수 없지만, 유전자의 변이에 대한 실제 영향을 정확하게 예측하는 데 도움이 될 수 있다는 것을 보여주기 때문입니다."
+    }
+  },
+  {
+    "id": "doi:10.1002/anie.6104899",
+    "title": "Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Zhang N, Sheng C, Qi L, Li Y, Li M.",
+    "doi": "10.1002/anie.6104899",
+    "pmid": "43207107",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43207107/",
+    "abstract": "Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics. We present a dual-responsive nucleic acid framework that integrates orthogonal biochemical and photochemical triggers to achieve bidirectional (OFF-ON-OFF) control of RNA cleavage in living mammalian cells. The design couples enzyme-mediated activation with light-triggered deactivation, linking endogenous biochemical recognition with user-defined optical termination to enable spatiotemporally resolved RNA regulation. This concept was first validated using an RNA-cleaving DNAzyme (APE1-DZ-PC) targeting survivin mRNA, where cleavage by the DNA repair enzyme apurinic/apyrimidinic endonuclease 1 (APE1)-overexpressed in many cancer cells-unlocks catalytic activity and subsequent UV irradiation of an embedded photocleavable linker terminates mRNA cleavage. The same logic was extended to an antisense oligonucleotide (APE1-A/PC-ASO) system targeting Bcl-2 mRNA, in which APE1-mediated activation enables RNase H-dependent RNA degradation, while light-induced photolysis disrupts the ASO/mRNA duplex and halts RNA cleavage. We further integrated APE1-DZ-PC with upconversion nanoparticles, enabling near-infrared-triggered photodeactivation for improved physiological applicability. Together, these results establish a chemically modular, genetically minimal strategy for programmable RNA regulation, providing a blueprint for next-generation nucleic acid therapeutics and synthetic biology tools that achieve cancer-selective, bidirectional modulation of RNA function in living cells.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1021/acsami.6c17258",
+    "title": "Red-Light-Recharged Persistent Luminescent Nanoparticles Strengthen Microalgae-Involved Tumor Radio-Photodynamic-Immunotherapy.",
+    "topic": "Immunity",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Zhang H, Xu Z, Wang Y, Yin X, Wang J, Yang T, Zhou H, Yi X.",
+    "doi": "10.1021/acsami.6c17258",
+    "pmid": "43204456",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43204456/",
+    "abstract": "Microalgae have demonstrated excellent advantages in tumor treatment. While they themselves cannot effectively eliminate tumor, a combination of microalgae with micro-nanoparticles can enhance the effect of microalgae in killing tumors and in activating antitumor immunity. Herein, red-light-recharged persistent luminescent nanoparticles (PLNP) were selected to assist microalgae for enhanced tumor radio-photodynamic-immunotherapy. The obtained PLNP could attach to microalgae after a simple mixture and did not cause severe death of microalgae for a certain period of time. Furthermore, red-light irradiation promoted the oxygen production of microalgae and strengthened the luminescence of ultraviolet light-charged PLNP. More importantly, X-ray effect, which could be enhanced by oxygen and PLNP, induced the death of microalgae, resulting in the release of chlorophyll. The released chlorophyll could be efficiently taken up by tumor cells and, under the luminescence of charged PLNP, mediate photodynamic therapy of the tumor. Furthermore, the microalgae-derived immune adjuvants, together with the induced immune cell death of the tumor, triggered definite systemic antitumor immunity, which could be further enhanced when combined with the PD-1 antibody. Therefore, under the successive irradiation of red light and X-ray, intratumoral injection of charged PLNP and microalgae significantly inhibited the growth of the primary tumor and the distant tumor, providing an antitumor reference strategy.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.tranon.2026.103159",
+    "title": "From local ablation to systemic immunity: Secondary activation of immune responses and immunotherapy in hepatocellular carcinoma.",
+    "topic": "Immunity",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Sun YD, Zhang B, Han JJ, Guo WJ, Dong XG.",
+    "doi": "10.1016/j.tranon.2026.103159",
+    "pmid": "43205326",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205326/",
+    "abstract": "Locoregional ablation is an established treatment for selected patients with hepatocellular carcinoma (HCC) and can alter local and systemic immune responses. Clinical studies have documented changes in circulating inflammatory mediators and immune-cell populations after ablation, some associated with tumor recurrence. However, differences in patient populations, study designs and sampling schedules limit our understanding of how these responses evolve. Current clinical evidence does not establish a consistent sequence of immune activation, suppression and subsequent reactivation. Experimental studies suggest that ablation may influence antitumor immunity through tumor antigen and damage-associated molecular pattern release, antigen presentation, regulated cell death and remodeling of the peri‑ablational microenvironment. These processes can support immune activation while engaging regulatory pathways that constrain antitumor responses. The contributions of hypoxia-associated signaling, extracellular matrix remodeling and potential recovery of effector-cell function remain uncertain in human HCC. In this Review, we examine clinical observations and experimental findings, focusing on the interplay between inflammatory and antigen-presenting responses and compensatory immunoregulation. Rather than proposing a distinct mechanism or a fixed sequence of immune phases, we use these interacting processes to organize existing evidence and highlight unresolved questions. Whether antitumor immune function can be sustained or restored after ablation, and whether immune changes can inform the timing of immunotherapy, require prospective investigation. Longitudinal immune profiling and carefully designed clinical trials may help identify useful biomarkers and guide rational ablation-immunotherapy combinations in HCC.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 간세포암 환자에서 레토르그라피 치료 후 발생하는 면역 반응과 면역 치료의 적절한 시기에 대한 이해를 높이기 위한 연구입니다. 이는 기존의 연구와는 다른 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
+      "methods": "이 연구는 간세포암 환자에서 레토르그라피 치료 후 발생하는 면역 반응을 조사하기 위해 임상 데이터와 실험적 연구 결과를 분석했습니다. 이는 간세포암 환자에서 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
+      "quantitative_results": "이 연구에서는 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
+      "novelty": "이 논문은 기존 연구와는 다른 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
+      "limitations": "이 연구는 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다. 그러나 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
+      "future_research": "이 연구는 후속 연구를 통해 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다."
+    }
   },
   {
     "id": "doi:10.64898/2026.12.15.774181",
@@ -83,7 +169,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43196277/",
     "abstract": "Improving tumor immunogenicity and reshaping the immunosuppressive tumor microenvironment (TME) are essential for effective immunotherapy in hepatocellular carcinoma (HCC). Pyroptosis, an immunogenic form of programmed cell death, can effectively enhance tumor immunogenicity and promote tumor immunotherapy. However, the hypoxic and low-immunogenicity characteristics of the TME significantly limit the therapeutic efficacy of immune checkpoint inhibitors. In this study, we design and engineer a piezoelectrically catalyzed lanthanum precursor-doped SnCo perovskite hydroxide La-SnCo(OH) 6 (LSCP). Leveraging its exceptional piezoelectric properties, LSCP promotes the generation of substantial amounts of reactive oxygen species within tumor cells under ultrasound irradiation, inducing pyroptosis in HCC cells. Moreover, the released La 3+ ions strongly disrupt the lysosomal membrane, enhancing pyroptosis. Importantly, immunogenic cell death elicited by LSCP triggers a tumor-specific immune response. Simultaneously, the piezoelectric signals generated by LSCP under ultrasound irradiation significantly promote the activation of anti-cancer immunity within the immunological microenvironment. We demonstrate the synergistic effect of LSCP-induced programmed cell pyroptosis and piezoelectric immunotherapy, complemented by RNA-seq analysis, which underscores the potential of this dual-targeting approach. This dual-treatment system focuses on tumor cells and the tumor microenvironment through piezoelectric catalysis, presenting a promising strategy for durable and efficacious cancer therapy.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 간세포종(HCC)의 면역성 퇴화된 세포 환경(TME)을 개선하고 효과적인 면역 치료를 위한 투자성을 향상시키는 데 중점을 둔다. 이 연구는 페즈코타시틱 촉매화된 램산 precursor로 구성된 SnCo perovskite hydroxide(LSCP)를 사용하여 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다.",
+      "methods": "이 연구에서는 페즈코타시틱 촉매화된 램산 precursor로 구성된 SnCo perovskite hydroxide(LSCP)를 설계하고 설계한다. 이는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화된 램산 precursor로 구성된 SnCo perovskite hydroxide(LSCP)를 사용하여 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다.",
+      "quantitative_results": "이 연구는 페즈코타시틱 촉매화된 램산 precursor로 구성된 SnCo perovskite hydroxide(LSCP)를 사용하여 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다.",
+      "novelty": "이 연구는 기존 연구와 비교하여 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다.",
+      "limitations": "이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다.",
+      "future_research": "이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다. 이 연구는 페즈코타시틱 촉매화를 통해 페즈코타시틱 촉매화와 면역 치료를 병용하는 방법을 개발한다."
+    }
   },
   {
     "id": "doi:10.64898/2026.12.10.772391",
@@ -1621,6 +1715,34 @@
     "pmcid": "PMC13876741",
     "url": "https://europepmc.org/articles/PMC13876741",
     "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1167/iovs.67.14.45",
+    "title": "Deep-Intronic CYP4V2 Variants in Bietti Crystalline Dystrophy: Aberrant Splicing and Antisense Oligonucleotide Correction.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Zhang R, Jiao Y, Wang Y, Liu X, Hang C, Li J, Zhao T, Xia W, Zhang T, Chen J, Wan X, Sun X.",
+    "doi": "10.1167/iovs.67.14.45",
+    "pmid": "43210173",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210173/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.molcel.2026.11.018",
+    "title": "Beyond splicing: An antisense twist in SMA therapy.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Eid M, Ast G.",
+    "doi": "10.1016/j.molcel.2026.11.018",
+    "pmid": "43205366",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43205366/",
+    "abstract": "In this issue of Molecular Cell, Stigliano et al. 1 reveal that nusinersen, an antisense oligonucleotide used to correct splicing in spinal muscular atrophy, promotes gene looping and transcriptional activation. This uncovers a 3D chromatin modulatory role for RNA-targeted therapeutics.",
     "summary": "초록 기반 요약"
   },
   {
