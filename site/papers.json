@@ -14,6 +14,28 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1016/j.bcp.2026.118746",
+    "title": "The impact of innate immunity in sepsis.",
+    "topic": "Immunity",
+    "date": "2026-12-18",
+    "journal": "",
+    "authors": "Jochem E, Gallagher A, Carty M.",
+    "doi": "10.1016/j.bcp.2026.118746",
+    "pmid": "43211993",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211993/",
+    "abstract": "The innate immune response is the first line of host defense against invading pathogens and activates the adaptive system for antigen specific immunity. This exquisite host defense system is usually very successful at the elimination of microbial pathogens. However, in some situations the microbial pathogen is not successfully cleared and can persist in causing systemic infection leading to the development of sepsis. Sepsis is described as a dysregulated host response to infection, affects millions of people worldwide and has a fatality rate of approximately 20%. It is the most expensive condition to treat in hospitals, but unfortunately clinical trials of new drugs have failed, and antibiotics and supportive care have remained the cornerstone of sepsis treatment. From an immunological perspective there are 2 main phases of sepsis, an initial hyperinflammatory phase characterised by a cytokine storm, followed by a period of immunosuppression characterised by T cell exhaustion and profound immune cell death. In this review we explore the innate immune mechanisms that occur in sepsis that drive the cytokine storm, the metabolic alterations, and the cell death mechanisms that are activated that deplete both innate and adaptive immune cells. In particular, we will focus on the advances that have been made in this field during the last 5 years.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인내성 면역 반응이 감염으로 인한 세ps스의 초기 과정에서 발생하는 cytokine 과열과 세포 사망을 어떻게 조장하는지에 대해 조명합니다. 이는 세ps스의 치료에 대한 새로운 약물 개발의 실패와 병원 내 감염 치료의 기본으로 남아 있는 항생제와 지지 치료에 대한 이해를 뒷받침합니다.",
+      "methods": "논문은 인내성 면역 반응의 기초적인 메커니즘, 메타블로일로 치환, 그리고 사망 메커니즘에 대한 세분화된 분석을 통해 인내성 면역이 세ps스에서 어떻게 활성화되는지에 대해 설명합니다. 이는 5년 동안 진행된 연구에서의 진보를 조명합니다.",
+      "quantitative_results": "논문에서는 세ps스에서 발생하는 cytokine 과열과 세포 사망에 대한 수치를 제공하지 않습니다. 이는 연구의 목적과 관련이 없으며, 이는 논문의 초록에서 확인할 수 없습니다.",
+      "novelty": "이 논문은 인내성 면역 반응이 cytokine 과열과 세포 사망을 어떻게 조장하는지에 대한 새로운 이해를 제공합니다. 이는 기존 연구와 비교하여 이론적이고 실질적인 진보를 보여줍니다.",
+      "limitations": "논문은 인내성 면역 반응이 cytokine 과열과 세포 사망을 조장하는 메커니즘에 대한 이해를 뒷받침하기 위해 필요한 추가 연구가 필요하다는 한계를 명시하지 않았습니다. 이는 논문의 초록에서 확인할 수 없습니다.",
+      "future_research": "논문은 인내성 면역 반응이 cytokine 과열과 세포 사망을 조장하는 메커니즘에 대한 이해를 뒷받침하기 위해 추가 연구를 제안합니다. 이는 인내성 면역 반응의 복잡성과 그에 따른 복잡한 치료 접근법을 이해하는 데 도움이 될 것입니다."
+    }
+  },
+  {
     "id": "PMC:PMC13873757",
     "title": "Paired archival proteomics characterizes histology-associated protein profiles in lung cancer brain metastasis",
     "topic": "Protein",
@@ -75,7 +97,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43207107/",
     "abstract": "Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics. We present a dual-responsive nucleic acid framework that integrates orthogonal biochemical and photochemical triggers to achieve bidirectional (OFF-ON-OFF) control of RNA cleavage in living mammalian cells. The design couples enzyme-mediated activation with light-triggered deactivation, linking endogenous biochemical recognition with user-defined optical termination to enable spatiotemporally resolved RNA regulation. This concept was first validated using an RNA-cleaving DNAzyme (APE1-DZ-PC) targeting survivin mRNA, where cleavage by the DNA repair enzyme apurinic/apyrimidinic endonuclease 1 (APE1)-overexpressed in many cancer cells-unlocks catalytic activity and subsequent UV irradiation of an embedded photocleavable linker terminates mRNA cleavage. The same logic was extended to an antisense oligonucleotide (APE1-A/PC-ASO) system targeting Bcl-2 mRNA, in which APE1-mediated activation enables RNase H-dependent RNA degradation, while light-induced photolysis disrupts the ASO/mRNA duplex and halts RNA cleavage. We further integrated APE1-DZ-PC with upconversion nanoparticles, enabling near-infrared-triggered photodeactivation for improved physiological applicability. Together, these results establish a chemically modular, genetically minimal strategy for programmable RNA regulation, providing a blueprint for next-generation nucleic acid therapeutics and synthetic biology tools that achieve cancer-selective, bidirectional modulation of RNA function in living cells.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 암세포에서 유전자 활성화를 조절하는 데 사용되는 RNA 분해 효소와 광학적 요인을 통합한 새로운 방법을 제시합니다. 이 방법은 유전자 활성화와 활성화를 제어하는 데 사용되는 유전자 치료제의 발전을 가능하게 합니다.",
+      "methods": "논문에서는 유전자 치료제인 DNAzyme와 아나스텐 염소를 사용하여 유전자 mRNA를 분해하는 방법을 제시했습니다. 또한, 유전자 치료제와 유전자 mRNA를 결합하는 아나스텐 염소와 광학적 요인을 통합하여 유전자 분해를 제어하는 방법도 제시했습니다. 이 방법은 유전자 치료제의 신경모델화를 가능하게 하며, 유전자 치료제와 유전자 분해를 통합하는 새로운 방법을 제시합니다.",
+      "quantitative_results": "논문에서는 유전자 치료제와 광학적 요인을 통합하여 유전자 치료제의 유전자 분해를 제어하는 방법을 실험적으로 확인했습니다. 이 방법은 유전자 치료제의 유전자 분해를 유전자 치료제의 유전자 활성화와 유전자 분해 사이에서 제어하는 데 사용될 수 있습니다.",
+      "novelty": "이 논문은 유전자 치료제와 광학적 요인을 통합하여 유전자 치료제의 유전자 분해를 제어하는 새로운 방법을 제시했습니다. 이 방법은 유전자 치료제의 유전자 분해를 유전자 치료제의 유전자 활성화와 유전자 분해 사이에서 제어하는 데 사용될 수 있습니다.",
+      "limitations": "논문에서는 유전자 치료제와 광학적 요인을 통합하여 유전자 치료제의 유전자 분해를 제어하는 방법을 실험적으로 확인했습니다. 그러나 이 방법이 실제 암세포에서 어떻게 작동하는지에 대한 확인은 아직 이루어지지 않았습니다. 또한, 이 방법이 유전자 치료제의 유전자 분해를 유전자 치료제의 유전자 활성화와 유전자 분해 사이에서 제어하는 데 사용될 수 있는지에 대한 확인도 이루어지지 않았습니다.",
+      "future_research": "이 논문은 유전자 치료제와 광학적 요인을 통합하여 유전자 치료제의 유전자 분해를 제어하는 새로운 방법을 제시했습니다. 이 방법은 유전자 치료제의 유전자 분해를 유전자 치료제의 유전자 활성화와 유전자 분해 사이에서 제어하는 데 사용될 수 있습니다. 이 방법을 더 실험적으로 확인하고, 실제 암세포에서 작동하는지 확인하는 연구가 필요합니다."
+    }
   },
   {
     "id": "doi:10.1021/acsami.6c17258",
@@ -263,7 +293,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/",
     "abstract": "Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development of protein solubility engineering techniques, ranging from empirical optimization of expression and formulation conditions to rational redesign, directed evolution, computational prediction, protein engineering with the help of Artificial Intelligence (AI), and de novo protein design. The key strategies covered are solvent engineering, fusion-assisted expression, molecular chaperone systems, sequence optimization, structural modification, molecular dynamics simulations, machine learning prediction, and generative protein design. Environmental and formulation strategies enhance protein-solvent interactions and stability, while genetic and structural engineering enable permanent optimization of the protein sequence to achieve higher levels of protein folding and soluble expression. Combining protein design algorithms with synthetic biology, robotics, and an automated design-build-test-learn (DBTL) cycle is creating a new era of autonomous protein design. Synergistic integration of protein language models, molecular simulations, synthetic biology, and automation will be necessary to enable future protein design of highly soluble, stable, functional, manufacturable proteins beyond natural evolutionary capabilities.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질의 흡수성을 개량하는 방법론을 다루며, 이를 통해 단백질 생산, 구조 해석 및 임상 및 산업적인 생물학적 기술 분야에서의 응용이 가능해질 것으로 예상된다. 흡수성 관련 요인, 단백질의 순서, 펩타이드의 에너지 동력, 구조 동역학, 결합 메커니즘, 그리고 세포 환경 등이 흡수성에 영향을 미친다. 이 논문은 단백질 흡수성 개량을 위한 기술 개발을 다루며, 단백질의 표현과 포뮬레이션 조건을 경험적으로 최적화하는 방법부터 유추 redesign, 지도 유도 변이, 계산적 예측, 단백질을 AI를 도와서 개량하는 방법, 그리고 신생 단백질 설계까지 다루고 있다.",
+      "methods": "이 논문은 단백질 흡수성을 개량하기 위한 다양한 방법론을 다루며, 환경과 포뮬레이션 전략을 통해 단백질-흡수물질 상호작용과 안정성을 향상시키는 방법, 유전적 및 구조적 변이를 통해 단백질의 순서를 지속적으로 최적화하는 방법, 단백질의 구조를 수정하는 방법, 단백질 동력 모델링, 머신 러닝 예측, 그리고 신생 단백질 설계를 포함한다. AI를 도와서 단백질을 설계하는 방법론을 포함한다.",
+      "quantitative_results": "이 논문에서는 수치적 결과나 실험 조건이 언급되지 않았다. 그러나 이 논문은 단백질 흡수성을 개량하는 다양한 방법론을 다루며, 이 방법론이 단백질의 흡수성을 향상시키는 데 어떻게 도움이 되는지에 대해 설명하고 있다.",
+      "novelty": "이 논문은 단백질 흡수성을 개량하는 방법론을 다루며, 이 방법론이 단백질의 흡수성을 향상시키는 데 어떻게 도움이 되는지에 대해 설명하고 있다. 이 방법론은 기존 연구 대비 더 많은 방법론을 제시하며, AI를 도와서 단백질을 설계하는 방법론을 포함한다. 이 방법론은 단백질의 흡수성을 향상시키는 데 새로운 시도를 제공한다.",
+      "limitations": "이 논문에서는 실험 조건이나 결과가 언급되지 않았다. 그러나 이 논문은 단백질 흡수성을 개량하는 방법론을 다루며, 이 방법론이 단백질의 흡수성을 향상시키는 데 어떻게 도움이 되는지에 대해 설명하고 있다. 이 방법론은 단백질의 흡수성을 향상시키는 데 어떻게 도움이 되는지에 대해 더 많은 연구가 필요하다는 한계를 제시한다.",
+      "future_research": "이 논문은 AI를 도와서 단백질을 설계하는 방법론을 다루며, 이 방법론을 통해 단백질의 흡수성을 향상시키는 데 어떻게 도움이 되는지에 대해 설명하고 있다. 이 방법론을 통해 앞으로 단백질의 흡수성을 향상시키는 데 필요한 연구가 이루어질 것으로 예상된다."
+    }
   },
   {
     "id": "doi:10.1172/jci207428",
@@ -291,7 +329,15 @@
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.14.26370426",
     "abstract": "Prenatal channelopathies are severe disorders caused by abnormal ion channel function in developing tissues associated with germline heterozygous variants. Here we evaluate how the variant allele fraction (VAF) of a pathogenic variant correlates with disease severity in a brain malformation (MCDs) associated gene SCN3A. We find that a gain-of-function ion-channel pathology in only a subset of cells may be sufficient to trigger MCDs with a spectrum of severity. We identify two unrelated individuals with the same de novo p.R1621Q mutation in SCN3A, one mosaic and one germline. The individual with a mosaic variant (~17% VAF) presented with bilateral Perisylvian polymicrogyria (PMG). The individual with a germline variant (50% VAF) displayed bilateral diffuse PMG. Patch clamp analysis of iNeurons derived from iPSCs containing SCN3A-p.R1621Q demonstrated increased persistent sodium current and neuronal excitability, which can be partially recovered with a novel antisense oligonucleotide. In vitro mosaicism modeling demonstrated 12.5-25% allele fraction of variant neurons was sufficient to disrupt neural circuits. These findings link mosaicism with neuronal network dysfunction and phenotypic variability of prenatal channelopathies.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 소염전 성장막이 가지는 변이 분자 비율이 뇌 결함 관련 유전자 SCN3A의 변이에 따른 질환의 심각도와 관련성을 평가하고, 이에 따른 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 초점을 맞추고 있습니다.",
+      "methods": "이 연구에서는 iNeurons을 이용하여 iPSCs에서 SCN3A-p.R1621Q 변이를 가진 세포의 전기적 특성을 조사하였으며, 또한 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애를 유발하는지 확인하기 위해 변이 유전자를 가진 세포의 12.5-25% 비율을 모델링하였습니다.",
+      "quantitative_results": "변이 유전자를 가진 세포의 비율이 17%인 경우, 두개 둘로의 Perisylvian polymicrogyria (PMG)가 나타났으며, 변이 유전자를 가진 세포의 비율이 50%인 경우, 두개 둘로의 전방향적인 PMG가 나타났습니다. 또한, 변이 유전자를 가진 세포의 12.5-25% 비율이 신경 네트워크의 기능 장애를 유발하는 것으로 나타났습니다.",
+      "novelty": "이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 처음으로 보여주었습니다.",
+      "limitations": "이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다. 그러나 이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다. 이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다.",
+      "future_research": "이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다. 이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다. 이 연구는 변이 유전자를 가진 세포의 비율이 신경 네트워크의 기능 장애와 유전적 다양성을 설명하는 데 중요한 역할을 한다는 것을 보여주었습니다."
+    }
   },
   {
     "id": "doi:10.64898/2026.12.14.774040",
@@ -304,7 +350,21 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.14.774040",
-    "abstract": "hybridization remain difficult to predict. Here, we use concentration-dependent dimethyl sulfate mutational profiling (DMS-MaPseq) to simultaneously quantify ASO occupancy and accompanying changes in RNA accessibility within a model mRNA. We find that local and distal changes in nucleotide accessibility track with ASO occupancy, with ensemble deconvolution and single-molecule mutation correlations supporting redistribution of RNA conformational populations. Occupation of neighboring sequences produces distinct structural rearrangements, revealing structural coupling between sequences not predicted to participate in direct base-pairing interactions. Furthermore, cell-free translation measurements demonstrate that efficient target engagement under probing conditions does not necessarily translate into substantial functional inhibition. Together, these findings establish a quantitative framework for distinguishing the extent of ASO hybridization from its structural and functional consequences and highlight the utility of ASOs as molecular perturbations for investigating the network of intramolecular interactions that govern RNA accessibility.",
+    "abstract": "ABSTRACT Antisense oligonucleotides (ASOs) offer a means of manipulating RNA function, yet the structural consequences of their hybridization remain difficult to predict. Here, we use concentration-dependent dimethyl sulfate mutational profiling (DMS-MaPseq) to simultaneously quantify ASO occupancy and accompanying changes in RNA accessibility within a model mRNA. We find that local and distal changes in nucleotide accessibility track with ASO occupancy, with ensemble deconvolution and single-molecule mutation correlations supporting redistribution of RNA conformational populations. Occupation of neighboring sequences produces distinct structural rearrangements, revealing structural coupling between sequences not predicted to participate in direct base-pairing interactions. Furthermore, cell-free translation measurements demonstrate that efficient target engagement under probing conditions does not necessarily translate into substantial functional inhibition. Together, these findings establish a quantitative framework for distinguishing the extent of ASO hybridization from its structural and functional consequences and highlight the utility of ASOs as molecular perturbations for investigating the network of intramolecular interactions that govern RNA accessibility.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1080/1061186x.2026.2777413",
+    "title": "Nanoparticle-Based Drug Delivery and Photodynamic Therapy for Breast Cancer: Advances, Challenges, and Clinical Prospects.",
+    "topic": "Drug delivery",
+    "date": "2026-12-15",
+    "journal": "",
+    "authors": "Li X.",
+    "doi": "10.1080/1061186x.2026.2777413",
+    "pmid": "43189044",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43189044/",
+    "abstract": "Breast cancer remains the most common malignancy among women worldwide, requiring more selective and locally controllable therapies. Photodynamic therapy (PDT) offers spatially confined cytotoxicity through light-activated photosensitizer-mediated reactive oxygen species generation, but its application is limited by poor photosensitizer solubility and selectivity, shallow light penetration, heterogeneous tumor accumulation, hypoxia, and variable dosimetry. Nanoparticle-enabled PDT (NP-PDT) has been developed to address these barriers by improving photosensitizer delivery, controlled release, tumor or organelle targeting, oxygen modulation, imaging guidance, and combination therapy. This review critically examines recent breast cancer NP-PDT advances, emphasizing developments, including stimuli-responsive platforms, nanobody-functionalized systems, oxygen-generating and Type I photochemical designs, image-guided theranostics, and combinations with chemotherapy, photothermal therapy, immunotherapy, metabolic therapy, and gene-based approaches. We introduce a Barrier-Design-Translation framework that evaluates each strategy by the barrier addressed, the design solution used, and the strength and limitations of the supporting translational evidence. Applying this framework shows that most breast cancer NP-PDT platforms remain preclinical, highlighting the need for clinically realistic light delivery, standardized dosimetry, safety, scalable manufacturing, and patient-selection criteria.",
     "summary": "초록 기반 요약"
   },
   {
@@ -1746,6 +1806,48 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "PMC:PMC13867072",
+    "title": "Neuropsychiatric Symptom Severity Associations with CSF Proteomics in Alzheimer’s Disease",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Gonçalves M, Macedo A, Pola I, Woo M, Godoy J, Rahmouni N, Lebrun A, Oliva‐Lopez D, Chan T, Hosseini S, Trudel L, Bezgin G, Hall B, Aumont E, Socualaya K, Zheng Y, Therriault J, Fonov V, Ashton N, Zetterberg H, Benedet A, Rosa‐Neto P.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13867072",
+    "url": "https://europepmc.org/articles/PMC13867072",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13867787",
+    "title": "Plasma Proteomics Identifies Novel Biomarkers of Amyloid Pathology in Alzheimer’s Disease",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Xia X, Qin Q, Tang Y.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13867787",
+    "url": "https://europepmc.org/articles/PMC13867787",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13867709",
+    "title": "Enabling Robust Biological Discovery Through Consortium‐Scale Plasma Proteomics",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Finney C, An L, Winchester L, Vogel J, Wilkins H, Burns J, Swerdlow R, Slawson C, Rothstein J, Lutz M, Saloner R, Shvetcov A.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13867709",
+    "url": "https://europepmc.org/articles/PMC13867709",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1093/gpbjnl/qzag107",
     "title": "PRIDE: A Survey and Benchmark for Structure-guided Protein Design with Deep Learning.",
     "topic": "Protein",
@@ -1810,6 +1912,20 @@
       "limitations": "이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구에서는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다.",
       "future_research": "이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다. 이 연구는 폐로의 접근성을 향상시키고 분비를 제어하는 데 사용되었습니다."
     }
+  },
+  {
+    "id": "doi:10.3855/jidc.22238",
+    "title": "Cellular Reservoirs of Trained Immunity: From Myeloid and Lymphoid Cells to Endothelial and Epithelial Barriers.",
+    "topic": "Immunity",
+    "date": "2026-11-30",
+    "journal": "",
+    "authors": "Ruelas-Ruiz LC, Rendon-Perez A, Rosas-Taraco AG.",
+    "doi": "10.3855/jidc.22238",
+    "pmid": "43210670",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210670/",
+    "abstract": "Trained immunity (TI) is a recently discovered feature of the innate immune system, characterized by the capacity of innate immune cells to undergo functional reprogramming following primary stimulation, resulting in enhanced responses upon secondary challenges. This paradigm challenges the view of innate immunity as short-lived and nonspecific, revealing that memory-like features can emerge through epigenetic, metabolic, and transcriptional remodeling. In this review, we dissect the cellular and molecular underpinnings of TI across a wide range of immune and non-immune cells. We examine the cellular and molecular mechanisms driving TI across diverse innate immune cell types. TI has been described in lymphoid cells such as innate lymphoid cells (ILCs) and natural killer (NK) cells, as well as in classical myeloid cells, including monocytes, macrophages, neutrophils, and dendritic cells (DCs), all of which exhibit long-term adaptations to inflammatory stimuli. Hematopoietic stem cells (HSCs) also act as reservoirs of innate memory, passing on trained phenotypes through differentiation. Emerging data also suggest that non-hematopoietic cell types, such as endothelial and epithelial cells, can acquire trained features, expanding the landscape of innate memory. Together, these findings redefine the boundaries of innate cells and open new avenues for immunotherapy strategies. However, maladaptive training in the context of chronic inflammation warrants caution. By targeting TI, it may be possible to enhance host defense in vulnerable populations, optimize vaccine efficacy, and mitigate inflammatory or infectious diseases.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.64898/2026.11.25.769346",
