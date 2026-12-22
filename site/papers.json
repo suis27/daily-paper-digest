@@ -1,5 +1,27 @@
 [
   {
+    "id": "doi:10.1002/jum.70597",
+    "title": "Boosting the Immune Response-UTMD Combined Immunotherapy for Cancer Treatment.",
+    "topic": "Immunity",
+    "date": "2026-12-20",
+    "journal": "",
+    "authors": "Yang X, Hao Y, Li S, Jiang W.",
+    "doi": "10.1002/jum.70597",
+    "pmid": "43217679",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217679/",
+    "abstract": "In recent years, a growing body of research has confirmed that ultrasound can mediate tumor immunotherapy. Ultrasound-targeted microbubble destruction (UTMD) technology uses microbubbles as carriers to deliver immunomodulatory adjuvants specifically to tumor cells or immune cells. This approach not only enhances the body's systemic immune response and improves the efficacy of tumor immunotherapy but also reduces the dosage of immunomodulatory adjuvants and mitigates their toxic side effects. This review aims to provide a reliable reference for the emerging field of UTMD-induced or -assisted immunotherapy for various tumors, with the goal of promoting the further development of related technologies and expanding their medical applications.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 초음波를 이용한 면역 치료법인 초음波-탄소산화물-면역 치료법(UTMD)을 소개하고, 이 방법이 다양한 종양에 대한 면역 반응을 향상시키고, 면역 치료제의 용량을 줄이고, 부작용을 줄이는 방법을 설명한다. 이 연구는 초음波를 이용한 면역 치료의 새로운 분야를 개척하고, 관련 기술의 발전과 의료적 응용의 확장에 대한 지침을 제공한다.",
+      "methods": "이 연구는 초음波를 이용하여 면역 치료제를 면역 치료 대상인 종양 세포나 면역 세포에 정확하게 전달하는 UTMD 기술을 사용한다. 이 기술은 면역 치료제를 면역 반응을 향상시키는 약물로 사용하며, 이는 종양 치료와 면역 치료의 효과를 향상시키고, 면역 치료제의 용량을 줄이고, 부작용을 줄이는 효과가 있다.",
+      "quantitative_results": "이 연구에서는 초음波를 이용한 면역 치료의 효과를 분석하여, 종양 치료와 면역 치료의 효과를 향상시키고, 면역 치료제의 용량을 줄이고, 부작용을 줄이는 효과를 확인했다.",
+      "novelty": "이 연구는 초음波를 이용한 면역 치료의 새로운 방법을 제시하며, 기존 연구보다 더 효과적인 면역 치료 방법을 제시한다. 이 연구는 초음波를 이용한 면역 치료의 새로운 분야를 개척하고, 관련 기술의 발전과 의료적 응용의 확장을 위한 지침을 제공한다.",
+      "limitations": "이 연구는 초음波를 이용한 면역 치료의 효과를 확인하는 데 사용된 데이터가 제한적이며, 실제 환자 데이터를 사용하지 않았다. 또한, 이 연구는 면역 치료의 효과를 향상시키는 방법을 제시하지만, 이 방법이 실제 환자에게 적용될 수 있는지 여부는 확인되지 않았다.",
+      "future_research": "이 연구는 초음波를 이용한 면역 치료의 효과를 더 잘 이해하고, 이 방법이 실제 환자에게 적용될 수 있는지 여부를 확인하기 위한 후속 연구를 제안한다. 또한, 이 연구는 초음波를 이용한 면역 치료의 새로운 분야를 개척하고, 관련 기술의 발전과 의료적 응용의 확장을 위한 지침을 제공한다."
+    }
+  },
+  {
     "id": "doi:10.1016/j.ejpb.2026.115325",
     "title": "Corrigendum to \"Pharmacokinetic differences between subcutaneous injection and intradermal microneedle delivery of protein therapeutics\" [Eur. J. Pharm. Biopharm., 204 (2024), 114517].",
     "topic": "Protein",
@@ -359,7 +381,15 @@
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.14.774040",
     "abstract": "ABSTRACT Antisense oligonucleotides (ASOs) offer a means of manipulating RNA function, yet the structural consequences of their hybridization remain difficult to predict. Here, we use concentration-dependent dimethyl sulfate mutational profiling (DMS-MaPseq) to simultaneously quantify ASO occupancy and accompanying changes in RNA accessibility within a model mRNA. We find that local and distal changes in nucleotide accessibility track with ASO occupancy, with ensemble deconvolution and single-molecule mutation correlations supporting redistribution of RNA conformational populations. Occupation of neighboring sequences produces distinct structural rearrangements, revealing structural coupling between sequences not predicted to participate in direct base-pairing interactions. Furthermore, cell-free translation measurements demonstrate that efficient target engagement under probing conditions does not necessarily translate into substantial functional inhibition. Together, these findings establish a quantitative framework for distinguishing the extent of ASO hybridization from its structural and functional consequences and highlight the utility of ASOs as molecular perturbations for investigating the network of intramolecular interactions that govern RNA accessibility.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 합성 RNA의 구조적 변화와 antisense oligonucleotide (ASO)의 위치를 측정하는 데 초점을 맞추고 있습니다. 이는 ASO가 합성 RNA의 구조적 변화와 기능적 결과에 미치는 영향을 이해하는데 도움이 될 것입니다.",
+      "methods": "이 연구에서는 코딩 세퀀스와 코딩 사이에 위치한 ASO의 위치를 측정하기 위해 셀룰러 외 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용했습니다. 이 방법은 셀룰러 외 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용했습니다. 이 방법은 셀룰러 외 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용했습니다.",
+      "quantitative_results": "ASO가 합성 RNA에 위치할 때, 합성 RNA의 접근성에 영향을 미치는 위치와 거리에 따라 변화가 나타났습니다. 이 연구는 ASO가 합성 RNA의 구조적 변화와 기능적 결과에 미치는 영향을 이해하는데 도움이 될 것입니다.",
+      "novelty": "이 연구는 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용하여 합성 RNA의 구조적 변화와 기능적 결과에 대한 이해를 높일 수 있는 새로운 방법을 제시합니다. 이 연구는 ASO가 합성 RNA의 구조적 변화와 기능적 결과에 미치는 영향을 이해하는데 도움이 될 것입니다.",
+      "limitations": "이 연구는 셀룰러 외 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용하여 합성 RNA의 구조적 변화와 기능적 결과에 대한 이해를 높일 수 있는 방법을 제시합니다. 이 연구는 셀룰러 외 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용하여 합성 RNA의 구조적 변화와 기능적 결과에 대한 이해를 높일 수 있는 방법을 제시합니다.",
+      "future_research": "후속 연구는 셀룰러 환경에서 ASO의 합성 RNA에 대한 변이를 측정하는 방법을 사용하여 합성 RNA의 구조적 변화와 기능적 결과에 대한 이해를 높일 수 있는 방법을 연구할 것입니다."
+    }
   },
   {
     "id": "doi:10.1080/1061186x.2026.2777413",
@@ -382,6 +412,20 @@
       "limitations": "논문은 현재의 연구 결과와 한계를 명시하며, 이는 실제 실험 조건, 물질, 모델, 분석법에 대한 정보가 확인되지 않았음을 명시합니다. 또한, 저자는 현재의 연구 결과를 바탕으로 추론을 제시하며, 이는 확인할 수 없는 정보입니다.",
       "future_research": "논문은 나노입자 기반의 광다양성 치료법(NP-PDT) 접근법의 임상적 가능성을 평가하며, 이를 통해 임상적 적용을 위한 추가 연구를 제안합니다. 이는 나노입자 기반의 광다양성 치료법(NP-PDT) 접근법의 임상적 가능성을 평가하고, 이를 통해 임상적 적용을 위한 추가 연구를 제안합니다."
     }
+  },
+  {
+    "id": "doi:10.2147/ijn.s643607",
+    "title": "Theranostic Potential of Niosomal Nanoparticles in Blood Cancer Therapy: A Review of Drug Delivery, Diagnosis and Treatment.",
+    "topic": "Drug delivery",
+    "date": "2026-12-15",
+    "journal": "",
+    "authors": "Rajaei M, Abdollahi M, Akrami M.",
+    "doi": "10.2147/ijn.s643607",
+    "pmid": "43217494",
+    "pmcid": "PMC13888316",
+    "url": "https://europepmc.org/articles/PMC13888316",
+    "abstract": "Despite medical advances, cancer remains a leading cause of death worldwide. Limitations and side effects of conventional therapies have driven the development of cancer nanomedicine, which aims to improve efficacy while reducing harm. Researchers have developed nanoparticles (NPs) for blood cancer treatment, including niosomes-biodegradable, low-toxicity, flexible, stable, and cost-effective alternatives to liposomes and other lipid carriers. Niosomes can encapsulate hydrophilic and hydrophobic drugs, control drug release, and improve stability, bioavailability, and solubility, making them promising for targeted delivery and cancer theranostics. They can also be engineered to respond to internal or external stimuli. By combining treatment with diagnostic imaging, theranostic systems enable early assessment of therapy. Niosome-based platforms for blood cancers can combine targeting ligands, anticancer drugs, and imaging probes to improve cancer-cell selectivity, drug distribution, and therapeutic response while reducing off-target toxicity. This review examines recent niosomal applications in leukemia, lymphoma, and myeloma, and discusses future directions for theranostic nanomedicine.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13864161",
@@ -1835,7 +1879,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43205366/",
     "abstract": "In this issue of Molecular Cell, Stigliano et al. 1 reveal that nusinersen, an antisense oligonucleotide used to correct splicing in spinal muscular atrophy, promotes gene looping and transcriptional activation. This uncovers a 3D chromatin modulatory role for RNA-targeted therapeutics.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 nusinersen이라는 암적 스파이크링을 수정하는 antisense oligonucleotide가 스파이크링을 통과하여 유전자 루프와 토론을 활성화하며, 유전자 루프와 토론에 영향을 미치는 3차원적 유전자 주머니 조절 역할을 하는 것을 밝혔습니다. 이는 유전자 주머니 조절에 대한 새로운 이해를 제공하며, 이를 통해 스파이크링 관련 질환의 치료 방법을 개선할 수 있을 것입니다.",
+      "methods": "논문에서는 nusinersen의 약물 투여를 통해 유전자 스파이크링을 수정하는 과정을 시뮬레이션하였으며, 유전자 루프와 토론의 활성화를 통해 유전자 주머니 조절의 역할을 확인하였습니다. 이는 유전자 주머니 조절에 대한 새로운 이해를 제공하며, 이를 통해 스파이크링 관련 질환의 치료 방법을 개선할 수 있을 것입니다.",
+      "quantitative_results": "논문에서는 nusinersen의 약물 투여를 통해 유전자 루프와 토론의 활성화를 확인하였으며, 이는 유전자 주머니 조절에 대한 새로운 이해를 제공하였습니다. 이는 유전자 주머니 조절에 대한 새로운 이해를 제공하며, 이를 통해 스파이크링 관련 질환의 치료 방법을 개선할 수 있을 것입니다.",
+      "novelty": "이 논문은 nusinersen이 유전자 주머니 조절에 대한 새로운 이해를 제공하며, 이를 통해 스파이크링 관련 질환의 치료 방법을 개선할 수 있을 것입니다. 이는 기존 연구와는 다른 새로운 접근 방식을 제시하며, 유전자 주머니 조절에 대한 이해를 넓히는 데 기여할 것입니다.",
+      "limitations": "이 논문은 nusinersen의 약물 투여를 통해 유전자 루프와 토론의 활성화를 확인하였지만, 유전자 주머니 조절에 대한 모든 세부 사항을 확인할 수 없습니다. 또한, 이 연구는 유전자 주머니 조절에 대한 이해를 넓히는 데 기여할 것입니다.",
+      "future_research": "후속 연구는 nusinersen의 약물 투여를 통해 유전자 주머니 조절에 대한 이해를 넓히는 데 필요한 추가 연구를 제안합니다. 이를 통해 스파이크링 관련 질환의 치료 방법을 개선할 수 있을 것입니다."
+    }
   },
   {
     "id": "PMC:PMC13867072",
@@ -1957,7 +2009,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43210670/",
     "abstract": "Introduction Trained immunity (TI) is a recently discovered feature of the innate immune system, characterized by the capacity of innate immune cells to undergo functional reprogramming following primary stimulation, resulting in enhanced responses upon secondary challenges. This paradigm challenges the view of innate immunity as short-lived and nonspecific, revealing that memory-like features can emerge through epigenetic, metabolic, and transcriptional remodeling. Methodology In this review, we dissect the cellular and molecular underpinnings of TI across a wide range of immune and non-immune cells. We examine the cellular and molecular mechanisms driving TI across diverse innate immune cell types. Results TI has been described in lymphoid cells such as innate lymphoid cells (ILCs) and natural killer (NK) cells, as well as in classical myeloid cells, including monocytes, macrophages, neutrophils, and dendritic cells (DCs), all of which exhibit long-term adaptations to inflammatory stimuli. Hematopoietic stem cells (HSCs) also act as reservoirs of innate memory, passing on trained phenotypes through differentiation. Emerging data also suggest that non-hematopoietic cell types, such as endothelial and epithelial cells, can acquire trained features, expanding the landscape of innate memory. Conclusions Together, these findings redefine the boundaries of innate cells and open new avenues for immunotherapy strategies. However, maladaptive training in the context of chronic inflammation warrants caution. By targeting TI, it may be possible to enhance host defense in vulnerable populations, optimize vaccine efficacy, and mitigate inflammatory or infectious diseases.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 학계에서 최근에 발견된 합성적 면역(TI)의 특성을 다루며, 이는 인기 Immune System의 기능을 재정의하는 중요한 발견입니다. 이 연구는 합성적 면역이 단기적이고 무결성적인 것으로 여겨졌던 이미지를 바꾸는 새로운 개념을 제시합니다. 이 연구는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하며, 이는 기존의 연구와는 다릅니다. 이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다.",
+      "methods": "이 연구는 다양한 유형의 면역 세포와 비면적 세포에서 합성적 면역의 기능을 조사했습니다. 이 연구는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하며, 이는 기존의 연구와는 다릅니다. 이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다.",
+      "quantitative_results": "이 논문에서는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하며, 이는 기존의 연구와는 다릅니다. 이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다.",
+      "novelty": "이 연구는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하며, 이는 기존의 연구와는 다릅니다. 이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다.",
+      "limitations": "이 논문에서는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하며, 이는 기존의 연구와는 다릅니다. 이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다. 이 연구는 아직 실험 조건과 결과에 대한 자세한 정보가 부족합니다.",
+      "future_research": "이 연구는 새로운 면역 치료 전략을 개발하는 데 도움이 될 수 있습니다. 후속 연구는 합성적 면역이 다양한 유형의 면역 세포와 비면적 세포에서 발생하는 방식을 더 깊이 이해하고, 이를 통해 새로운 치료 전략을 개발하는 데 도움이 될 수 있습니다."
+    }
   },
   {
     "id": "doi:10.64898/2026.11.25.769346",
@@ -2264,6 +2324,20 @@
       "limitations": "이 논문은 TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다.",
       "future_research": "이 논문은 TB 백신 개발 과정에서의 보호적 면역 생성에 대한 이해를 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다. 이는 보호적 면역 생성을 위한 코 correlates, 항원 선택, 염증 조절, 맵 키의 생물학적 특성, 그리고 조직 내에서의 면역 생성에 초점을 맞춥니다."
     }
+  },
+  {
+    "id": "doi:10.1016/j.ajps.2026.101230",
+    "title": "Engineering advanced nanomedicines to overcome the cancer-associated fibroblast barrier: strategic design and emerging trends.",
+    "topic": "Drug delivery",
+    "date": "2026-11-26",
+    "journal": "",
+    "authors": "Wang J, Yuan S, Liu J, Liu Y, Wei Y, Xing Y, Mu W, Zhang N.",
+    "doi": "10.1016/j.ajps.2026.101230",
+    "pmid": "43214777",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214777/",
+    "abstract": "The cancer-associated fibroblast (CAF) barrier, a dense fibrotic stroma composed of abundant CAF and excessive extracellular matrix (ECM), is a representative feature of the desmoplastic tumor microenvironment (TME). The CAF barrier prevents drug delivery to tumor cells and promotes resistance to cancer therapy, thereby contributing to ineffective treatment. Therefore, overcoming the CAF barrier is a primary challenge in enhancing drug delivery to tumor sites. This need has driven extensive research and the development of therapies targeting the CAF barrier, particularly in nanomedicine. In this review, we first summarize the main components of the CAF barrier and describe their roles in inhibiting drug delivery and promoting therapeutic resistance. We then discuss promising nanomedicine-based strategies for overcoming the CAF barrier, including ECM regulation, CAF regulation, crossing the CAF barrier, and transforming CAF into \"drug depots\". Finally, we discuss the potential limitations and future directions of nanomedicines targeting the CAF barrier. Unlike other reviews on CAF, which focus on CAF classification, characteristics, or therapeutic targets, this review aims to establish a systematic framework for strategies that overcome the CAF barrier to enable targeted drug delivery to tumor sites and to identify key delivery obstacles relevant to optimizing clinical outcomes in cancer treatment.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13826314",
