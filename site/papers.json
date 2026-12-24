@@ -1,5 +1,49 @@
 [
   {
+    "id": "doi:10.1016/j.ejps.2026.107756",
+    "title": "Regulatory Convergence, Gaps, and Harmonization of Individualized RNA Therapeutics: A Systematic Cross-Jurisdictional Analysis.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-22",
+    "journal": "",
+    "authors": "Hong C, Choi YJ.",
+    "doi": "10.1016/j.ejps.2026.107756",
+    "pmid": "43228056",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43228056/",
+    "abstract": "Individualized RNA therapeutics have emerged as a promising treatment strategy for patients with rare and ultra-rare genetic diseases who lack approved treatment options, particularly through N-of-1 approaches tailored to individual patients. However, regulatory pathways for patient-specific therapies remain fragmented across major jurisdictions. A systematic review and structured comparative regulatory analysis across jurisdictions were conducted. PubMed, PubMed Central, ClinicalTrials.gov, FDA AccessData, and official regulatory websites were searched for records published between January 2018 and March 2026. N-of-1 and N-of-few individualized RNA therapeutic programs, approved RNA therapeutics, and regulatory guidance were reviewed and analyzed across jurisdictions. Regulatory requirements across the United States, Europe, Japan, and the Republic of Korea were evaluated across 22 regulatory parameters within 8 regulatory domains using a criterion-referenced framework, and each parameter was classified as harmonized, partially harmonized, divergent, or missing. Twenty-five N-of-1 based individualized RNA therapeutic programs were identified, including 23 antisense oligonucleotide (ASO)-based and 2 messenger RNA (mRNA)-based programs; no N-of-1 small interfering RNA (siRNA) programs were identified. Comparative analysis revealed substantial regulatory divergence across jurisdictions. The U.S. Food and Drug Administration (FDA) was the only agency with dedicated guidance for N-of-1 individualized therapeutics. Only four parameters were harmonized across jurisdictions: product classification, investigational authorization route, pre-submission consultation, and expedited safety reporting. Seven regulatory gaps were identified, leading to five priorities for harmonization. Regulatory convergence through dedicated guidance, platform-based evaluation, expedited single-patient access pathways, coordinated long-term follow-up, and incentives for non-commercial development may facilitate timely and equitable patient access while ensuring safety and long-term evidence generation.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 개인화된 RNA 치료법의 규제 과정이 각 국가별로 분산되어 있는 문제를 분석하고, 이를 해결하기 위한 접근 방안을 제시합니다. 이를 통해 개인화된 RNA 치료법이 더 빠르고 공평하게 환자에게 접근할 수 있도록 하며, 안전성과 장기적인 증거 생성을 보장합니다.",
+      "methods": "이 연구는 PubMed, PubMed Central, ClinicalTrials.gov, FDA AccessData 및 각국의 규제 웹사이트를 통해 2018년 1월부터 2026년 3월까지 출판된 자료를 검색했습니다. 각국의 규제 과정이 개인화된 RNA 치료법에 대한 접근성을 향상시키는 방향으로 어떻게 분산되어 있는지 분석했습니다. 이를 위해 22개의 규제 요소와 8개의 규제 영역을 기준에 따라 평가했습니다.",
+      "quantitative_results": "연구 결과, 각국의 규제 과정이 개인화된 RNA 치료법에 대한 접근성을 향상시키는 방향으로 어떻게 분산되어 있는지 분석했습니다. 각국의 규제 과정이 22개의 규제 요소와 8개의 규제 영역을 기준에 따라 평가했습니다. 각 요소는 혼합, 부분적으로 혼합, 분리, 또는 누락으로 분류되었습니다.",
+      "novelty": "이 연구는 개인화된 RNA 치료법의 규제 과정이 각 국가별로 분산되어 있는 문제를 처음으로 분석하고, 이를 해결하기 위한 접근 방안을 제시했습니다. 이는 기존 연구보다 더 구체적이고, 구체적인 해결 방안을 제시합니다.",
+      "limitations": "이 연구는 규제 과정이 개인화된 RNA 치료법에 대한 접근성을 향상시키는 방향으로 어떻게 분산되어 있는지에 대한 정보를 제공합니다. 그러나 규제 과정이 개인화된 RNA 치료법에 대한 접근성을 향상시키는 방향으로 어떻게 분산되어 있는지에 대한 정보는 확인할 수 없습니다.",
+      "future_research": "후속 연구는 개인화된 RNA 치료법의 규제 과정을 개선하기 위한 다양한 접근 방안을 검토하고, 이를 통해 개인화된 RNA 치료법이 더 빠르고 공평하게 환자에게 접근할 수 있도록 하며, 안전성과 장기적인 증거 생성을 보장하는 방법을 연구할 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1016/j.ccell.2026.11.013",
+    "title": "Oncohematopoiesis: Tumor-remodeled hematopoiesis as a new systemic hallmark of cancer immunity.",
+    "topic": "Immunity",
+    "date": "2026-12-22",
+    "journal": "",
+    "authors": "Zhu B, Jin Z, Sun L, Zhang J, Hao X, Long H, Li QJ.",
+    "doi": "10.1016/j.ccell.2026.11.013",
+    "pmid": "43227930",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227930/",
+    "abstract": "Solid tumors are systemic diseases that reshape host physiology beyond the local tumor bed. Hematopoiesis occupies a central position because it continuously supplies cells underlying cancer immunity. We propose oncohematopoiesis to define tumor-instructed reprogramming of medullary and extramedullary hematopoiesis into a systemic immune-regulatory network encompassing bone marrow, skull marrow, spleen, liver, tumor-local niches, and circulating progenitors. This process can span multiple sites and sometimes persist after tumor removal. A major consequence is rerouting hematopoietic output toward immunosuppressive myeloid, erythroid, lymphoid, and hybrid cell states. These cells can suppress T and natural killer (NK) cell function, impair antigen presentation, remodel metastatic niches, and shape responses to immune checkpoint blockade, radiotherapy, chemotherapy, and cell-based immunotherapy. Conversely, restoring productive hematopoietic output, inducing protective hematopoietic training, or repairing tumor-scarred niches may reinstate immune competence. By framing tumor-remodeled hematopoiesis as a systemic hallmark of cancer immunity, this review bridges hematology, tumor immunology, metastasis biology, and precision oncology.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 암 면역학에서 혈액형성의 재편리와 그에 따른 면역계 변화를 다루며, 이는 암의 전반적인 면역 반응에 중요한 역할을 합니다. 이 연구는 혈액형성의 재편리가 암 면역학의 새로운 전통적인 특징으로서의 역할을 이해하는 데 기여할 것으로 기대됩니다.",
+      "methods": "논문에서는 혈액형성의 재편리와 암 면역학의 관계를 분석하기 위해 혈액형성의 재편리와 관련된 여러 장소의 변화를 조사했습니다. 이는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 도움이 됩니다.",
+      "quantitative_results": "논문에서는 혈액형성의 재편리가 암 면역학에 미치는 영향을 분석하여, 이는 암 면역학의 새로운 특징으로서의 역할을 이해하는 데 도움이 됩니다. 이는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 도움이 됩니다.",
+      "novelty": "이 논문은 혈액형성의 재편리가 암 면역학의 새로운 특징으로서의 역할을 이해하는 데 기여하는 것을 제안하며, 이는 기존 연구에서 확인되지 않은 새로운 관점을 제공합니다.",
+      "limitations": "논문에서는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 도움이 되지만, 이는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 도움이 되지 않는 한계가 있습니다. 이는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 도움이 되지 않는 한계가 있습니다.",
+      "future_research": "후속 연구에서는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 필요한 추가 연구가 필요합니다. 이는 혈액형성의 재편리가 암 면역학에 미치는 영향을 이해하는 데 필요한 추가 연구가 필요합니다."
+    }
+  },
+  {
     "id": "doi:10.1016/j.canlet.2026.219047",
     "title": "Tumor immune barriers: mechanisms of exclusion and dysfunction and therapeutic strategies.",
     "topic": "Immunity",
@@ -2018,6 +2062,28 @@
     "url": "https://europepmc.org/articles/PMC13890990",
     "abstract": "",
     "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1002/cbic.70647",
+    "title": "Unlocking the Guanidinium Side Chain: Emerging Strategies in Arginine-Specific Bioconjugation of Proteins.",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "Biswas R, Chatterjee J, Dash SK, Maji K, Sarkar R.",
+    "doi": "10.1002/cbic.70647",
+    "pmid": "43230764",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230764/",
+    "abstract": "Arginine, a functionally essential amino acid bearing a unique guanidinium side chain, plays a critical role in protein folding, molecular recognition, and enzymatic catalysis. Despite its biological importance, arginine remains an underexplored target for protein bioconjugation due to the low nucleophilicity and resonance stabilization of its guanidinium group. Recent advances in chemical biology have transformed arginine modification from a challenging reaction into a powerful strategy for precision protein engineering. This review highlights emerging approaches to arginine-selective bioconjugation employing 1,2- and 1,3-dicarbonyl (1,2-diCO and 1,3-diCO) compounds as key reagents. The influence of protein microenvironment on arginine reactivity and the application of these strategies in proteome profiling, covalent inhibitor development, therapeutic protein engineering, and disease-associated protein modulation are discussed. Finally, current limitations and future opportunities for achieving selective, predictable, and biologically compatible arginine modification are outlined, establishing arginine as a versatile chemical handle for next-generation protein engineering.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 새로운 접근법을 소개하고 있습니다. 아리닌은 단백질의 구조, 인자 인식, 효소 카탈로sis에 중요한 역할을 합니다. 그러나 아리닌의 아미노산 특성 때문에 단백질 복합체화는 아직 연구되지 않았습니다. 이 논문에서는 아리닌 선택적인 복합체화를 위한 새로운 전략을 소개하고 있습니다.",
+      "methods": "이 논문에서는 1,2-와 1,3-디카보닐(1,2-디CO와 1,3-디CO) 화합물이 아리닌 선택적인 복합체화에 사용되는 새로운 전략을 소개하고 있습니다. 이 연구는 단백질의 환경에 대한 영향과 이 전략이 단백질 프로테omes 프로파일링, 코발로 키클 제제 개발, 치료 단백질 엔지니어링, 질병 관련 단백질 조절에 어떻게 적용되는지에 대해 논의하고 있습니다.",
+      "quantitative_results": "이 논문에서는 아리닌의 반응성에 대한 단백질 환경의 영향과 이 전략이 단백질 프로테omes 프로파일링, 코발로 키클 제제 개발, 치료 단백질 엔지니어링, 질병 관련 단백질 조절에 어떻게 적용되는지에 대해 논의하고 있습니다.",
+      "novelty": "이 논문은 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 새로운 접근법을 소개하고 있습니다. 이는 아리닌의 아미노산 특성 때문에 단백질 복합체화는 아직 연구되지 않았다는 사실을 고려할 때, 이는 기존 연구 대비 차별점입니다.",
+      "limitations": "이 논문에서는 아리닌의 아미노산 특성에 대한 연구가 아직 진행 중이라는 한계를 명시하고 있습니다. 이 한계는 아직 확인할 수 없는 정보입니다. 또한, 이 연구는 단백질 복합체화에 대한 새로운 접근법을 소개하고 있지만, 이 접근법이 실제 단백질 복합체화에 어떻게 적용될지에 대한 정보는 아직 확인되지 않았습니다.",
+      "future_research": "이 논문은 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 새로운 접근법을 소개하고 있습니다. 이 접근법은 앞으로의 연구에 대한 제안으로, 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 더 깊은 연구가 필요하다는 것을 제안합니다."
+    }
   },
   {
     "id": "doi:10.1093/gpbjnl/qzag107",
@@ -4975,7 +5041,15 @@
     "pmcid": "PMC13771696",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43041731/",
     "abstract": "The gut microbiome is a critical regulator of systemic immunity that influences cancer development, therapeutic response, and immune homeostasis beyond the gastrointestinal tract. Although microbiome research has largely focused on solid tumors and immune checkpoint blockade, growing evidence indicates intestinal microorganisms also shape hematologic malignancies through effects on microbial metabolism, epithelial barrier integrity, immune cell differentiation, and inflammatory signaling. Cutaneous T-cell lymphoma (CTCL) represents a uniquely informative model to investigate these interactions: CTCL is characterized by chronic skin inflammation, progressive barrier dysfunction, systemic immune dysregulation, and skin microbial alterations, and can be longitudinally sampled via ready microbial reservoirs from tumors, blood, stool, and skin. Recent studies have demonstrated CTCL patients harbor gut microbiota with reduced diversity, depleted short-chain fatty acid (SCFA)-producing commensals, and altered microbial metabolic pathways. Associations between intestinal dysbiosis, disease severity, and therapeutic response have been made, alongside evidence linking skin microbial dysbiosis to malignant T-cell proliferation. These findings support a model in which intestinal and cutaneous microbial ecosystems cooperate to shape systemic antitumor immunity through a gut-skin-tumor axis. Microbial metabolites, including SCFAs and tryptophan-derived metabolites, may represent key mediators connecting gut dysbiosis with immune dysfunction and tumor progression. This review synthesizes current evidence regarding the gut microbiome in CTCL within the broader context of cancer immunology, hematologic malignancies, and the gut-skin axis. We discuss mechanisms linking intestinal dysbiosis with malignant T-cell biology, highlight opportunities for integrating microbiome research with multi-omic technologies, and propose future directions for microbiome-based biomarkers and therapeutic interventions to enhance antitumor immunity in CTCL.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 췌세포림프종(Cutaneous T-cell lymphoma, CTCL)에서의 소화관 미생물 박테리아가 전신 면역계와 소화관-피부-종양 축에 대한 관계를 조사하는 데 초점을 맞추고 있습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조합니다. 또한, CTCL 환자에서 소화관 미생물의 다양성이 줄어들고 단백질 생성 미생물이 부족하며, 미생물의 대사 경로가 변경된다는 사실을 보여줍니다. 이 연구는 소화관 미생물이 CTCL 환자의 전신 암 면역계를 형성하는 방식에 대한 모델을 제시합니다.",
+      "methods": "이 연구는 CTCL 환자의 소화관 미생물 박테리아의 다양성, 단백질 생성 미생물의 부족, 그리고 미생물 대사 경로의 변경을 조사했습니다. 이 연구는 CTCL 환자에서의 소화관 미생물의 변화와 치료 응답 사이의 상관성을 확인했습니다. 또한, 피부 미생물의 변화와 악성 T세포의 증식 사이의 상관성을 확인했습니다. 이 연구는 소화관 미생물이 전신 면역계를 형성하는 방식에 대한 모델을 제시했습니다.",
+      "quantitative_results": "이 연구는 CTCL 환자에서 소화관 미생물의 다양성이 줄어들고 단백질 생성 미생물이 부족하며, 미생물 대사 경로가 변경된다는 사실을 보여주었습니다. 이 연구는 CTCL 환자에서의 소화관 미생물의 변화와 치료 응답 사이의 상관성을 확인했습니다. 또한, 피부 미생물의 변화와 악성 T세포의 증식 사이의 상관성을 확인했습니다.",
+      "novelty": "이 연구는 CTCL 환자에서의 소화관 미생물의 변화와 치료 응답 사이의 상관성을 확인했습니다. 이 연구는 소화관 미생물이 CTCL 환자의 전신 암 면역계를 형성하는 방식에 대한 모델을 제시했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다.",
+      "limitations": "이 연구는 CTCL 환자에서의 소화관 미생물의 변화와 치료 응답 사이의 상관성을 확인했습니다. 이 연구는 소화관 미생물이 CTCL 환자의 전신 암 면역계를 형성하는 방식에 대한 모델을 제시했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다. 이 연구는 CTCL 환자에서의 소화관 미생물의 변화와 치료 응답 사이의 상관성을 확인했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다.",
+      "future_research": "이 연구는 후속 연구를 제안합니다. 이 연구는 소화관 미생물이 CTCL 환자의 전신 암 면역계를 형성하는 방식에 대한 모델을 제시했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다. 이 연구는 소화관 미생물이 암 발달, 치료 응답, 면역 균형에 미치는 영향을 이해하는 데 중요한 역할을 한다는 사실을 강조했습니다."
+    }
   },
   {
     "id": "doi:10.1002/pro.70809",
@@ -5099,7 +5173,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43010505/",
     "abstract": "Over the past years, proteomics has moved increasingly towards the analysis of large cohorts of biological specimens. This has been made possible by significant improvements in mass spectrometry technology, chromatographic separation methods, and improved data acquisition strategies. These technological advances now routinely enable experiments that yield vast datasets that substantially outstrip the capacity of existing proteomics data analysis approaches. Processing such large datasets requires purpose-built, quality control tools designed to organize and analyze the data while recording all processing parameters for reproducibility. To address this need, we developed an open-source, Python-based software platform, Large-scale Automated Multi-level Proteomics Evaluation by Python (LAMPrEY), a comprehensive quality-control pipeline for Tandem-Mass-Tag (TMT) based quantitative proteomics analyses of large cohorts of samples. LAMPrEY features GUI-based file submission, automated processing with MaxQuant and RawTools, an interactive analytics dashboard, and an application programming interface (API) for programmatic usage that collectively enable rapid, reproducible analysis and interpretation of proteomics data. We demonstrate the longitudinal monitoring and analytical capabilities of LAMPrEY using TMT11 quantitative proteomics data generated from 910 Enterococcus faecium isolates collected from bloodstream infection patients. LAMPrEY is an open-source software that can be accessed at www.lewisresearchgroup.org/software.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 대규모 단백질 분석 데이터셋을 처리하기 위한 오픈 소스 소프트웨어 플랫폼인 LAMPrEY를 개발하고 소개합니다. LAMPrEY는 MaxQuant과 RawTools를 활용한 자동 처리, 사용자 인터페이스 기반의 파일 제출, 이벤트 기반의 분석 도구를 통해 대규모 생물학적 표본 코호트의 단백질 분석을 빠르고 재현 가능하게 수행할 수 있습니다.",
+      "methods": "LAMPrEY는 GUI 기반의 파일 제출을 통해 사용자가 데이터를 제출할 수 있으며, MaxQuant과 RawTools를 활용한 자동 처리를 통해 데이터를 처리합니다. 또한, 이벤트 기반의 분석 도구를 통해 사용자에게 데이터 분석을 제공합니다. 이 플랫폼은 Python 기반으로 개발되었으며, 오픈 소스로 제공됩니다.",
+      "quantitative_results": "논문에서는 LAMPrEY를 사용하여 TMT 기반의 대규모 단백질 분석 데이터셋을 처리하고 분석한 결과를 보여줍니다. 이 데이터셋은 910개의 Enterococcus faecium 균주를 포함한 박테리아 감염 환자에서 얻은 데이터로, LAMPrEY는 이러한 데이터를 처리하고 분석하는 데 성공했습니다.",
+      "novelty": "기존 연구 대비, LAMPrEY는 대규모 단백질 분석 데이터셋을 처리하는 데 필요한 고유의 소프트웨어 플랫폼입니다. 이 플랫폼은 MaxQuant과 RawTools를 활용하여 자동 처리를 제공하고, 사용자 인터페이스를 통해 데이터 분석을 제공합니다. 이로 인해 대규모 단백질 분석 데이터셋을 처리하는 데 필요한 고유의 방법을 제공합니다.",
+      "limitations": "논문에서 명시된 한계는 MaxQuant과 RawTools의 성능, 사용자 인터페이스의 사용성, 데이터 처리의 정확성 등입니다. 이러한 한계는 논문에서 확인할 수 없는 정보입니다. 또한, LAMPrEY의 성능에 대한 추가적인 검증이 필요합니다.",
+      "future_research": "후속 연구는 LAMPrEY의 성능을 더 잘 이해하고, 사용자 인터페이스의 사용성을 향상시키는 데 중점을 두는 것입니다. 또한, LAMPrEY를 다양한 단백질 분석 데이터셋에 적용하여 그 성능을 검증하는 연구도 필요합니다."
+    }
   },
   {
     "id": "doi:10.1021/acs.jproteome.6c00019",
