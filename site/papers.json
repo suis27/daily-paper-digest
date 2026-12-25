@@ -1,5 +1,19 @@
 [
   {
+    "id": "PMC:PMC13897169",
+    "title": "The “crossword effect”: a conceptual framework for interpreting developing-brain proteomics",
+    "topic": "Protein",
+    "date": "2026-12-24",
+    "journal": "",
+    "authors": "Canepa M, Mangini S, Calandrino A, Vinci F, Petretto A, Striano P, Ramenghi L.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13897169",
+    "url": "https://europepmc.org/articles/PMC13897169",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1016/j.ejps.2026.107756",
     "title": "Regulatory Convergence, Gaps, and Harmonization of Individualized RNA Therapeutics: A Systematic Cross-Jurisdictional Analysis.",
     "topic": "Nucleic acids",
@@ -182,7 +196,7 @@
     "authors": "Rousset Y, Kroll A, Lercher MJ.",
     "doi": "10.1073/pnas.2625112123",
     "pmid": "43203699",
-    "pmcid": "",
+    "pmcid": "PMC13896692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43203699/",
     "abstract": "Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties. Recent models for predicting enzyme turnover numbers ([Formula: see text]) report high accuracy, suggesting that mutation effects can be inferred directly from protein sequence. However, these approaches are typically evaluated on heterogeneous datasets of enzyme variants, where closely related sequences and systematic reporting patterns may confound model performance. A central challenge is therefore to determine whether current models truly capture mutation-specific effects or instead exploit statistical regularities in the data. Here we show that much of the reported accuracy in mutant [Formula: see text] prediction arises from two pervasive biases: variants of the same enzyme occupy a narrow activity range, and mutations within a group often share a common direction of change. Simple baselines that exploit these biases match or exceed the performance of existing models, indicating that high apparent accuracy does not imply mechanistic understanding. To address this limitation, we introduce a bias-aware framework that reformulates prediction as a pairwise fold-change task and evaluates performance on unseen mutant-mutant pairs, thereby isolating mutation-specific signal. A proof-of-principle implementation explains approximately one-third of the variance under these conditions and outperforms existing models on leakage-controlled benchmarks. More broadly, this work establishes a general strategy for evaluating and modeling mutation effects in biochemical datasets, with implications for protein engineering and related fields.",
     "summary": "초록 기반 요약",
@@ -1012,6 +1026,28 @@
     }
   },
   {
+    "id": "doi:10.3389/fimmu.2026.1933834",
+    "title": "Functional single-cell multi-omics in cancer immunology: from descriptive atlases to predictive and actionable immuno-oncology.",
+    "topic": "Immunity",
+    "date": "2026-12-09",
+    "journal": "",
+    "authors": "Li N, Liu P, Guo J, Wang J, Mao J.",
+    "doi": "10.3389/fimmu.2026.1933834",
+    "pmid": "43236496",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236496/",
+    "abstract": "Single-cell omics technologies have transformed cancer immunology by enabling high-resolution characterization of immune-cell heterogeneity, tumor-immune interactions, and therapy-associated remodeling. However, many studies remain largely descriptive, identifying cellular subsets without fully defining their functional relevance, spatial organization, or clinical utility. Functional single-cell multi-omics integrates single-cell transcriptomics, chromatin accessibility profiling, cellular indexing of transcriptomes and epitopes by sequencing (CITE-seq), T-cell receptor (TCR)/B-cell receptor (BCR) sequencing, spatial transcriptomics, spatial proteomics, perturbation-based screening, and patient-derived functional models to move the field beyond immune-cell atlases toward mechanistic, predictive, and actionable immuno-oncology. In this review, we discuss how single-cell and spatial multi-omics can link immune-cell identity with functional state, lineage trajectory, clonal dynamics, regulatory programs, tissue localization, and intercellular communication. We focus on key immune features associated with response and resistance, including CD8 + T-cell exhaustion and reinvigoration, regulatory T cell (Treg)-mediated suppression, myeloid-cell plasticity, dendritic-cell dysfunction, natural killer (NK)-cell states, B-cell and tertiary lymphoid structure-associated immunity, and immune-excluded or myeloid-suppressive spatial niches. We further highlight how spatially resolved and functionally validated signatures may improve prediction of immune checkpoint blockade response, neoadjuvant treatment efficacy, recurrence risk, and survival. Importantly, we distinguish descriptive and clinically associated findings from experimentally tested mechanisms: single-cell and spatial profiling primarily generate or corroborate hypotheses, whereas clustered regularly interspaced short palindromic repeats (CRISPR)-based screening, perturbation sequencing (Perturb-seq), organoid-immune co-culture, tumor-slice assays, and in vivo perturbation models can provide functional evidence when linked to appropriate biological endpoints. Finally, we use gastric cancer as a disease-specific example to illustrate how functional single-cell multi-omics can refine established biomarkers and support mechanism-based immunotherapy strategies. Overall, this framework is shifting cancer immunology from descriptive profiling toward spatially informed, experimentally validated, and clinically actionable precision immuno-oncology.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질, 핵산, 면역학, 약물 전달 분야의 연구자들이 암 치료의 새로운 접근법을 찾기 위해 사용하는 단백질 분석 기술의 발전을 소개합니다. 이 기술은 암 치료의 이해를 향상시키고, 암 치료의 효과를 개선하는 데 도움이 될 것입니다.",
+      "methods": "이 연구는 단백질, 핵산, 면역학, 약물 전달 분야의 다양한 기술을 사용하여 암 치료에 대한 새로운 이해를 제공합니다. 이 기술은 암 치료의 새로운 접근법을 찾기 위해 사용됩니다.",
+      "quantitative_results": "이 논문에서는 암 치료에 대한 새로운 이해를 제공하며, 이는 기존 연구와 비교할 수 있는 수치나 대조군을 제공하지 않습니다.",
+      "novelty": "이 연구는 기존 연구와 비교하여 새로운 기술을 사용하여 암 치료에 대한 이해를 향상시키는 것이 특징입니다. 이 기술은 암 치료의 효과를 개선하는 데 도움이 될 것입니다.",
+      "limitations": "이 연구는 단순히 기술의 발전을 소개하는 것에 그치며, 실제 실험 조건이나 결과를 제공하지 않습니다. 또한, 이 연구는 암 치료의 효과를 개선하는 데 도움이 될 수 있는 새로운 기술을 소개하는 것에 그치지 않습니다.",
+      "future_research": "이 연구는 후속 연구를 제안하며, 이는 기술의 실제 적용을 위한 연구입니다. 이를 통해 암 치료의 효과를 개선하는 데 도움이 될 수 있는 새로운 기술을 찾을 수 있을 것입니다."
+    }
+  },
+  {
     "id": "doi:10.1039/d6lc00791k",
     "title": "COMPLX: an autonomous robotic-microfluidic platform for combinatorial access to a million-scale lipid nanoparticle formulation space.",
     "topic": "Drug delivery",
@@ -1828,7 +1864,7 @@
     "authors": "Ni Y, Luo Q.",
     "doi": "10.1002/cbf.70354",
     "pmid": "43136127",
-    "pmcid": "",
+    "pmcid": "PMC13835698",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43136127/",
     "abstract": "Myocardial infarction (MI), one of the leading causes of death from cardiovascular disease, is characterized pathologically by ischemic necrosis of myocardial cells resulting from the interruption of coronary blood flow. During acute ischemia, the interruption of oxygen supply to myocardial tissue triggers a series of cascading pathophysiological reactions, including impaired energy metabolism, calcium overload, oxidative stress, and inflammatory infiltration, ultimately leading to irreversible myocardial damage. Despite continuous improvements in reperfusion therapy and pharmacological interventions, the clinical prognosis of patients with MI remains challenging. In recent years, the rapid advancement of nanomedicine has opened up new approaches to the intervention and treatment of MI. Thanks to their unique physicochemical properties-such as controllable drug release kinetics, flexible targeting capabilities, and the potential for multimodal diagnosis and treatment integration-multifunctional nanocarriers have demonstrated significant advantages in the precise prevention and treatment of MI. This paper provides a systematic review of the classification and physicochemical properties of nanocarriers used in the treatment of MI. It focuses on strategies for optimizing targeted delivery and their integrated diagnostic and therapeutic applications, and offers an in-depth analysis of the key challenges currently facing clinical translation as well as future directions for development.",
     "summary": "초록 기반 요약",
@@ -5209,7 +5245,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42992877/",
     "abstract": "Proteomics is the large-scale study of proteins. Mass spectrometry (MS) is one of the most informative techniques for analyzing proteins. Proteomics-based MS examines biological changes in diseases. It also identifies potential biomarker candidates in early disease stages, enabling the diagnosis, prognosis, and evaluation of therapeutic efficacy. Developing efficient and high-throughput proteomics techniques enables comprehensive exploration of the human plasma proteome. In this study, we compared the performance of various MS instruments and software tools for analyzing data-independent acquisition plasma proteomics data. We employed a \"mixed species\" approach, spiking three different amounts of Escherichia coliproteins into a constant amount of human plasma proteins to evaluate various LC-MS run length and data analysis workflows (DIA-NN and Spectronaut) for their ability to detect differential abundance. Assessing the power of the method to detect differences provides a more informative evaluation of workflow performance than relying solely on CVs. Our research shows that the ZenoTOF 7600 MS workflow, combined with DIA-NN in library mode, was most effective at detecting true-positive changes in protein abundance in our spiked samples. DIA-NN in library mode using the 21 min gradient method outperformed Spectronaut in detecting true-positive change. These results hold promise for detecting differentially abundant proteins in plasma.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 다양한 MS 장비와 소프트웨어를 사용하여 플라스마 단백질 분석의 효율성을 비교하고, 진정한 양상 변화를 효과적으로 감지할 수 있는 가장 효과적인 방법을 찾기 위한 것입니다.",
+      "methods": "연구에서는 ZenoSWATH-DIA와 빠르게 진행되는 분자 분석(workflow)을 사용하여 플라스마 단백질의 변화를 분석했습니다. 세 가지 양의 Escherichia coli 단백질을 인간 플라스마 단백질에 섞어 진정한 양상 변화를 감지할 수 있는 다양한 LC-MS 런 런타임과 데이터 분석(workflow)을 평가했습니다.",
+      "quantitative_results": "ZenoSWATH-DIA와 DIA-NN의 조합은 진정한 양상 변화를 효과적으로 감지하는 데 가장 효과적이었습니다. 또한, 21분 분자 분석(workflow)을 사용한 DIA-NN은 Spectronaut보다 진정한 양상 변화를 효과적으로 감지했습니다.",
+      "novelty": "이 연구는 진정한 양상 변화를 효과적으로 감지할 수 있는 가장 효과적인 방법을 찾는데 기여할 것입니다. 이 결과는 플라스마에서 다량의 단백질을 감지하는 데 유용할 것입니다.",
+      "limitations": "연구에서 확인할 수 없는 정보가 있습니다. 예를 들어, 실험 조건, 데이터 분석(workflow)의 세부 정보 등이 있습니다. 또한, 이 연구는 진정한 양상 변화를 감지하는 데 가장 효과적인 방법을 찾는 데 중점을 둔 것이지만, 다른 방법들이 동일한 결과를 얻을 수 있는지 확인하는 연구가 필요합니다.",
+      "future_research": "후속 연구는 다른 플라스마 단백질 분석 방법을 사용하여 진정한 양상 변화를 효과적으로 감지하는 데 가장 효과적인 방법을 찾는 것을 포함할 것입니다."
+    }
   },
   {
     "id": "doi:10.1002/mrd.70156",
@@ -5223,7 +5267,15 @@
     "pmcid": "PMC13770501",
     "url": "https://europepmc.org/articles/PMC13770501",
     "abstract": "Our objective was to highlight the potential of single-embryo proteomics for studying embryo-maternal interactions. Single bovine blastocysts were analyzed by nanoLC-MS/MS after co-culture or not (controls) with isthmic epithelial spheroids (IES) for 5 days. A total of 3326 proteins were identified, among which 782 were differentially abundant following IES exposure. Notably, 617 DAPs (79%) were overabundant compared to controls, including 45 predicted to be secreted by IES and potentially internalized by embryos. This work provides a new methodology for studying embryo-oviduct interactions while accounting for individual embryonic responses.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 단백질 분석을 통해 유산과 임신 과정에서의 상호 작용을 이해하고자 합니다. 특히, 유산의 단일 에mbryo에서의 단백질 분석을 통해 오다이스트릭 세포와의 상호 작용을 연구하고자 합니다.",
+      "methods": "이 연구에서는 단일 유산을 사용하여 오다이스트릭 세포와 상호 작용한 유산과 그렇지 않은 유산 간의 단백질 분석을 수행했습니다. 오다이스트릭 세포는 5일 동안 유산과 함께 배양되었습니다. 분석은 고도의 분리와 분석을 통해 수행되었습니다.",
+      "quantitative_results": "총 3326개의 단백질이 식별되었으며, 이 중 782개의 단백질이 오다이스트릭 세포에 노출된 유산과 그렇지 않은 유산 간의 차이가 나타났습니다. 이 중 617개의 단백질이 오다이스트릭 세포에 의해 내보내어 유산으로 내보내는 것으로 예상되는 단백질이었습니다.",
+      "novelty": "이 연구는 유산과 오다이스트릭 세포의 상호 작용을 이해하는 새로운 방법론을 제공합니다. 이 연구는 유산의 개별적인 반응을 고려합니다.",
+      "limitations": "이 연구는 유산의 개별적인 반응을 이해하는 데 한계가 있습니다. 이 연구는 유산의 개별적인 반응을 이해하는 데 필요한 추가 연구가 필요합니다.",
+      "future_research": "후속 연구에서는 유산의 개별적인 반응을 이해하기 위해 추가적인 연구가 필요합니다. 이 연구는 유산과 오다이스트릭 세포의 상호 작용에 대한 더 깊은 이해를 제공합니다."
+    }
   },
   {
     "id": "doi:10.1093/hmg/ddag124",
@@ -5237,7 +5289,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43062977/",
     "abstract": "Joubert Syndrome (JBTS) is a ciliopathy and disease-causing variants in CEP290 are the leading cause of JBTS presenting with cerebello-retinal-renal phenotypes. We investigated a Brazilian child with JBTS and compound heterozygous variants in CEP290. Using patient derived fibroblasts, we characterised the c.6271-8T>G intron 46 splice site allele using RT-PCR, confirming it led to a 7 bp intronic inclusion leading to a frameshift and downstream nonsense variant p.(Asn2091Leufs*12). Patient fibroblasts displayed elongated and tortuous primary cilia and a decreased primary ciliation rate. We reviewed other Brazilian cohorts where the CEP290 c.6271-8T>G allele had been reported in homozygosity or in compound heterozygosity with a second pathogenic variant. Phenotypes associated with this allele included Leber congenital amaurosis, nephronophthisis and JBTS. Finally, we used antisense oligonucleotide (ASO) mediated exon skipping of exon 46, an 87 base pair exon which if skipped is not predicted to disrupt reading frame or CEP290 protein structure, in patient fibroblasts to rescue ciliary phenotypes and CEP290 protein expression at ciliary the transition zone. These findings confirm that the CEP290 c.6271-8T>G is a pathogenic splice-site variant and pathogenic alleles within or disrupting exon 46 splicing including c.6271-8T>G are amenable to targeted ASO mediated exon skipping as a future therapeutic strategy.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 JBTS 환자에서 발생하는 CEP290의 특정 변이인 c.6271-8T>G 변이가 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 새로운 전략을 확인하기 위해 수행되었다. 이 변이는 JBTS, 뇌성 망막염, 그리고 신장병을 동반하는 질환을 유발한다.",
+      "methods": "이 연구에서는 JBTS 환자로부터 얻은 피부 세포를 이용하여 c.6271-8T>G 변이가 인자 사이트에서 7bp의 인트릭 인클루션을 유발하고, 그 결과 프레임 쉬프트와 downstream의 난소 유전자(p.(Asn2091Leufs*12))를 생성하는 것을 확인했다. 이 변이를 가진 환자 세포는 세포의 주요 치아가 길고 복잡해졌으며, 이는 세포의 주요 치아 생성을 감소시키는 것을 확인했다. 이 연구에서는 ASO를 이용해 c.6271-8T>G 변이를 가진 46번 인자에 대한 exon skipping을 시도하여, 이 변이가 인자 사이트에서 인자 사이트를 인식하는 것을 방해하지 않고, 주요 치아의 기능을 회복시키는 것을 확인했다.",
+      "quantitative_results": "이 연구는 CEP290의 c.6271-8T>G 변이가 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 새로운 전략을 확인했다. 이 변이를 가진 환자 세포에서의 주요 치아의 기능 회복과 CEP290의 인자 사이트에서의 표현이 확인되었다.",
+      "novelty": "이 연구는 CEP290의 c.6271-8T>G 변이가 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 새로운 ASO 기반의 exon skipping 전략을 제시했다. 이 전략은 기존의 exon skipping 전략과는 다른 방식으로 JBTS를 치료할 수 있다는 점에서 차별점이다.",
+      "limitations": "이 연구는 JBTS 환자에서 발생하는 c.6271-8T>G 변이가 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 새로운 전략을 확인했다. 그러나 이 연구는 다른 변이를 가진 환자 세포에서의 결과를 확인하지 않았으며, 이는 이 연구의 한계이다. 또한, 이 연구는 이 변이가 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 전략이지만, 이 변이가 유전적 요인으로 인해 발생하는 모든 JBTS를 치료할 수 있는 전략이 아니라는 점도 명시되어 있다.",
+      "future_research": "이 연구는 다른 변이를 가진 환자 세포에서의 exon skipping 전략의 효과를 확인하기 위해 후속 연구를 제안한다. 또한, 다른 유전적 요인으로 인해 발생하는 JBTS를 치료할 수 있는 새로운 전략을 개발하기 위한 후속 연구도 필요하다."
+    }
   },
   {
     "id": "doi:10.1016/j.molcel.2026.10.032",
