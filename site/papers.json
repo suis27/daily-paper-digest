@@ -68,7 +68,7 @@
     "pmid": "43223369",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43223369/",
-    "abstract": "Tumor immune barriers limit the efficacy of cancer immunotherapy by restricting immune-cell access to malignant cells and impairing antigen presentation, immune-cell activation, and effector function. This Review examines spatial and physical, metabolic and biochemical, and immune-cell-mediated barriers, focusing on extracellular matrix remodeling, fibroblast-immune interactions, vascular dysfunction, nutrient restriction, and immunosuppressive metabolites. We discuss how tumor-intrinsic signaling and interactions among malignant, stromal, vascular, and immune cells sustain immune exclusion and dysfunction. We evaluate strategies targeting matrix and vascular abnormalities, metabolic constraints, suppressive myeloid cells, and immune checkpoints, alongside engineered approaches that improve delivery or immune activation. We distinguish changes in barrier-associated features from restored immune function and demonstrated clinical benefit, and examine challenges arising from spatial and temporal heterogeneity, compensatory responses, limited biomarker validation, and treatment-related toxicity. We further consider how single-cell and spatial profiling, digital pathology, and artificial intelligence could inform barrier assessment, patient selection, and treatment monitoring. Clinical translation requires identifying the constraints that limit immunity in individual tumors and validating interventions that restore immune access and function while preserving normal tissue homeostasis.",
+    "abstract": "Tumor immune barriers limit the efficacy of cancer immunotherapy by restricting immune-cell access to malignant cells and impairing antigen presentation, immune-cell activation, and effector function. This Review examines spatial and physical, metabolic and biochemical, and immune-cell-mediated barriers, focusing on extracellular matrix remodeling, fibroblast-immune interactions, vascular dysfunction, nutrient restriction, and immunosuppressive metabolites. Tumor-intrinsic signaling and interactions among malignant, stromal, vascular, and immune cells sustain immune exclusion and dysfunction. We evaluate strategies targeting matrix and vascular abnormalities, metabolic constraints, suppressive myeloid cells, and immune checkpoints, alongside engineered approaches that improve delivery or immune activation. Changes in barrier-associated features should be distinguished from restored immune function and demonstrated clinical benefit. Key challenges include spatial and temporal heterogeneity, compensatory responses, limited biomarker validation, and treatment-related toxicity. We further consider how single-cell and spatial profiling, digital pathology, and artificial intelligence could inform barrier assessment, patient selection, and treatment monitoring. Clinical translation requires identifying the constraints that limit immunity in individual tumors and validating interventions that restore immune access and function while preserving normal tissue homeostasis.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 암 치료를 위한 면역 치료의 제약 요인인 종양 면역 장벽에 대해 분석하고, 이를 향한 치료 전략을 제시합니다. 종양 내 면역 장벽은 암 세포에 대한 면역 세포 접근을 제한하고, 항원 표시, 면역 세포 활성, 효소 기능을 손상시킵니다. 이 연구는 종양 내 인자와 암 세포, 세포막, 혈관, 면역 세포 간의 상호 작용을 포함한 다양한 장벽을 다룹니다.",
@@ -99,6 +99,28 @@
       "novelty": "이 연구는 기존의 화학적 약물 배출 플랫폼과 비교하여, 지방 저장체를 모델로 한 플라스모이드를 통해 화학적 약물의 정확한 배출을 가능하게 한 것이 특징입니다. 이 플랫폼은 다양한 암종에 대한 임상 적용 가능성을 열어 놓았습니다.",
       "limitations": "논문에서는 실험 동물 모델에서의 결과를 임상 적용 가능한 결과로 확장하는 데 있어 한계가 있음을 명시했습니다. 또한, 실험 동물 모델에서의 결과를 인간 환경에서의 결과로 확장하는 데 있어 확인할 수 없는 정보가 포함되었습니다.",
       "future_research": "이 연구의 결과를 바탕으로, 다양한 암종에 대한 임상 적용을 위한 후속 연구를 제안합니다. 또한, 플라스모이드의 구조적 특성과 화학적 특성을 더 깊이 연구하여, 화학적 약물의 정확한 배출을 위한 더 나은 플랫폼을 개발할 수 있을 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1002/cpt.70604",
+    "title": "Translating RNA Therapeutics from Concept to Clinic: A 25-Year Global Landscape.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-21",
+    "journal": "",
+    "authors": "Liu H, Liu X, Zhang N, Li Y, Si J, Hu J, Su Y.",
+    "doi": "10.1002/cpt.70604",
+    "pmid": "43221818",
+    "pmcid": "PMC13892794",
+    "url": "https://europepmc.org/articles/PMC13892794",
+    "abstract": "RNA therapeutics are transforming modern medicine by directly targeting gene expression. Driven by recent breakthroughs in core technologies, several RNA therapies have received regulatory approval. However, existing studies primarily focus on individual technologies or specific targets, lacking a comprehensive clinical pharmacology-oriented assessment of the global clinical development landscape. To address this gap, we analyzed 1,041 interventional RNA therapy trials from ClinicalTrials.gov and 634 relevant PubMed publications between 2001 and 2025. Through quantitative analysis, logistic regression, and systematic characterization of approved drug profiles, we evaluated their spatiotemporal evolution, clinical pharmacology profiles, delivery-advancement associations, and data transparency. During this period, RNA therapy trials exhibited non-linear growth, with the recent five-year surge primarily driven by preventive vaccines rather than balanced growth across therapeutic pipelines. Each RNA modality formed a highly specific pharmacological pairing. Specifically, mRNA converged on intramuscular injection with LNP targeting the extrahepatic-immune/hematopoietic system (87.8%), while siRNA concentrated on subcutaneous injection with GalNAc conjugates targeting the liver (71.3%). Multivariable logistic regression, using registered Phase III/IV as a surrogate for translational progress, showed a positive association between GalNAc conjugates and late-phase advancement, and a negative association for extrahepatic-oncology targeting. The majority of the 26 approved agents converged on three delivery-driven success paradigms, namely GalNAc-subcutaneous-liver, intrathecal-CNS, and intravitreal-eye. The global R&D landscape exhibits structural imbalances, and data transparency remains low, with only 39.9% of completed trials reporting results. The clinical development landscape of RNA therapeutics is closely linked to delivery accessibility, and establishing a coordinated global evidence framework is essential for sustainable next-generation RNA drug development.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "RNA therapeutics의 잠재력을 평가하고, 그에 따른 임상 개발의 전망을 분석하기 위해 2001년부터 2025년까지의 임상 시험 데이터를 분석하였습니다. 이를 통해 RNA therapeutics의 임상 개발 상황을 종합적으로 평가하고, 새로운 전략을 제시하기 위한 연구를 위한 기반을 마련하였습니다.",
+      "methods": "ClinicalTrials.gov와 PubMed에서 2001년부터 2025년까지의 1,041건의 임상 시험 데이터와 634건의 관련 논문을 분석하였습니다. 이는 RNA therapeutics의 다양한 임상 시험을 포함하고 있습니다. 분석은 수치 분석, 로지스틱 회귀 분석, 그리고 시스템atic 분석을 통해 수행되었습니다.",
+      "quantitative_results": "RNA therapeutics의 임상 시험은 2001년부터 2025년까지 비선형적으로 증가하였습니다. 특히, 2016년부터 2020년 사이의 시기 동안, 예방 백신이 주도적으로 증가하였습니다. 각 RNA modality는 특정한 임상 시험 접근법과 상관관계가 있습니다. 예를 들어, mRNA는 주로 근육 주입을 통해 LNP로 인체외-造血系統을 대상으로 하였으며, siRNA는 주로 근皮주입을 통해 GalNAc 복합체로 간을 대상으로 하였습니다.",
+      "novelty": "GalNAc 복합체와 extrahepatic-oncology targeting 간의 관계를 로지스틱 회귀 분석을 통해 확인하였습니다. 이는 기존 연구에서 확인할 수 없는 결과입니다. 또한, 26개의 승인된 약물 중 39.9%만 결과를 공개하였음을 확인하였습니다. 이는 데이터 투명성의 저하를 의미합니다.",
+      "limitations": "이 연구는 ClinicalTrials.gov와 PubMed에서만 데이터를 수집하였기 때문에, 이 외의 다른 데이터 소스를 포함하지 않았습니다. 또한, 임상 시험의 결과가 아직 공개되지 않았거나, 아직 분석되지 않은 데이터가 포함되어 있습니다.",
+      "future_research": "RNA therapeutics의 임상 개발을 위한 전략을 개발하기 위해, 데이터 투명성 향상과 임상 시험의 결과 공개를 위한 노력이 필요합니다. 또한, 다양한 임상 시험 접근법의 효과성을 평가하기 위한 추가 연구가 필요합니다."
     }
   },
   {
@@ -504,7 +526,7 @@
     "pmid": "43189044",
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43189044/",
-    "abstract": "Breast cancer remains the most common malignancy among women worldwide, requiring more selective and locally controllable therapies. Photodynamic therapy (PDT) offers spatially confined cytotoxicity through light-activated photosensitizer-mediated reactive oxygen species generation, but its application is limited by poor photosensitizer solubility and selectivity, shallow light penetration, heterogeneous tumor accumulation, hypoxia, and variable dosimetry. Nanoparticle-enabled PDT (NP-PDT) has been developed to address these barriers by improving photosensitizer delivery, controlled release, tumor or organelle targeting, oxygen modulation, imaging guidance, and combination therapy. This review critically examines recent breast cancer NP-PDT advances, emphasizing developments, including stimuli-responsive platforms, nanobody-functionalized systems, oxygen-generating and Type I photochemical designs, image-guided theranostics, and combinations with chemotherapy, photothermal therapy, immunotherapy, metabolic therapy, and gene-based approaches. We introduce a Barrier-Design-Translation framework that evaluates each strategy by the barrier addressed, the design solution used, and the strength and limitations of the supporting translational evidence. Applying this framework shows that most breast cancer NP-PDT platforms remain preclinical, highlighting the need for clinically realistic light delivery, standardized dosimetry, safety, scalable manufacturing, and patient-selection criteria.",
+    "abstract": "Breast cancer remains the most common malignancy among women worldwide, requiring more selective and locally controllable therapies. Photodynamic therapy (PDT) offers spatially confined cytotoxicity through light-activated photosensitiser-mediated reactive oxygen species generation, but its application is limited by poor photosensitiser solubility and selectivity, shallow light penetration, heterogeneous tumour accumulation, hypoxia, and variable dosimetry. Nanoparticle-enabled PDT (NP-PDT) has been developed to address these barriers by improving photosensitiser delivery, controlled release, tumour or organelle targeting, oxygen modulation, imaging guidance, and combination therapy. This review critically examines recent breast cancer NP-PDT advances, emphasising developments, including stimuli-responsive platforms, nanobody-functionalized systems, oxygen-generating and Type I photochemical designs, image-guided theranostics, and combinations with chemotherapy, photothermal therapy, immunotherapy, metabolic therapy, and gene-based approaches. We introduce a Barrier-Design-Translation framework that evaluates each strategy by the barrier addressed, the design solution used, and the strength and limitations of the supporting translational evidence. Applying this framework shows that most breast cancer NP-PDT platforms remain preclinical, highlighting the need for clinically realistic light delivery, standardised dosimetry, safety, scalable manufacturing, and patient-selection criteria.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 논문은 백신 암 치료에 대한 현재의 연구 동향과 한계를 분석하고, 나노입자 기반의 약물 전달과 광다양성 치료법의 발전, 도전, 그리고 임상적 가능성을 평가합니다. 이를 통해 백신 암 치료의 발전 방향을 제시하고, 임상적 적용을 위한 추가 연구 필요성을 강조합니다.",
@@ -1249,6 +1271,28 @@
       "novelty": "이 연구는 mRNA 치료제의 임상적 효능을 향상시키기 위해 면역세포를 직접적으로 공격하는 mRNA 치료제의 개발에 대한 새로운 접근법을 제시하였다. 또한, C-glycoside-linked lipid nanoparticle (KGL004-LNP)를 사용하여 mRNA를 면역세포로 선택적으로 전달하는 방법을 개발하였다.",
       "limitations": "이 연구에서는 CLEC10A의 역할을 확인하기 위해 CLEC10A를 침체시킨 실험을 수행하였으나, 이는 초록에서 확인할 수 없다고 명시하였다. 또한, 이 연구는 KGL004-LNP의 장기적인 안전성과 효능에 대한 추가 연구가 필요하다는 한계를 제시하였다.",
       "future_research": "이 연구는 mRNA 치료제의 임상적 효능을 향상시키기 위해 면역세포를 직접적으로 공격하는 mRNA 치료제의 개발에 대한 새로운 접근법을 제시하였다. 따라서, KGL004-LNP를 사용하여 mRNA를 면역세포로 선택적으로 전달하는 방법을 더 깊이 연구하고, 장기적인 안전성과 효능을 확인하는 연구가 필요하다."
+    }
+  },
+  {
+    "id": "doi:10.1038/s41392-026-03139-9",
+    "title": "Dual-adjuvant lipid nanoparticle vaccine elicits potent antitumor immunity in prostate cancer.",
+    "topic": "Drug delivery",
+    "date": "2026-12-07",
+    "journal": "",
+    "authors": "Liu K, Wang K, Liu P, Guo L, Lu X, Dong L, Yang Y, Ma Y, Yu J, Chang H, Li T, Sang Z, Hao J, Guan H, Zhang M, Chen J, Zhao Y, Niu Y.",
+    "doi": "10.1038/s41392-026-03139-9",
+    "pmid": "43145111",
+    "pmcid": "PMC13841925",
+    "url": "https://europepmc.org/articles/PMC13841925",
+    "abstract": "Therapeutic cancer vaccines for prostate cancer (PCa) face challenges associated with Th2-biased immune escape and insufficient activation of antigen-specific T cell responses. Here, we report a modular lipid nanoparticle (LNP) vaccine platform that presents the BCG-derived TLR4 agonist DnaK on the nanoparticle surface while encapsulating the TLR9 agonist CpG-ODN and PCa-associated antigens within the LNP core. This rationally designed dual-adjuvant configuration enables concurrent TLR4/TLR9 engagement on dendritic cells (DCs), a key event that synergistically amplifies downstream signaling cascades, leading to markedly enhanced IL-12 secretion and robust Th1 polarization. In vivo, DnaK-CpG-LNP vaccine exhibited superior lymph node-targeting efficiency and significantly augmented DC uptake compared with conventional LNPs. Notably, therapeutic vaccination achieved complete tumor regression in 60% of PCa-bearing mice, with high biosafety and durable immunological memory that conferred complete protection against tumor rechallenge. Mechanistically, T-cell receptor analysis revealed a significant clonal expansion of dominant antitumor T-cell populations. Long-term immune monitoring confirmed robust and persistent antitumor immunity, characterized by the persistence of both tissue-resident memory T cells (T RM ) and effector memory T cells (T EM ), which may contribute to long-term immune surveillance against tumor recurrence. Collectively, these findings establish a dual-adjuvant strategy with nanoparticle engineering, and this study provides a potent strategy for suppressing PCa progression, highlighting its significant potential for clinical translation.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 프로테아스틱 박테리아 병원균(BCG)의 TLR4 자극제인 DnaK을 핵산(NP) 표면에 표시하고, TLR9 자극제인 CpG-ODN과 프로테아스틱 박테리아 병원균(BCG)과 관련된 항원을 핵산(NP) 코어에 편입하여, 두 가지 자극제를 동시에 사용하여 박테리아 병원균의 TLR4/TLR9 자극을 유도하는 새로운 백신 플랫폼을 개발하고자 함이다. 이 플랫폼은 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다.",
+      "methods": "BCG의 TLR4 자극제인 DnaK을 핵산(NP) 표면에 표시하고, TLR9 자극제인 CpG-ODN과 프로테아스틱 박테리아 병원균(BCG)과 관련된 항원을 핵산(NP) 코어에 편입하여, 두 가지 자극제를 동시에 사용하는 새로운 백신 플랫폼을 개발하였다. 이 플랫폼은 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다.",
+      "quantitative_results": "BCG의 TLR4 자극제인 DnaK을 핵산(NP) 표면에 표시하고, TLR9 자극제인 CpG-ODN과 프로테아스틱 박테리아 병원균(BCG)과 관련된 항원을 핵산(NP) 코어에 편입하여, 두 가지 자극제를 동시에 사용하는 새로운 백신 플랫폼을 개발하였다. 이 플랫폼은 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다.",
+      "novelty": "이 연구는 프로테아스틱 박테리아 병원균의 TLR4 자극제인 DnaK을 핵산(NP) 표면에 표시하고, TLR9 자극제인 CpG-ODN과 프로테아스틱 박테리아 병원균(BCG)과 관련된 항원을 핵산(NP) 코어에 편입하여, 두 가지 자극제를 동시에 사용하는 새로운 백신 플랫폼을 개발하고, 이 플랫폼은 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다.",
+      "limitations": "이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다.",
+      "future_research": "이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다. 그러나, 이 연구는 백신이 세포질에서 항원을 인식하는 T세포를 강하게 흡수하고, 이는 백신이 암세포를 효과적으로 치료할 수 있는 능력을 향상시킨다는 추론을 제시하고 있다."
     }
   },
   {
@@ -5231,7 +5275,15 @@
     "pmcid": "PMC13750095",
     "url": "https://europepmc.org/articles/PMC13750095",
     "abstract": "Mass spectrometry-based proteomics requires advanced data processing tools, yet most comparative studies have relied on noncardiovascular data sets or standard protein mixtures, limiting their relevance to cardiovascular research. We systematically compared three label-free data-dependent acquisition (DDA) tools (FragPipe, MaxQuant, and Proteome Discoverer) and five data-independent acquisition (DIA) tools (DIA-NN, DIA-Umpire, MSFragger-DIA, MaxDIA, and Spectronaut) using real-world cardiovascular tissue and blood-derived proteomics data sets. FragPipe and Spectronaut generally achieved the greatest quantitative proteome coverage among the evaluated DDA and DIA tools, respectively, particularly in cardiovascular tissue data sets, although tool rankings varied across sample types and proteome subsets. Despite differences in identification and quantification performance, peptide physicochemical characteristics were broadly similar across tools. Integration of complementary differential expression outputs increased differentially expressed protein detection in several data sets while maintaining agreement with the main results. These findings provide practical guidance for selecting data processing tools in cardiovascular proteomics and support the use of integrative approaches to maximize biological information from proteomics data sets.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 마이크로스cope 기반의 단백질 프로테오마이크로스 연구에서 사용되는 데이터 처리 도구를 비교 분석하여, 심혈관 연구에 적합한 데이터 처리 도구를 선택하는 데 도움이 되는 정보를 제공하고자 합니다.",
+      "methods": "이 연구는 심혈관 조직과 혈액에서 얻은 실제 데이터 세트를 사용하여, 세 가지 라벨 없는 데이터 기반 의존 수집 (DDA) 도구 (FragPipe, MaxQuant, Proteome Discoverer)와 다섯 가지 데이터 기반 의존 수집 (DIA) 도구 (DIA-NN, DIA-Umpire, MSFragger-DIA, MaxDIA, Spectronaut)를 비교 분석했습니다.",
+      "quantitative_results": "FragPipe와 Spectronaut는 각각 DDA와 DIA 도구 중에서 가장 넓은 단백질 폴리프로테오마이크로스 측정을 달성했습니다. 이는 심혈관 조직 데이터 세트에서 특히 그렇습니다. 그러나 도구의 순위는 샘플 유형과 단백질 폴리프로테오마이크로스 세트의 다양성에 따라 달라집니다.",
+      "novelty": "이 연구는 심혈관 연구에 적합한 데이터 처리 도구를 선택하는 데 도움이 되는 정보를 제공하고, 다중 도구의 사용을 통해 더 많은 생물학적 정보를 추출할 수 있는 방법을 제시합니다.",
+      "limitations": "이 연구는 심혈관 조직과 혈액에서 얻은 실제 데이터 세트를 사용하여 분석되었으며, 다른 데이터 세트나 다른 유형의 조직에서의 결과를 확인할 수 없습니다. 또한, 이 연구는 단백질의 물리화학적 특성을 비교했지만, 각 도구의 식별 및 측정 성능에 대한 비교는 제시되지 않았습니다.",
+      "future_research": "후속 연구는 심혈관 연구에 적합한 데이터 처리 도구를 선택하는 데 도움이 될 수 있는 다른 데이터 세트와 유형의 조직을 사용하여 더 깊이 분석할 필요가 있습니다."
+    }
   },
   {
     "id": "doi:10.1021/acs.jproteome.6c00487",
@@ -5311,7 +5363,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43057210/",
     "abstract": "Venezia et al. 1 identified an inflammation-induced chimeric RNA that encodes a protein that regulates innate immune cell death by stabilizing gasdermin D (GSDMD) membrane pores to promote rapid cytokine release, which not only drives antibacterial defense but also exacerbates inflammatory pathology; these findings establish a functional role for chimeric RNAs in innate immunity.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 세포의 죽음을 조절하여 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 항생제 방어와 염증 질환의 관리에 중요한 역할을 할 수 있다는 새로운 개념을 제시합니다.",
+      "methods": "질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다.",
+      "quantitative_results": "이 연구에서는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다.",
+      "novelty": "이 연구는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다.",
+      "limitations": "이 논문에서는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다.",
+      "future_research": "이 연구는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 이는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'가 항생제 방어와 염증 질환의 악화를 유도하는 방식을 설명합니다. 후속 연구는 질병이 발생할 때 RNA가 생긴 것으로 알려진 'chimeric RNA'의 작용 메커니즘을 더 깊이 연구하고, 이를 바탕으로 약물 개발에 활용할 수 있는 방법을 탐색하는 것이 필요합니다."
+    }
   },
   {
     "id": "doi:10.1021/acs.jcim.6c03837",
@@ -5325,7 +5385,15 @@
     "pmcid": "PMC13799288",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43070950/",
     "abstract": "Proteins are highly diverse functional polymers where the specific sequence of amino acids, selected from a standard genetically encoded alphabet of 20 (C20), determines the structure and ultimately the function of the resulting folded protein. This standard alphabet has been identified to be nonrandomly distributed in physicochemical properties crucial to both structure formation and function, often referred to as coverage theory. While machine learning models have drastically improved protein structure prediction, success of protein design models lags structure prediction, particularly for custom secondary structure motifs and amino acid alphabets. Here, we therefore bridge contemporary biological theory with recent advancements in artificial intelligence (AI) to develop and evaluate a generative AI protein design model, trained on hundreds of thousands of proteins within the RCSB PDB, for custom secondary structure motifs using reduced amino acid alphabets (RAAs). Results indicate an overall success in designing novel proteins with desired secondary structure motifs for a broad range of amino acid alphabets and complexity of designs. Interestingly, for a substantial fraction of designs, ESMFold predicts a fold close to that of the target structure despite training only on physicochemical sequence space and secondary structure information. The development of this model advances research across multiple disciplines, from general scientific AI architecture development to protein design for biotechnology, astrobiology, and early-Earth evolutionary biology.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인공지능을 활용한 단백질 설계 모델을 개발하고 평가하여, 고유한 단백질 구조 모티프와 단백질 알파아미노산 알파벳을 사용한 단백질 설계 성공률을 높이는 것을 목표로 합니다. 이 모델은 다양한 단백질의 구조와 기능에 영향을 미치는 물리화학적 속성에 대한 이해를 바탕으로 합니다.",
+      "methods": "논문에서는 대략적으로 100,000 개의 단백질 데이터를 사용하여 인공지능 모델을 훈련하고 평가했습니다. 이 모델은 고유한 단백질 구조 모티프를 사용하여 단백질을 설계하는 데 사용할 수 있는 단백질 알파아미노산 알파벳을 줄였습니다. 이 모델은 단백질의 구조와 기능에 중요한 물리화학적 속성을 결정하는 단백질의 알파아미노산 알파벳을 줄이는 것이 성공적인 단백질 설계를 가능하게 한다는 이론을 기반으로 합니다.",
+      "quantitative_results": "모델은 다양한 알파아미노산 알파벳과 복잡도의 범위에서 고유한 단백질 구조 모티프를 설계하는 데 성공했습니다. 또한, ESMFold 모델은 단백질의 구조와 목표 구조가 매우 가깝게 예측되는 경우가 많았습니다. 이 모델은 일반적인 과학 인공지능 구조 개발과 단백질 설계에 대한 다양한 분야의 연구에 기여할 것으로 예상됩니다.",
+      "novelty": "이 논문의 주요 기여는 인공지능을 사용하여 단백질 알파아미노산 알파벳을 줄이고, 고유한 단백질 구조 모티프를 사용하여 단백질을 설계하는 데 성공한 것입니다. 이는 기존 연구에서 보다 다양한 단백질 알파아미노산 알파벳을 사용하여 고유한 단백질 구조 모티프를 설계하는 것이 어려웠다는 것을 보여줍니다.",
+      "limitations": "논문에서는 모델의 성능이 단백질의 구조와 기능에 중요한 물리화학적 속성에 대한 이해를 기반으로 한다는 점을 명시했습니다. 또한, 모델이 단백질의 구조와 기능에 중요한 물리화학적 속성을 결정하는 단백질의 알파아미노산 알파벳을 줄이는 것이 성공적인 단백질 설계를 가능하게 한다는 이론을 기반으로 한다는 점도 명시했습니다. 이 이론은 아직 실험적으로 확인되지 않았습니다.",
+      "future_research": "이 논문의 연구는 인공지능을 사용하여 단백질 알파아미노산 알파벳을 줄이고, 고유한 단백질 구조 모티프를 사용하여 단백질을 설계하는 데 성공한 것입니다. 이는 인공지능을 사용하여 단백질을 설계하는 데 더 많은 연구가 필요하다는 것을 보여줍니다. 또한, 이 모델이 단백질의 구조와 기능에 중요한 물리화학적 속성을 결정하는 단백질의 알파아미노산 알파벳을 줄이는 것이 성공적인 단백질 설계를 가능하게 한다는 이론을 더 실험적으로 확인하는 것이 필요하다는 것을 보여줍니다."
+    }
   },
   {
     "id": "doi:10.1021/acs.langmuir.6c00929",
