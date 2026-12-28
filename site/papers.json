@@ -14,6 +14,28 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "doi:10.1097/psy.0000000000001566",
+    "title": "The Promise of Proteomics in Biopsychosocial Medicine and Research.",
+    "topic": "Protein",
+    "date": "2026-12-24",
+    "journal": "",
+    "authors": "Steptoe A, Gong J.",
+    "doi": "10.1097/psy.0000000000001566",
+    "pmid": "43237659",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237659/",
+    "abstract": "Objective Proteomics, the simultaneous measurement of large panels of proteins, has been facilitated by the availability of high throughput, low-cost assays, and has recently been incorporated into large population-based studies. This Scientific Spotlight describes the methods used in proteomic research, illustrates initial results related to constructs used in biopsychosocial research, and reviews the strengths and limitations of this technology. Method Selective narrative review of the literature. Results Proteomics complements more conventional measures of biomarkers by providing information about multiple proteins related to specific biological pathways, by uncovering associations with novel signaling pathways that may be potential targets for intervention. There are several assays methods, and proteomics has been implemented in a number of longitudinal population studies that are ripe for exploration from the biopsychosocial perspective. Results are described of studies of protein signatures related to cognitive performance, social isolation, social support and psychological wellbeing. Conclusions Proteomics provide an opportunity to enhance understanding of the biological underpinning of psychological and social factors to a greater extent than is possible with conventional biomarkers. They are likely to play an increasingly important role in biopsychosocial research in the future.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "단백질 프로테오미스는 심리사회적 요인의 생리학적 기반을 더 잘 이해할 수 있는 기회를 제공합니다. 이를 통해 심리사회적 요인과 생리학적 요인 간의 상호작용을 이해하는데 기여할 수 있습니다.",
+      "methods": "단백질 프로테오미스는 대량의 단백질을 동시에 측정하는 방법을 사용합니다. 이는 고속도, 저비용 assays의 출현으로 가능해졌습니다. 이 연구는 심리사회적 연구에 사용되는 구조를 이해하는 데 도움이 됩니다.",
+      "quantitative_results": "단백질 프로테오미스는 특정 생물학적 경로와 관련된 여러 단백질을 제공하고, 새로운 신호 경로와의 관련성을 밝히는 등 새로운 치료 목표를 찾을 수 있습니다. 이는 심리사회적 연구에서 주목할 만한 잠재력을 가지고 있습니다.",
+      "novelty": "단백질 프로테오미스는 심리사회적 연구에서 더 많은 정보를 제공하며, 이는 기존의 생물학적 지표보다 더 많은 이해를 가능하게 합니다. 이 기술은 앞으로 심리사회적 연구에서 중요한 역할을 할 것으로 예상됩니다.",
+      "limitations": "단백질 프로테오미스는 아직 연구되지 않은 부분이 많습니다. 예를 들어, 특정 단백질이 어떤 생물학적 경로와 관련이 있는지, 어떤 신호 경로와 관련이 있는지에 대한 정보는 아직 확인되지 않았습니다. 또한, 단백질 프로테오미스의 적용 범위가 아직 제한적이라는 점도 한계입니다.",
+      "future_research": "심리사회적 연구에서 단백질 프로테오미스를 활용하는 후속 연구를 제안합니다. 이를 통해 심리사회적 요인과 생리학적 요인 간의 상호작용을 더 잘 이해하고, 새로운 치료 방법을 개발할 수 있을 것입니다."
+    }
+  },
+  {
     "id": "doi:10.1016/j.ejps.2026.107756",
     "title": "Regulatory Convergence, Gaps, and Harmonization of Individualized RNA Therapeutics: A Systematic Cross-Jurisdictional Analysis.",
     "topic": "Nucleic acids",
@@ -742,7 +764,7 @@
     "authors": "Zeng H, Bao Z, Sun S, Tian C, Liu Y, Hu Z, Liu Y, Zhang H, Meng Q.",
     "doi": "10.1002/exp2.70266",
     "pmid": "43180889",
-    "pmcid": "",
+    "pmcid": "PMC13863352",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43180889/",
     "abstract": "Lung-targeted delivery of small interfering RNA (siRNA) drugs presents a promising approach for the treatment of acute lung injury (ALI). Nevertheless, the clinical application of siRNA in managing ALI has been significantly constrained primarily due to a pronounced deficiency in efficient, low-toxicity, and lung-targeting siRNA delivery systems. The novel lipid nanoparticle delivery system based on imidazolyl lipid (ODI-LNP) is an effective siRNA delivery vector due to its superior pH-buffering capacity and enhanced endosomal escape ability. In this work, we designed and synthesized a series of novel N-lipidation peptides for E-selectin-mediated targeting of inflammatory endothelial cells as the targeted ligand components of ODI-LNP for lung-targeted delivery. Among them, the E-selectin-targeting C12-E7 ODI-LNP showed stronger cellular uptake and endosomal escape ability, as well as a higher lung/liver ratio than other peptide-modified LNPs (p-LNPs). Moreover, C12-E7 ODI-LNP encapsulating siTNF-α elicited a reduction of inflammatory factors and reactive oxygen species (ROS), demonstrating ameliorative effects on lung function and tissue damage in the lipopolysaccharide (LPS)-induced ALI model. In conclusion, C12-E7 ODI-LNP can be used as a suitable vector for lung-targeted delivery of siRNA drugs, which hold great potential for clinical application.",
     "summary": "초록 기반 요약",
@@ -5561,7 +5583,15 @@
     "pmcid": "PMC13756362",
     "url": "https://europepmc.org/articles/PMC13756362",
     "abstract": "Targeted delivery of small interfering RNA (siRNA) to the heart remains challenging because conventional lipid nanoparticles (LNPs) predominantly accumulate in the liver following systemic administration. To improve cardiac siRNA delivery, we developed a biomimetic hybrid nanoplatform by co-extruding siRUNX1-loaded LNPs with reprogrammed macrophage-derived nanovesicles (rMNVs) obtained from sequentially LPS/TGF-β1-treated RAW264.7 macrophages, followed by surface functionalization with a cardiac-targeting peptide (CTP). The sequentially treated donor cells exhibited a phenotypic shift characterized by reduced M1-associated markers and enhanced M2-associated features. The resulting CTP-hLNPs maintained a nanoscale spherical morphology, high siRNA encapsulation efficiency, and retained donor-cell-derived membrane components, including CD206. In vitro, CTP-hLNPs showed reduced uptake by RAW264.7 macrophages while maintaining cellular internalization and siRUNX1 activity in H9c2 cardiac-derived cells. Following intravenous administration, CTP-hLNPs exhibited reduced liver-associated fluorescence and increased heart-associated fluorescence at 24 h compared with conventional CTP-LNPs. Therapeutic efficacy was subsequently evaluated in an angiotensin II (Ang II)-induced mouse model of cardiac remodeling. CTP-hLNP@siRUNX1 reduced cardiac RUNX1 mRNA expression and improved left ventricular systolic function, as indicated by increased left ventricular ejection fraction and fractional shortening. Treatment also attenuated cardiac hypertrophic remodeling, including reductions in the heart weight-to-body weight ratio and cardiomyocyte cross-sectional area. In addition, CTP-hLNP@siRUNX1 reduced myofibroblast-associated α-SMA expression, collagen deposition, and myocardial fibrotic area. Collectively, these findings support rMNV-LNP hybridization combined with CTP functionalization as a potential delivery strategy for cardiac RNA interference therapy and demonstrate its therapeutic effects in Ang II-induced cardiac remodeling.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 심장 질환의 치료를 위해 siRUNX1을 심장으로 전달하는 방법을 개발하고 검토하기 위한 연구입니다. 이는 심장 siRNA 전달을 개선하기 위한 것입니다.",
+      "methods": "이 연구에서는 siRUNX1을 포함한 lipid nanoparticle (LNPs)와 재프로그래밍된 맵프로마이카 (macrophage)로부터 얻은 nanovesicle (rMNVs)를 결합하여 심장 siRNA 전달을 개선하는 방법을 개발했습니다. 이 결합체는 심장 타겟팅 peptide (CTP)으로 표면을 기능화했습니다.",
+      "quantitative_results": "이 연구에서 CTP-hLNPs는 RAW264.7 맵프로마이카 세포에 대한 유기물 uptake을 줄이고, H9c2 심장 유래 세포에 대한 siRUNX1 활성을 유지했습니다. 또한, CTP-hLNPs는 Ang II 유도 심장 변형 모델에서 심장 유기물에 대한 플루orescence가 증가하고, 심장에 대한 플루orescence가 감소했습니다.",
+      "novelty": "이 연구는 심장 siRNA 전달을 개선하는 데 사용되는 새로운 결합체를 개발한 것입니다. 이 결합체는 심장 siRNA 전달을 개선하는 데 사용되는 기존의 결합체와는 다른 방법을 사용했습니다.",
+      "limitations": "이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다. 또한, 이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다. 이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다.",
+      "future_research": "이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다. 이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다. 이 연구는 임상적 적용을 위해 더 많은 연구가 필요합니다."
+    }
   },
   {
     "id": "PMC:PMC13717768",
@@ -5873,7 +5903,15 @@
     "pmcid": "PMC13755827",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43022561/",
     "abstract": "Pancreatic cancer is one of the most lethal malignancies of the digestive system, and its profoundly immunosuppressive tumor microenvironment (TME) represents a major driver of tumor progression and therapeutic resistance. Emerging evidence indicates that metabolic reprogramming profoundly influences the polarization, effector function, survival, and fate of immune cells within the TME, thereby shaping the balance between antitumor immunity and immune escape. However, substantial challenges remain, including the incompletely understood metabolic heterogeneity among distinct immune cell subsets and the limited clinical translation of therapeutic strategies combining metabolic intervention with immunotherapy. In this review, we summarize the metabolic reprogramming characteristics and underlying molecular mechanisms of major immune cell populations in pancreatic cancer, including T cells, tumor-associated macrophages (TAMs), myeloid-derived suppressor cells (MDSCs), and natural killer (NK) cells, with particular emphasis on their reciprocal interactions with pancreatic cancer progression and the immunosuppressive microenvironment. We further discuss recent advances in metabolism-targeted therapies and immunotherapy, highlighting the therapeutic potential of combination strategies centered on immunometabolic modulation. Finally, we outline current challenges and emerging opportunities in this rapidly evolving field, with the aim of providing a mechanistic framework and translational perspectives for the development of precision therapeutic strategies for pancreatic cancer.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 당뇨병 암의 면역 세포의 대사 재편에 대한 이해를 높이고, 이를 통해 암 진행과 치료에 대한 새로운 전략을 제시하고자 합니다. 이는 당뇨병 암의 투과성 면역 환경과의 상호작용을 강조하며, 대사 조절과 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다.",
+      "methods": "논문은 당뇨병 암에서 주요 면역 세포인 T세포, 암관련 막대 세포(TAMs), 면역성 유래 세포(MDSCs), 자연 치유 세포(NK)의 대사 재편 특성과 기초적인 분자 메커니즘을 요약합니다. 이 세포들은 당뇨병 암의 진행과 면역 저항 환경과의 상호작용을 강조합니다.",
+      "quantitative_results": "논문에서는 이 세포들의 대사 재편 특성을 요약하고, 이에 대한 기초적인 분자 메커니즘을 설명합니다. 그러나 이 연구는 이 세포들의 대사 heterogeneity와 대사 조절 치료와 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다.",
+      "novelty": "이 논문은 기존 연구와 비교하여, 이 세포들의 대사 재편 특성과 기초적인 분자 메커니즘을 더 깊이 이해하는 데 기여합니다. 이는 이 세포들이 당뇨병 암의 진행과 면역 저항 환경과의 상호작용을 이해하는 데 중요한 역할을 할 수 있다는 것을 보여줍니다.",
+      "limitations": "논문은 이 세포들의 대사 heterogeneity와 대사 조절 치료와 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다. 이는 이 세포들의 대사 heterogeneity와 대사 조절 치료와 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다. 이는 이 세포들의 대사 heterogeneity와 대사 조절 치료와 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다.",
+      "future_research": "후속 연구는 이 세포들의 대사 재편 특성과 기초적인 분자 메커니즘을 더 깊이 이해하고, 이에 기반한 새로운 치료 전략을 개발하는 데 초점을 맞추고 있습니다. 이는 이 세포들의 대사 heterogeneity와 대사 조절 치료와 면역 치료의 조합 전략의 잠재적 잠재력을 강조합니다."
+    }
   },
   {
     "id": "doi:10.3389/fpubh.2026.1996598",
@@ -5887,7 +5925,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43022770/",
     "abstract": "Background The immune system, vital for pathogen defense and tissue repair, is strongly influenced by lifestyle. With declining physical activity and rising chronic disease burdens, the role of exercise in modulating immunity has drawn growing attention. College students, undergoing critical life transitions, are susceptible to lifestyle-related risks such as sedentary behavior, insufficient sleep, and high psychological stress, which often lead to suboptimal health status. Population risks in college students Immune and inflammatory risks are a concern among college students: prolonged sedentary behavior, chronic sleep deprivation, and elevated psychological stress frequently co-occur. Each of these behaviors is associated with low-grade inflammation and altered immune regulation in adults, and their clustering in students is therefore a reasonable basis for concern, although the strength of the association with immune outcomes has seldom been measured directly in this group. The term suboptimal health status is used in this review as a self-reported functional syndrome, defined in Section 3.4, rather than as an established clinical entity. Effects and mechanisms of different exercise behaviors We examine the effects of different physical activities on immune function, chronic low-grade inflammation, and suboptimal health status in college students, outlining the basic framework of exercise immunology and distinguishing acute from chronic exercise responses. Evidence is categorized by exercise type, including moderate-intensity aerobic exercise, high-intensity training, resistance training, and mind-body practices, and their mechanisms, such as myokine-mediated anti-inflammatory signaling, immune cell mobilization, fat loss, and the mediation of sleep and emotion, are summarized. Methodological challenges We critically discuss the methodological challenges in this field, separating two sources of disagreement that are often conflated: study design, which determines the causal question a study can answer, and measurement method, which determines how accurately exposure and outcome are captured. We analyze the limitations of each, including the inability of cross-sectional studies to establish causality, measurement bias in self-reported data, and ecological validity and compliance issues in trials, and we note how the same distinction applies to outcome assessment, from self-reported symptoms to immune-cell, cytokine, and clinical infection measures. Research gaps Notable gaps are identified, including the \"population mismatch\" whereby findings from other populations are extrapolated to college students, limitations in sample selection and measurement standardization, and the lack of individualized and comprehensive intervention studies. Research significance and public health implications This narrative review underscores the importance of understanding the relationship between exercise and immunity in college students, provides an overview of current knowledge, identifies critical limitations, and proposes future directions. Evidence was assembled through a structured narrative search, and findings obtained directly in college students are distinguished throughout from those extrapolated from athletic or clinical populations. It also offers public health implications for Chinese university settings, emphasizing targeted health education, campus-wide exercise interventions, sedentary behavior reduction, and integrated sleep and stress management to promote student wellbeing.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 대학 학생들의 운동, 면역력, 그리고 부적절한 건강 상태 간의 상호작용에 대해 분석하고, 이에 대한 공공의 건강에 대한 의미를 설명합니다. 이는 대학 학생들이 생활 스타일 변화에 따른 위험 요소, 예를 들어 앉아 있는 시간, 부족한 수면, 그리고 심리적 스트레스가 부적절한 건강 상태로 이어질 수 있음을 강조합니다.",
+      "methods": "이 연구는 대학 학생들의 운동, 면역력, 그리고 부적절한 건강 상태 간의 상호작용에 대한 통합적 해석을 제공합니다. 이는 다양한 운동 활동의 효과와 메커니즘을 분석하고, 연구 설계와 측정 방법의 제약을 심각하게 고려합니다. 또한, 대학 학생들의 운동에 대한 연구에서 발견된 결과와, 대회나 임상 환자들의 연구에서 발견된 결과를 구분합니다.",
+      "quantitative_results": "이 논문에서는 대학 학생들의 운동 활동과 면역력, 그리고 부적절한 건강 상태 간의 상호작용에 대한 통계적 결과를 제공하지 않습니다. 이는 연구 설계와 측정 방법의 제약 때문입니다.",
+      "novelty": "이 논문은 대학 학생들의 생활 스타일 변화와 그에 따른 위험 요소와 부적절한 건강 상태 간의 상호작용에 대한 새로운 통찰을 제공합니다. 이는 기존 연구에서 이 문제에 대한 연구가 부족한 점을 보완합니다.",
+      "limitations": "이 논문은 대학 학생들의 생활 스타일 변화와 그에 따른 위험 요소와 부적절한 건강 상태 간의 상호작용에 대한 연구 설계와 측정 방법의 제약을 명시하지 않습니다. 이는 연구 설계와 측정 방법의 제약 때문입니다. 또한, 이 연구는 대학 학생들의 생활 스타일 변화와 그에 따른 위험 요소와 부적절한 건강 상태 간의 상호작용에 대한 직접적인 연구 결과를 제공하지 않습니다.",
+      "future_research": "이 논문은 대학 학생들의 운동, 면역력, 그리고 부적절한 건강 상태 간의 상호작용에 대한 후속 연구를 제안합니다. 이는 대학 학생들의 건강을 향상시키기 위한 정책 제안을 위한 것입니다. 이 연구는 대학 학생들에게 개인화된 운동 프로그램, 캠퍼스 전체의 운동 프로그램, 앉아 있는 시간 줄이기, 그리고 잠과 스트레스 관리에 대한 공교육을 제공하는 것을 포함합니다."
+    }
   },
   {
     "id": "doi:10.1002/mas.70048",
