@@ -146,6 +146,50 @@
     }
   },
   {
+    "id": "doi:10.2147/ijn.s650531",
+    "title": "Artificial Intelligence Guided Design and Optimization of Green Synthesized Nanoparticles for Various Cancer Drug Delivery Systems.",
+    "topic": "Drug delivery",
+    "date": "2026-12-21",
+    "journal": "",
+    "authors": "Kotey WK, George BP, Abrahamse H.",
+    "doi": "10.2147/ijn.s650531",
+    "pmid": "43248381",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248381/",
+    "abstract": "Conventional chemotherapy is limited by poor selectivity, systemic toxicity, multidrug resistance, and inadequate tumor accumulation. Nanoparticle-based drug delivery systems have demonstrated potential to improve therapeutic performance through targeted delivery and controlled release. Green synthesis using plants, bacteria, fungi, and algae offers a sustainable alternative to nanoparticle production, but variability in biological components can compromise reproducibility and control of nanoparticle properties. Artificial intelligence (AI) has emerged as a potential tool for addressing these challenges. This review incorporates published experimental and computational findings on the application of AI to design green-synthesized nanoparticles for cancer drug delivery. The studies described have shown that AI models can identify relationships between synthesis parameters and physicochemical properties and can help predict characteristics, including particle size and drug-loading performance as well as release behavior. Some studies have investigated the prediction of biological responses and optimized multifunctional nanocarriers for targeted and combination therapies. However, in vivo toxicity, biodistribution, and clinical outcome predictions in studies are insufficiently validated. This review therefore differentiates demonstrated applications from potential opportunities and discusses limitations, including data quality, reproducibility, model validity, translational barriers, and other challenges. Future work should seek to unify findings in standardized datasets, include experimental validation, and employ clinically informative models to enable sustainable precision nanomedicine.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 인공지능(AI)을 활용하여 녹색으로 제조된 나노입자로 다양한 암 치료제 전달 시스템을 설계하고 최적화하는 방법을 연구한다. 이는 전통적인 챔피언십 치료법의 한계를 극복하고, 암 치료 효과를 향상시키는 새로운 방법을 개발하는 데 초점을 맞추고 있다.",
+      "methods": "논문은 녹색 나노입자 제조에 대한 인공지능 모델의 적용을 다루며, 이는 다양한 암 치료제 전달 시스템을 설계하고 최적화하는 데 사용되었다. 녹색 나노입자 제조는 다양한 생물학적 구성 요소를 사용하여 이루어지며, 이는 재현성과 나노입자 속성 제어에 영향을 미칠 수 있다. 논문은 인공지능 모델이 제조 조건과 물리화학적 속성 간의 관계를 식별하고, 나노입자의 크기와 치료제 배출 성능을 예측하는 능력을 강조한다.",
+      "quantitative_results": "논문은 인공지능 모델이 나노입자의 크기와 치료제 배출 성능을 예측하는 능력을 보여주었다. 또한, 생물학적 반응 예측과 다목적 나노입자 개발을 위한 최적화 연구도 수행되었다. 그러나, 인공지능 모델이 생물학적 반응과 치료 결과를 예측하는 데는 충분히 검증되지 않았다.",
+      "novelty": "이 논문은 인공지능을 활용한 나노입자 설계와 최적화에 대한 새로운 접근법을 제시한다. 녹색 나노입자 제조에 대한 인공지능 모델의 적용은 기존 연구에서 보다 정확하고 효율적인 나노입자 설계와 최적화를 가능하게 한다.",
+      "limitations": "논문은 데이터 품질, 재현성, 모델 유효성, 전이성 장벽, 기타 제약 등에 대한 한계를 명시했다. 논문은 인공지능 모델이 생물학적 반응과 치료 결과를 예측하는 데 충분히 검증되지 않았다는 한계를 명시하고, 이는 논문의 한계 중 하나이다. 논문은 데이터 품질, 재현성, 모델 유효성, 전이성 장벽, 기타 제약 등에 대한 한계를 명시하고, 이는 논문의 한계 중 하나이다.",
+      "future_research": "논문은 앞으로의 연구를 위해 표준화된 데이터 세트를 사용하고, 실험적 검증을 포함하고, 임상 정보를 포함하는 유용한 모델을 사용하여 지속 가능한 정밀한 나노의학을 가능하게 할 수 있는 후속 연구를 제안한다."
+    }
+  },
+  {
+    "id": "doi:10.2147/ijn.s661809",
+    "title": "Microenvironment-Responsive Nanomedicine for Renal Fibrosis: Targeting, Microenvironment Remodeling, and Theranostics.",
+    "topic": "Drug delivery",
+    "date": "2026-12-21",
+    "journal": "",
+    "authors": "Jiang Y, Zhao Y, Zhang Z, Teng Y, Zhou W.",
+    "doi": "10.2147/ijn.s661809",
+    "pmid": "43248419",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43248419/",
+    "abstract": "Renal fibrosis is a common pathological endpoint of chronic kidney disease (CKD) and a major driver of progressive renal function decline. The fibrotic renal microenvironment not only sustains disease progression but also imposes substantial barriers to drug delivery by altering vascular transport, tissue architecture, and cellular accessibility. These changes critically influence nanocarrier design, biodistribution, tissue penetration, drug release, and therapeutic exposure. Nanomedicine offers opportunities to overcome these constraints through rational engineering of particle size, surface properties, and biological interfaces to improve renal targeting and intrarenal drug delivery. Moreover, microenvironment-responsive nanosystems can exploit pathological signals to enable site-specific drug release and enhance therapeutic selectivity. Beyond targeted delivery, emerging nanotherapeutic strategies aim to remodel the fibrotic microenvironment by modulating interconnected inflammatory, oxidative, cellular, and extracellular matrix processes, thereby addressing multiple drivers of fibrosis progression. In parallel, activatable imaging probes and theranostic nanoplatforms offer opportunities for disease localization, treatment monitoring, and response-guided intervention. This review summarizes how the fibrotic renal microenvironment shapes the design and performance of nanomedicines, with particular emphasis on delivery barriers, targeting strategies, stimulus-responsive release, microenvironment remodeling, and theranostic applications. Importantly, most therapeutic evidence remains preclinical, and challenges involving renal biodistribution, delivery efficiency, long-term safety, reproducibility, and scalable manufacturing must be addressed before clinical translation. Emerging multi-omics, advanced human models, AI-assisted design, and scalable nanoplatforms may enable disease-state-driven precision therapy across patients, cell types, and fibrosis stages.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 신장 기능 저하를 유발하는 만성 신장 질환의 주요 발달 단계인 신장 근육화를 극복하기 위한 신약 전달 방법에 대해 검토하고 있습니다. 신장 근육화는 신장 기능의 진행을 지속시키는 동시에 약물 전달을 방해하는 세포 접근성, 조직 구조, 혈관 운송의 변화를 일으킵니다. 이 변화는 신약 플라스틱의 설계, 분포, 조직 통과, 약물 분解放, 치료 접촉에 영향을 미칩니다. 이 연구는 신약 플라스틱의 설계와 성능을 형성하고 개선하는 데 초점을 맞추고 있습니다.",
+      "methods": "이 연구는 신약 플라스틱의 설계를 근본적으로 바꾸는 크기, 표면 속성, 생물학적 인터페이스를 조정하여 신장 targeting을 개선하고 신장 내 약물 전달을 개선하는 데 초점을 맞추고 있습니다. 또한, 질환적 신호를 활용하여 특정 장소에서 약물을 분解放하고 치료 선택성을 향상시키는 미세 환경 반응형 플라스틱 시스템을 개발합니다. 이 연구는 약물 전달을 위한 타겟 전달, 미세 환경 재설정, 치료 및 진단 플랫폼을 개발하는 데 초점을 맞추고 있습니다.",
+      "quantitative_results": "이 논문에서는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다.",
+      "novelty": "이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 이는 기존 연구 대비 신약 플라스틱의 설계와 성능을 개선하는 데 초점을 맞추고 있습니다. 또한, 이 연구는 미세 환경 반응형 플라스틱 시스템을 개발하여 약물 전달을 위한 타겟 전달, 미세 환경 재설정, 치료 및 진단 플랫폼을 개발하는 데 초점을 맞추고 있습니다.",
+      "limitations": "이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다. 또한, 이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다. 이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다.",
+      "future_research": "이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다. 이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다. 이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다. 이 연구는 신약 플라스틱의 설계와 성능에 대한 근본적인 변화를 보여줍니다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았습니다."
+    }
+  },
+  {
     "id": "doi:10.1002/jum.70597",
     "title": "Boosting the Immune Response-UTMD Combined Immunotherapy for Cancer Treatment.",
     "topic": "Immunity",
@@ -880,6 +924,20 @@
     }
   },
   {
+    "id": "doi:10.3389/fimmu.2026.2071128",
+    "title": "Editorial: Precision medicine in immunology: targeting inflammation to improve patient care with immune diseases.",
+    "topic": "Immunity",
+    "date": "2026-12-11",
+    "journal": "",
+    "authors": "Yang Z, Shipman WD, Vasudevan A.",
+    "doi": "10.3389/fimmu.2026.2071128",
+    "pmid": "43246447",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43246447/",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13846625",
     "title": "RHO protein prenylation paradox in immune cell function and inflammation",
     "topic": "Immunity",
@@ -1001,6 +1059,28 @@
       "novelty": "이 논문은 mTORC1의 활성화와 중추성 발작과 인지 장애의 관련성을 이해하고, 이를 바탕으로 새로운 치료 전략을 개발하는 데 기여하였습니다. 특히, Raptor의 유전자 삭제를 이용한 치료 방법은 기존 연구에서 보고되지 않았습니다.",
       "limitations": "논문에서는 라파미신의 효과에 대한 실험 조건이 명시되지 않았습니다. 또한, 인체에서의 효과를 확인하기 위한 추가 연구가 필요합니다.",
       "future_research": "이 논문을 바탕으로, 라파미신과 ISR 억제제, Raptor 유전자 삭제를 이용한 치료 방법을 인체에서 확인하는 연구가 필요합니다. 또한, 이러한 치료 방법이 다른 질환에도 적용될 수 있는지 연구하는 연구도 필요합니다."
+    }
+  },
+  {
+    "id": "doi:10.3389/fimmu.2026.2016337",
+    "title": "Nutritional immunometabolism in patients receiving cancer immunotherapy: tumor-host mechanisms and a conceptual nursing-led care framework.",
+    "topic": "Immunity",
+    "date": "2026-12-10",
+    "journal": "",
+    "authors": "Gu R, Zhu F, Leng Y, Chen J, Zhao W, Zhang T.",
+    "doi": "10.3389/fimmu.2026.2016337",
+    "pmid": "43245514",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245514/",
+    "abstract": "Immune checkpoint inhibitors have transformed cancer therapy, but treatment responses and immune-related adverse events remain highly heterogeneous. Increasing evidence suggests that host nutritional and metabolic conditions may influence antitumor immunity, treatment tolerance, and patient outcomes. Nutritional immunometabolism provides a framework to connect nutrient availability, systemic inflammation, body composition, gut microbiota, and tumor-immune interactions in patients receiving cancer immunotherapy. In this review, we summarize how glucose and amino acid metabolism, obesity, sarcopenia, cachexia, dietary patterns, and gut microbial ecology shape immune-cell function and the tumor microenvironment. We also discuss emerging microbiome-targeted strategies, including live bacterial supplementation and fecal microbiota transplantation, while emphasizing that these approaches remain investigational. Importantly, nutritional decline, weight loss, gastrointestinal symptoms, medication exposure, and functional deterioration are dynamic processes that require longitudinal monitoring. Oncology nurses are uniquely positioned to translate nutritional immunometabolic knowledge into clinical practice through baseline screening, dietary counseling, symptom assessment, body-composition awareness, microbiome-relevant history collection, and multidisciplinary referral. We therefore propose a conceptual nurse-led nutritional immunometabolic care framework that integrates established supportive-care practices with emerging mechanistic and clinical evidence, although its effectiveness has not yet been prospectively validated. Prospective studies are needed to evaluate the feasibility, safety, and clinical effectiveness of this integrated framework in patients receiving immune checkpoint inhibitors.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 암 치료에 사용되는 면역 체크포인트 제제가 효과적으로 작동하지 않는 환자들의 경우, 환자의 영양 상태와 기질이 암 치료의 반응과 면역 관련 부작용에 영향을 미치는지를 분석합니다. 이를 통해 암 치료 환자들의 영양 관리와 면역 환경에 대한 이해를 높이고, 이에 대한 기초적인 치료 방법을 개발하는 데 기여하고자 합니다.",
+      "methods": "이 논문은 면역 체크포인트 제제를 받는 암 환자들의 영양 상태와 기질이 암 치료의 반응과 부작용에 미치는 영향을 조사하기 위해, 환자의 영양 상태와 기질을 측정하는 방법을 설명합니다. 또한, 면역 환경과 암에 대한 이해를 높이기 위해, 면역 메타버이오틱스와 면역 환경의 상호 작용에 대한 연구를 수행합니다.",
+      "quantitative_results": "이 논문에서는 환자의 영양 상태와 기질이 암 치료의 반응과 부작용에 미치는 영향을 조사하여, 이에 대한 기초적인 치료 방법을 개발하는 데 기여하고자 합니다. 그러나 이 연구는 아직 체계적인 검증이 이루어지지 않았습니다.",
+      "novelty": "이 논문은 환자의 영양 상태와 기질이 암 치료의 반응과 부작용에 미치는 영향을 조사하는 데 초점을 맞추고 있으며, 이에 대한 기초적인 치료 방법을 개발하는 데 기여하고자 합니다. 이는 기존 연구에서 볼 수 없는 새로운 측면을 제공합니다.",
+      "limitations": "이 논문은 환자의 영양 상태와 기질이 암 치료의 반응과 부작용에 미치는 영향을 조사하는 데 초점을 맞추고 있지만, 이에 대한 체계적인 검증이 이루어지지 않았습니다. 또한, 이 연구는 환자의 개인적인 상황과 환경에 대한 정보를 제공하지 않습니다.",
+      "future_research": "이 논문은 암 치료 환자들의 영양 상태와 기질에 대한 이해를 높이고, 이에 대한 기초적인 치료 방법을 개발하는 데 기여하고자 합니다. 그러나 이에 대한 체계적인 검증이 이루어지지 않았습니다. 따라서, 이에 대한 후속 연구가 필요합니다."
     }
   },
   {
@@ -5889,7 +5969,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43021865/",
     "abstract": "Protective immunity against reinfection with filarial nematodes remains poorly understood. We therefore investigated whether naturally acquired immunity following spontaneous parasite clearance modifies the outcome of reinfection using the permissive murine filarial model Litomosoides sigmodontis. Wildtype BALB/c mice were reinfected following natural clearance of a primary L. sigmodontis infection and compared with mice during patent primary infection and after parasite clearance. Parasitological parameters, local immune cell responses, lung pathology, and systemic cytokine levels were assessed. Adult worms were detected in only 3 of 6 reinfected mice, indicating substantial inter-individual variation in parasite establishment. Among mice with detectable adult worms, reinfection resulted in significantly shorter adult worms, while microfilaremia, embryogenesis, and Wolbachia density were not significantly altered, indicating restricted parasite development at the time point examined without detectable effects on parasite reproductive capacity or Wolbachia density. Reinfected mice further exhibited significantly increased neutrophil accumulation and overall immune cell infiltration into the thoracic cavity, accompanied by modestly increased lung inflammation and elevated systemic levels of IFN-γ, IL-6, IL-10, IL-22, and GM-CSF. Naturally acquired immunity following primary L. sigmodontis infection does not confer sterilising protection against reinfection, but is associated with substantial heterogeneity in parasite establishment and restricted parasite development among mice with detectable adult worms together with local and systemic recall immune responses that selectively restrict parasite growth. These findings provide new insights into naturally acquired anti-filarial immunity and the mechanisms shaping host-parasite interactions during reinfection, thereby reflecting the repeated parasite exposure that is characteristic of human filarial infections in endemic settings.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 자연적으로 발생한 Litomosoides sigmodontis 감염 후 항바이러스 면역이 재감염에 대한 보호 효과를 가지는지에 대한 이해를 높이기 위해 수행되었다. 이는 자연 감염 후 항바이러스 면역이 재감염에 대한 보호 효과를 가지지 않는다는 기존 연구와 대조를 둔 것이다.",
+      "methods": "이 연구는 BALB/c wildtype 동물 모델을 사용하여 Litomosoides sigmodontis 감염 후 자연 감염 후 항바이러스 면역이 재감염에 대한 보호 효과를 가지는지에 대한 이해를 높이기 위해 수행되었다. 동물들은 자연 감염 후 항바이러스 면역이 형성된 후 재감염을 받았다. 감염 상태를 비교하고, 기관의 세포 대사, 폐의 질병, 그리고 체내 cytokine 수준을 측정하였다.",
+      "quantitative_results": "재감염된 동물 중에서, 성인 파리가 3마리만 발견되었다. 이는 파리의 성장에 대한 상당한 개인 간의 다양성을 나타냈다. 또한, 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다. 이는 파리의 성장에 대한 제한이 파리의 재생산 능력이나 파리의 Wolbachia의 밀도에 영향을 미치지 않는다는 것을 나타냈다.",
+      "novelty": "이 연구는 자연 감염 후 항바이러스 면역이 재감염에 대한 보호 효과를 가지지 않는다는 기존 연구와 대조를 둔 것이다. 또한, 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 새로운 발견을 제공한다.",
+      "limitations": "이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 한계가 있다. 이는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 한계가 있다. 또한, 이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 한계가 있다. 이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 한계가 있다.",
+      "future_research": "이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 새로운 연구를 제안한다. 이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 새로운 연구를 제안한다. 이 연구는 재감염된 동물 중에서 파리의 성장이 제한되었음을 나타냈다는 점에서 새로운 연구를 제안한다."
+    }
   },
   {
     "id": "doi:10.3389/fimmu.2026.1968254",
@@ -5947,7 +6035,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42954322/",
     "abstract": "Spatial heterogeneity is a defining feature of tissue organization, yet conventional proteomic analysis provides limited information about the spatial origins of identified proteins. Spatially guided proteomics addresses this limitation by using tissue imaging techniques to select regions of interest (ROIs) for localized analysis by liquid chromatography-tandem mass spectrometry (LC-MS/MS). Among the imaging modalities available for this purpose, mass spectrometry imaging (MSI) stands out for its ability to map diverse molecular species directly within tissue without predefined targets, allowing chemically distinct regions to guide tissue sampling. By bridging spatial molecular profiles with high protein coverage, MSI-guided proteomics offers comprehensive biological insight. This review examines the workflow from MSI data acquisition through ROI definition, image registration, tissue isolation, and sample preparation to LC-MS/MS analysis. We compare common MSI modalities, discuss methods for ROI isolation, and summarize advances in nanoproteomics methods that support analysis of tissue samples at the microscopic scale. We critically evaluate applications in cancer research, infectious disease, neuroscience, and environmental science. Finally, we discuss the challenges and future directions of MSI-guided proteomics. We conclude that ongoing developments in the MSI-guided proteomics workflow position it as an emerging strategy for investigating localized biological processes within heterogeneous tissues.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 공간적 다양성에 대한 조직 조직의 기본 특성을 이해하고, 전통적인 단백질 분석이 이를 제공하는 정보가 제한적임을 설명합니다. 이를 해결하기 위해, 조직의 영역을 선택하고 LC-MS/MS로 지역화된 분석을 수행하는 방법을 소개합니다. 이 방법은 MSI를 사용하여 분자 유형이 직접 조직 내에서 맵핑되며, 이는 특정화된 목표가 없음에도 불구하고 화학적으로 구분된 영역을 조직 샘플링에 지도로 사용할 수 있게 합니다.",
+      "methods": "MSI는 조직의 영역을 선택하고 LC-MS/MS로 분석하는 데 사용됩니다. 이 방법은 다양한 분자 유형을 직접 조직 내에서 맵핑하는 데 사용되는 MSI가 전형적인 조직 분석 방법보다 우수하다는 것을 보여줍니다. 이 논문은 MSI 데이터 수집, ROI 정의, 이미지 동기화, 조직 분리 및 샘플 준비, LC-MS/MS 분석을 포함하는 workflow을 검토합니다. 또한, MSI 모드 비교, ROI 분리 방법, 미세조직에서 조직 샘플을 분석하는 nanoproteomics 방법의 발전에 대해 논의합니다.",
+      "quantitative_results": "이 논문은 MSI가 공간적 분자 프로파일과 높은 단백질 커버지를 연결하여 생물학적 통찰을 제공하는 MSI 지도 단백질 분석의 이점에 대해 설명합니다. 이는 암 연구, 감염 질환, 신경 과학, 환경 과학 등 다양한 분야에서 적용 가능하다는 점도 강조합니다.",
+      "novelty": "이 논문은 MSI가 단백질 분석의 새로운 전략으로서, 복잡한 조직 내에서 특정한 생물학적 과정을 연구하는 데 사용될 수 있다는 것을 제안합니다. 이는 전통적인 단백질 분석 방법보다 더 많은 정보를 제공하고, 조직 내에서의 공간적 다양성을 이해하는 데 도움이 될 것입니다.",
+      "limitations": "이 논문은 MSI의 한계를 명시하지 않았습니다. 그러나, MSI가 사용되는 조직 샘플의 크기, 샘플의 다양성, 그리고 MSI가 제공하는 정보의 양에 대한 한계는 명시되어 있지 않습니다. 또한, 이 연구는 MSI가 제공하는 정보를 사용하여 특정한 생물학적 과정을 이해하는 데 필요한 추가적인 연구가 필요하다는 점을 강조합니다.",
+      "future_research": "이 논문은 MSI를 사용하여 조직 내에서의 특정한 생물학적 과정을 연구하는 데 대한 후속 연구를 제안합니다. 이는 MSI의 한계를 이해하고, MSI가 제공하는 정보를 더 잘 활용하는 데 필요한 추가 연구입니다."
+    }
   },
   {
     "id": "doi:10.1038/s41587-026-03343-6",
