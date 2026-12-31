@@ -1,5 +1,19 @@
 [
   {
+    "id": "doi:10.64898/2026.12.29.26371716",
+    "title": "A Coding SNP in TM6SF2 Generates a miR-432-5p Target Site Linking RNA Instability to MASH Pathogenesis",
+    "topic": "Nucleic acids",
+    "date": "2026-12-30",
+    "journal": "",
+    "authors": "Aziziraftar SK, Mehraban MH, Peaslee C, Somayaji M, Duwaerts C, Le Guillou D, Maher JJ, Mattis AN.",
+    "doi": "10.64898/2026.12.29.26371716",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.29.26371716",
+    "abstract": "Metabolic dysfunction-associated steatohepatitis (MASH) and its associated fibrotic liver scarring and neoplastic risk have a much higher prevalence in patients with specific single nucleotide polymorphisms (SNPs) 1-3. TM6SF2 (transmembrane 6 superfamily member 2) rs58542926 was discovered via GWAS as strongly associated with hepatic steatosis, fibrosis, inflammation, and cancer while inversely associated with serum cholesterol and triglycerides 1. Overexpression constructs using tumor lines suggested that rs58542926 resulted in TM6SF2 protein instability without affecting mRNA expression. We made MASH patient iPSCs (induced pluripotent stem cells) and differentiated them to iHeps 4. Quantification of endogenous RNA in patient-derived heterozygous rs58542926 iHeps showed reduced levels, prompting investigation of RNA instability. rs58542926 converts a G:U wobble at position 4 of the miR-432-5p seed into a Watson-Crick pair, upgrading a non-functional near-match in TM6SF2 exon 6 into a canonical 8mer site. ASO (antisense oligonucleotide) studies quenching miR-432-5p rescued the RNA stability of the variant, restoring its function. We hypothesize that miR-432-5p and TM6SF2 rs58542926 represent a molecular axis connecting risk factors for steatosis, inflammation, fibrosis, and carcinoma.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1002/mas.70061",
     "title": "From the Mobile Proton to the Proteome: A Three-Decade Retrospective and Prospects for Mass Spectrometry-Based Proteomics in Drug Discovery and Translational Science.",
     "topic": "Protein",
@@ -94,6 +108,64 @@
     }
   },
   {
+    "id": "doi:10.64898/2026.12.23.776471",
+    "title": "Reversible 2′-OH Lipidation of RNA Therapeutics for Enhanced Cytosolic Delivery",
+    "topic": "Nucleic acids",
+    "date": "2026-12-29",
+    "journal": "",
+    "authors": "Gao D, Duan Z, Villarreal G, Tang X, Francis KJ, Chen J, Utama B, Ma L, Mou Q.",
+    "doi": "10.64898/2026.12.23.776471",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.23.776471",
+    "abstract": "Endosomal entrapment remains a major barrier to the intracellular delivery of RNA therapeutics. Chemical modifications that facilitate cytosolic delivery may also interfere with RNA function. Herein, we report a reversible RNA lipidation strategy that exploits native ribose hydroxyl groups to transiently impart delivery-promoting properties to RNA itself. Ionizable lipid motifs were introduced through reversible 2′-OH acylation using photocleavable coumarin linkers. Varying the hydrophobic tail and spacer lengths allowed systematic tuning of lipid hydrophobicity and ionization behavior. The lead modification, C12-L3, promoted a more diffuse intracellular distribution and reduced colocalization with endo-lysosomal compartments. Quantitative subcellular fractionation revealed that approximately 25% of the recovered oligonucleotide signal was detected in the cytosolic fraction, compared with 5% for the unmodified control. Photocleavage substantially restored the activity of the splice-switching oligonucleotide while maintaining high cell viability. These findings highlight the potential of reversible RNA modification to reconcile the competing requirements of intracellular delivery and biological function.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.64898/2026.12.25.776752",
+    "title": "Near-Infrared-Activated Nanoparticles for Spatially Controlled Brain Drug Delivery",
+    "topic": "Drug delivery",
+    "date": "2026-12-29",
+    "journal": "",
+    "authors": "Shaul D, Zoabi A, Chachashvili D, Blau M, Appelbaum O, Safdie G, Margulis K, Ekstein D, Yaari Z.",
+    "doi": "10.64898/2026.12.25.776752",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.25.776752",
+    "abstract": "Achieving spatially selective drug delivery to the brain remains challenging, as conventional systemic administration leads to widespread drug exposure, whereas many nanomedicine strategies rely on transporting nanoparticles across the blood-brain barrier (BBB). Here, we develop a near-infrared (NIR)-responsive nanoplatform that enables localized brain drug delivery through remote activation of systemically circulating nanoparticles. The platform integrates propofol, indocyanine green (ICG), and perfluoropentane (PFP) within PEG-PLGA nanoparticles, combining photothermal energy conversion with phase-change-mediated drug release. NIR irradiation promotes nanoparticle destabilization and power-dependent propofol release, reaching 49% within one minute at 300 mW. Following intravenous administration in mice, focal transcranial irradiation over the motor cortex induced rapid, reversible, and lateralized motor suppression, specifically when propofol-loaded nanoparticles and NIR irradiation were combined. This effect was achieved using an approximately 80-fold lower systemic propofol dose than that required for free-drug administration under the same experimental conditions. Desorption electrospray ionization mass spectrometry imaging (DESI-MSI) revealed a 3.8-fold higher propofol signal in the irradiated cortical region than in the contralateral region. Biodistribution analysis further demonstrated predominant hepatic accumulation of nanoparticles and negligible brain retention. Together, these findings demonstrate that remotely activated circulating nanoparticles can produce spatially selective drug exposure and localized pharmacological effects without requiring substantial nanocarrier accumulation within the target tissue. This strategy establishes a promising approach for noninvasive, externally controlled brain drug delivery and highlights the potential of light-responsive nanomaterials for spatially controlled pharmacological interventions.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 뇌에 정확하게 선택된 약물 전달을 가능하게 하는 근적외선 활성화 소재를 개발하고자 합니다. 현재의 전통적인 전신 약물 전달 방법은 뇌에 대한 약물 전달을 넓게 할 뿐만 아니라, 뇌혈관벽(blood-brain barrier, BBB)을 통해 세포까지 약물을 전달하는 많은 나노의약물 전략도 실패하는 경우가 많습니다. 이 논문은 근적외선(초음파) 활성화 소재를 통해 뇌에 정확하게 약물을 전달할 수 있는 새로운 방법을 제시합니다.",
+      "methods": "이 연구에서는 프로포폴, 인도시안글린, 그리고 페로프프렌트네이트를 포함한 폴리에스테르-폴리에스테르글라이코사이드(PEG-PLGA) 나노입자에 프로포폴을 포함시켜 근적외선 활성화를 통해 뇌에 약물을 전달하는 방법을 개발했습니다. 이 방법은 초음파 에너지 변환과 임파변화를 통해 약물이 방출되는 것을 포함합니다.",
+      "quantitative_results": "이 연구에서는 300mw의 초음파 에너지로 1분 동안 49%의 프로포폴이 나노입자에서 방출되었습니다. 이 연구는 프로포폴을 포함한 나노입자와 근적외선 에너지가 조합된 경우, 뇌의 중추신경계를 통한 전기적 조작을 통해 뇌의 특정 부분에 대해 빠르고 반복 가능한 신경학적 효과를 얻을 수 있음을 보여주었습니다. 이 연구는 프로포폴의 전신 약물 사용량이 80배 낮은 양으로 뇌에 약물을 전달할 수 있음을 보여주었습니다.",
+      "novelty": "이 연구는 뇌에 정확하게 약물을 전달하는 방법을 개발하는 데 성공했습니다. 이는 전통적인 나노의약물 전달 방법과 비교했을 때, 뇌에 약물을 전달하는 데 필요한 나노입자의 양을 크게 줄일 수 있다는 점에서 매우 유용한 방법입니다. 또한, 이 연구는 나노입자에 대한 뇌의 약물 투여를 줄이고, 뇌에 약물을 투여하는 데 필요한 나노입자의 양을 줄이는 데 기여할 것입니다.",
+      "limitations": "이 연구의 한계는 아직 확인되지 않은 정보입니다. 이 연구는 실험 동물에서만 수행되었으며, 이 연구의 결과가 인간에 적용되는지 여부는 아직 확인되지 않았습니다. 또한, 이 연구는 나노입자에 대한 뇌의 약물 투여를 줄이고, 뇌에 약물을 투여하는 데 필요한 나노입자의 양을 줄이는 데 기여할 것입니다.",
+      "future_research": "이 연구의 후속 연구는 인간에서의 적용을 위해 실험 동물에서의 결과를 확인하는 것이 필요합니다. 또한, 이 연구의 결과를 바탕으로 나노입자에 대한 뇌의 약물 투여를 줄이고, 뇌에 약물을 투여하는 데 필요한 나노입자의 양을 줄이는 데 기여할 것입니다."
+    }
+  },
+  {
+    "id": "doi:10.1021/acsami.6c20486",
+    "title": "A Target-and-Anchor mRNA-Loaded Lipid Nanoparticle Platform for Pulmonary Fibrosis Treatment.",
+    "topic": "Drug delivery",
+    "date": "2026-12-29",
+    "journal": "",
+    "authors": "Tan J, Ma R, Yang B, Shen L, Wu X, Ou L, Li J, Song X, Li L.",
+    "doi": "10.1021/acsami.6c20486",
+    "pmid": "43253135",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253135/",
+    "abstract": "Pulmonary fibrosis is characterized by progressive extracellular matrix (ECM) deposition. This collagen-rich pathological microenvironment limits the local exposure and retention of systemically administered antifibrotic biologics, thereby constraining their therapeutic efficacy within fibrotic lesions. Here, we develop a \"Target-and-Anchor\" mRNA therapeutic platform that integrates lung-selective delivery with lesion-specific retention. A lung-targeting lipid nanoparticle, LNP72, was developed to deliver mRNA encoding a fusion protein composed of an Anti-IL-11 single-chain variable fragment (scFv) and a collagen-binding domain (CBD). This design enables pulmonary production of the therapeutic biologic and facilitates its subsequent retention within collagen-rich fibrotic lesions through collagen binding. In both bleomycin- and silica-induced pulmonary fibrosis models, LNP72/mAnti-IL-11 scFv-CBD produced a substantial reduction in fibroblast activation and collagen deposition. These effects were accompanied by improved body-weight recovery and reduced fibrotic burden, indicating attenuation of disease progression. This strategy converts the fibrosis-associated ECM from a therapeutic barrier into a retention scaffold, providing a spatially defined approach for regulating the efficacy of mRNA-expressed biologics in pulmonary fibrosis and other matrix-driven fibrotic disorders.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 폐결합증 치료를 위한 새로운 mRNA-装载脂质纳米粒子 플랫폼을 개발하고 폐결합증 모델에서 mRNA의 효과를 증명하기 위함이다. 폐결합증은 폐에서 세포외 기질이 축적되어 있어, 정맥 주입된 항결합증 약물이 결합증 유기 화합물에 제한적으로 노출되고 투여 효과가 제한되는 문제를 해결하기 위함이다.",
+      "methods": "이 연구에서는 폐 선택적 배달과 결합증 유기 화합물에 특화된 흡착을 통합한 mRNA 치료 플랫폼을 개발했다. 이 플랫폼은 폐 선택적 배달을 위한 LNP72를 개발하여, 결합증 유기 화합물에 결합하는 scFv와 CBD를 가진 결합증 유기 화합물-연합 단백질을 mRNA으로 전달한다. 이 설계는 폐에서 치료 약물이 생성되고 결합증 유기 화합물에 흡착되는 것을 가능하게 한다.",
+      "quantitative_results": "이 연구는 폐결합증 모델에서 LNP72/mAnti-IL-11 scFv-CBD가 폐결합증 유기 화합물에 대한 세포 활성화와 유기 화합물 축적을 현저하게 줄였다. 이 결과는 체중 회복이 개선되고 결합증 부담이 줄어들었다는 점에서, 질병 진행을 억제하는 효과를 보였다.",
+      "novelty": "이 연구는 폐결합증 유기 화합물에 결합증 유기 화합물이 흡착되는 새로운 플랫폼을 개발하여, 이전 연구에서 보고된 폐결합증 유기 화합물에 대한 효과를 향상시켰다. 이 플랫폼은 폐결합증 유기 화합물에 결합증 유기 화합물이 흡착되는 공간적 접근법을 제공한다.",
+      "limitations": "이 연구는 폐결합증 모델에서만 폐결합증 유기 화합물에 결합증 유기 화합물이 흡착되는 것을 보여, 이 플랫폼이 다른 유기 화합물에 결합증 유기 화합물이 흡착되는 다른 질환에 적용될 수 있는지에 대한 연구가 필요하다는 한계를 명시했다. 또한, 이 연구는 mRNA의 효과를 평가하기 위해 사용된 모델의 특성에 대한 정보를 제공하지 않았다.",
+      "future_research": "이 연구는 폐결합증 유기 화합물에 결합증 유기 화합물이 흡착되는 새로운 플랫폼을 개발하여, 이 플랫폼이 다른 유기 화합물에 결합증 유기 화합물이 흡착되는 다른 질환에 적용될 수 있는지에 대한 후속 연구를 제안한다."
+    }
+  },
+  {
     "id": "doi:10.1016/j.ijbiomac.2026.155772",
     "title": "Rational engineering of a human ferritin-based Proprotein Convertase Subtilisin/Kexin type 9 antagonist: Decoupling colloidal stability, receptor uptake and target affinity.",
     "topic": "Protein",
@@ -135,6 +207,28 @@
       "novelty": "이 논문은 HA 기반 난소제공시스템의 다양한 유형에 대한 연구 동향을 조명하고, HA가 암 세포에 어떻게 특정하게 작용하는지에 대한 새로운 이해를 제공합니다. 또한, HA 기반 난소제공시스템의 한계와 해결 방안에 대한 새로운 시각을 제시합니다.",
       "limitations": "논문에서는 HA 기반 난소제공시스템의 한계와 해결 방안에 대해 논의하고 있지만, 이는 논문에서 직접적으로 확인할 수 없는 사항입니다. 예를 들어, HA 기반 난소제공시스템의 실제 임상 적용 가능성에 대한 정보는 논문에서 직접적으로 보고되지 않았습니다.",
       "future_research": "논문은 HA 기반 난소제공시스템의 미래 연구 방향을 제안하며, 이는 HA 기반 난소제공시스템의 향상된 타겟 정확도, 다기능성, 임상적 적용 가능성, 그리고 임상적 적용 가능성에 대한 새로운 이해를 제공할 수 있는 방향을 제시합니다."
+    }
+  },
+  {
+    "id": "doi:10.64898/2026.12.17.771069",
+    "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+    "topic": "Protein",
+    "date": "2026-12-27",
+    "journal": "",
+    "authors": "Zhang Y, Carvalho LMAR, Skehel JM.",
+    "doi": "10.64898/2026.12.17.771069",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.17.771069",
+    "abstract": "In recent years, the proteomics field has experienced significant technical innovations, with modern instruments providing record numbers of protein identifications and a concomitant decrease in the chromatography gradient lengths needed to achieve them. This has shifted the bottleneck in the proteomics pipeline from data generation to data search and downstream processing. Here, we present ProteomeFlow, a free, open-source, local desktop application for visual exploration and analysis of post-search proteomics data, supporting most types of experimental settings used in modern proteomics. The software includes a node-tree-based pipeline editor, accessible and interactive data loading capabilities, a robust statistics toolset, and a diverse array of visualization options for data quality control and result visualization, all encompassed in a modern dynamic interface with a multitude of customization options. ProteomeFlow provides a low barrier of entry into proteomics data processing for non-proteomics experts, while simultaneously being able to handle complex, multi-layered datasets generated by experienced users, with the end goal of facilitating the sharing of biological findings from proteomics data with the wider scientific community in a more accessible and reproducible manner.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질 분석 분야에서의 기술적 발전을 반영하여, 새로운 소프트웨어 'ProteomeFlow'를 소개하고 분석합니다. 이 소프트웨어는 단백질 분석 데이터의 시각적 탐색과 분석을 돕는 도구로, 다양한 실험 환경에서 사용할 수 있습니다.",
+      "methods": "저자들은 'ProteomeFlow' 소프트웨어를 개발하여, 단백질 분석 데이터의 시각적 탐색과 분석을 돕는 도구를 제공합니다. 이 소프트웨어는 노드 트리 기반의 데이터 처리 흐름 편집기, 데이터 로딩 능력, 강력한 통계 도구 세트, 다양한 시각화 옵션을 포함합니다.",
+      "quantitative_results": "이 소프트웨어는 단백질 분석 데이터를 처리하는 비용을 줄이고, 데이터 분석의 효율성을 향상시키는 데 도움이 됩니다. 또한, 이 소프트웨어는 단백질 분석 데이터의 분석을 비전문가도 쉽게 접근할 수 있도록 합니다.",
+      "novelty": "기존 연구와 비교하여, 'ProteomeFlow'는 데이터 처리의 접근성을 높이고, 복잡한 다중 레벨 데이터셋을 처리하는 능력을 제공합니다. 또한, 이 소프트웨어는 단백질 분석 데이터의 생물학적 발견을 더 쉽게 공유하고, 재현성을 향상시키는 데 도움이 됩니다.",
+      "limitations": "저자는 'ProteomeFlow'의 한계를 명시하지 않았으며, 이 소프트웨어의 성능을 확인하기 위한 추가 연구가 필요합니다. 이 소프트웨어는 단백질 분석 데이터의 처리를 돕는 데 도움이 될 수 있지만, 모든 단백질 분석 데이터에 대한 완벽한 지원은 제공되지 않을 수 있습니다.",
+      "future_research": "후속 연구는 'ProteomeFlow'의 성능을 향상시키고, 다양한 단백질 분석 데이터셋에서의 활용성을 확장하는 데 초점을 맞추어야 합니다. 또한, 이 소프트웨어가 단백질 분석 데이터의 공유와 재현성을 향상시키는 방법을 더 연구해야 합니다."
     }
   },
   {
@@ -512,7 +606,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.15.774181",
-    "abstract": "Tumor-immune and microenvironmental interactions are spatially organized, yet their exploratory proteomic analysis remains difficult at scale. Deep visual proteomics enables image-guided, cell-type-resolved tissue proteomics, but its integration with centimeter-scale high-plex imaging and cohort-scale tissue microarray (TMA) analyses remains challenging. Here, we present a robust, platform-flexible workflow for multiplex imaging-guided spatial proteomics on laser microdissection slides, building on the openDVP framework. Our approach integrates 28-marker imaging, hematoxylin and eosin staining and ultra-low-input proteomics while minimizing autofluorescence and tissue loss and preserving proteomic integrity. Across 177 tumor cores from 98 patients with lung squamous cell carcinoma, the workflow reproduced clinically relevant spatial architectures and established cellular-neighborhood risk stratification across an independent imaging workflow. Applied to a 4.5-cm2 salivary duct carcinoma section, the workflow enabled phenotyping of more than 700,000 cells and guided neighborhood- and single-cell-resolved proteome profiling. Neighborhood-resolved proteomics revealed spatially distinct, therapy-relevant programs, including an AR/HER2-enriched tumor core, a stromal/EMT-associated invasive interface and a proliferative, interferon/checkpoint-associated niche. Together, these advances establish a scalable interface between high-dimensional tissue imaging and discovery proteomics, enabling spatially informed proteome profiling from individual cells and cellular neighborhoods across large tissue areas and clinically annotated cohorts.",
+    "abstract": "Tumor-immune and microenvironmental interactions are spatially organized, yet their exploratory proteomic analysis remains difficult at scale. Deep visual proteomics enables image-guided, cell-type-resolved tissue proteomics, but its integration with centimeter-scale high-plex imaging and cohort-scale tissue microarray (TMA) analyses remains challenging. Here, we present a robust, platform-flexible workflow for multiplex imaging-guided spatial proteomics on laser microdissection slides, building on the openDVP framework. Our approach integrates 28-marker imaging, hematoxylin and eosin staining and ultra-low-input proteomics while minimizing autofluorescence and tissue loss and preserving proteomic integrity. Across 177 tumor cores from 98 patients with lung squamous cell carcinoma, the workflow reproduced clinically relevant spatial architectures and established cellular-neighborhood risk stratification across an independent imaging workflow. Applied to a 4.5-cm² salivary duct carcinoma section, the workflow enabled phenotyping of more than 700,000 cells and guided neighborhood– and single-cell-resolved proteome profiling. Neighborhood-resolved proteomics revealed spatially distinct, therapy-relevant programs, including an AR/HER2-enriched tumor core, a stromal/EMT-associated invasive interface and a proliferative, interferon/checkpoint-associated niche. Together, these advances establish a scalable interface between high-dimensional tissue imaging and discovery proteomics, enabling spatially informed proteome profiling from individual cells and cellular neighborhoods across large tissue areas and clinically annotated cohorts.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 연구는 복잡한 세포와 환경의 세포-세포 상호작용을 이해하기 위해, 대규모 코호트에서 세포 유형별로 구분된 조직의 단백질 분석을 가능하게 하는 새로운 방법을 개발하고자 합니다. 이 방법은 이미지 지도를 활용하여 세포 유형별로 구분된 조직의 단백질 분석을 수행하며, 이는 이미지 크기와 코호트 크기의 높은 복잡성을 해결합니다.",
@@ -578,7 +672,7 @@
     "pmid": "",
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.10.772391",
-    "abstract": "Lipid nanoparticles (LNPs) are effective delivery vehicles in nanomedicine, particularly for nucleic acid-based treatments. Herein, we evaluated a fluorescent labeling method using chloromethyl-modified lipophilic dyes, namely CM-DiI and CM-DiD, which can be incorporated into LNPs during synthesis and contain thiol-reactive functional groups, for multimodal tracking of LNPs in vitro. To evaluate cargo delivery and functional protein synthesis, Cy5-labeled eGFP mRNA was utilized. Dynamic light scattering, the TNS assay, and XTT cell viability assays were employed to examine the physical and chemical characteristics, ionization behavior, and cellular responses to the tagged LNPs. In vitro studies using A549 cells and cardiomyocytes derived from induced pluripotent stem cells showed that CM-DiI and CM-DiD fluorescence remained detectable even after sample preparation procedures that involve delipidation, such as immunofluorescence and flow cytometry. These findings support the use of chloromethyl-modified lipophilic dyes as an easy, effective, and robust labeling approach for assessing LNP uptake, fluorescence retention, and functional delivery in vitro.",
+    "abstract": "ABSTRACT Lipid nanoparticles (LNPs) are effective delivery vehicles in nanomedicine, particularly for nucleic acid-based treatments. Herein, we evaluated a fluorescent labeling method using chloromethyl-modified lipophilic dyes, namely CM-DiI and CM-DiD, which can be incorporated into LNPs during synthesis and contain thiol-reactive functional groups, for multimodal tracking of LNPs in vitro. To evaluate cargo delivery and functional protein synthesis, Cy5-labeled eGFP mRNA was utilized. Dynamic light scattering, the TNS assay, and XTT cell viability assays were employed to examine the physical and chemical characteristics, ionization behavior, and cellular responses to the tagged LNPs. In vitro studies using A549 cells and cardiomyocytes derived from induced pluripotent stem cells showed that CM-DiI and CM-DiD fluorescence remained detectable even after sample preparation procedures that involve delipidation, such as immunofluorescence and flow cytometry. These findings support the use of chloromethyl-modified lipophilic dyes as an easy, effective, and robust labeling approach for assessing LNP uptake, fluorescence retention, and functional delivery in vitro.",
     "summary": "초록 기반 요약",
     "ai_summary": {
       "research_purpose": "이 연구는 카르마일 마스터드 마이크로필 립시피드 다이아미드(CM-DiI 및 CM-DiD)를 사용하여 리파이플 나노입자(LNPs)를 다중 모달로 추적하는 방법을 평가하고자 함으로써, 리파이플 나노입자의 카디오미파인과 아549 세포를 이용한 실험을 수행하였습니다. 이 연구는 리파이플 나노입자의 카디오미파인과 아549 세포를 이용한 실험을 수행하였습니다.",
@@ -852,7 +946,7 @@
     "authors": "Yuan H, Yan L, Xia Q, Li Y.",
     "doi": "10.3389/fimmu.2026.1901225",
     "pmid": "43252308",
-    "pmcid": "",
+    "pmcid": "PMC13916181",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43252308/",
     "abstract": "Organoids are three-dimensional (3D) stem cell-derived constructs that recapitulate key structural and functional features of human tissues, positioning them as powerful patient avatars for biomedical research. This review focuses on immune-competent organoid models for cancer immunity and immunotherapy. Non-oncological examples are retained only when they inform immune-compartment engineering, immune-stromal preservation, or immune-relevant functional readouts. We critically synthesize recent advances in: (i) patient-derived tumor organoids (PDOs) and immune cell co-culture systems that preserve autologous tumor microenvironments; (ii) genetically engineered organoid models for dissecting carcinogenesis and drug resistance; (iii) organoid-based platforms for chimeric antigen receptor T-cell (CAR-T) and immune checkpoint inhibitor (ICI) validation; and (iv) engineering and standardization strategies enabling clinical translation. Compared with existing reviews, we provide a critical comparative analysis of model systems, a clear distinction between biological and technical heterogeneity, and a practical roadmap for regulatory qualification. We conclude that while organoid technology faces persistent challenges-including vascular deficiency, functional immaturity, and lack of standardized production-the convergence of microfluidics, artificial intelligence (AI)-driven quality control, and evolving regulatory frameworks is poised to transform organoids from research tools into clinical decision-making platforms for precision immunotherapy.",
     "summary": "초록 기반 요약"
@@ -2454,6 +2548,20 @@
       "limitations": "이 논문에서는 아리닌의 아미노산 특성에 대한 연구가 아직 진행 중이라는 한계를 명시하고 있습니다. 이 한계는 아직 확인할 수 없는 정보입니다. 또한, 이 연구는 단백질 복합체화에 대한 새로운 접근법을 소개하고 있지만, 이 접근법이 실제 단백질 복합체화에 어떻게 적용될지에 대한 정보는 아직 확인되지 않았습니다.",
       "future_research": "이 논문은 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 새로운 접근법을 소개하고 있습니다. 이 접근법은 앞으로의 연구에 대한 제안으로, 아리닌의 아미노산 특성을 이용한 단백질 복합체화에 대한 더 깊은 연구가 필요하다는 것을 제안합니다."
     }
+  },
+  {
+    "id": "PMC:PMC13918732",
+    "title": "The Heart's Hidden Symphony : Unmasking Hypertrophic Cardiomyopathy Through Proteomics",
+    "topic": "Protein",
+    "date": "2026-12-01",
+    "journal": "",
+    "authors": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13918732",
+    "url": "https://europepmc.org/articles/PMC13918732",
+    "abstract": "",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1093/gpbjnl/qzag107",
