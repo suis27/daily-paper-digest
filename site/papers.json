@@ -1,5 +1,205 @@
 [
   {
+    "id": "doi:10.1007/978-1-0716-5751-5_16",
+    "title": "Establishing Clinical Trials for Protein Therapeutics.",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Yoo JYJ, Moza L, Lee NC, Caringal A, Lucas AR, Lam A.",
+    "doi": "10.1007/978-1-0716-5751-5_16",
+    "pmid": "43226923",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43226923/",
+    "abstract": "Protein therapeutics are a rapidly growing class of treatments in almost every field of medicine. Because of their biological complexity and unique safety considerations, their clinical development requires different regulatory, ethical, and operational approaches than those required for small-molecule drugs. This chapter reviews the full clinical trial lifecycle for protein therapeutics, from regulatory authorization and Institutional Review Board (IRB) oversight to site establishment and operation and data management across Phase 1-3 trials. Here, we will refer to a prior protein therapeutic trial as a specific example of a clinical trial. We also address key operational challenges unique to protein therapeutics, including immunogenicity risk, intravenous administration, and intensive safety monitoring. Finally, we review current trends in clinical trials and their relevance to protein therapeutics.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질 치료제의 임상 시험 과정을 살펴보고, 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루고 있습니다.",
+      "methods": "단백질 치료제의 임상 시험 과정을 포함하여, 규제 승인, 인사 및 윤리 감독, 시설 설립 및 운영, 데이터 관리 등 다양한 측면을 다루며, 단백질 치료제의 임상 시험에 대한 전문적인 사례를 제공합니다.",
+      "quantitative_results": "이 논문에서는 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루며, 이 문제들을 해결하기 위한 다양한 방법을 제시합니다.",
+      "novelty": "이 논문은 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루며, 이 문제들을 해결하기 위한 다양한 방법을 제시합니다. 이는 기존 연구에서 볼 수 없는 새로운 측면을 제공합니다.",
+      "limitations": "이 논문에서는 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루며, 이 문제들을 해결하기 위한 다양한 방법을 제시합니다. 이 논문은 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루며, 이 문제들을 해결하기 위한 다양한 방법을 제시합니다. 이는 기존 연구에서 볼 수 없는 새로운 측면을 제공합니다.",
+      "future_research": "이 논문은 단백질 치료제의 임상 시험에서 발생할 수 있는 다양한 문제와 해결 방안을 다루며, 이 문제들을 해결하기 위한 다양한 방법을 제시합니다. 이는 후속 연구의 중요한 방향성을 제공합니다."
+    }
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5519-1_2",
+    "title": "Standardized Annotation of Quantitative Proteomics Datasets Using SDRF-Proteomics.",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Levitsky L, Claeys T, Schwämmle V.",
+    "doi": "10.1007/978-1-0716-5519-1_2",
+    "pmid": "42878753",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42878753/",
+    "abstract": "Proteomics datasets require detailed and standardized metadata annotation to ensure reproducibility, reusability, and alignment with FAIR (Findable, Accessible, Interoperable, Reusable) principles. This chapter presents a practical, hands-on workflow for annotating a label-free proteomics dataset using the Sample and Data Relationship Format for Proteomics (SDRF-Proteomics), a HUPO-PSI and EuBIC-MS standard that has been adopted by major proteomics data repositories. We demonstrate the process on a COVID-19 nasal-swab dataset (PXD020394), showing how to derive sample and assay metadata from the study files, encode them in SDRF with the lesSDRF web application, and validate the result. Although the worked example is label-free, the approach can be generalized to other quantification strategies.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5603-7_20",
+    "title": "High-Throughput Sample Preparation for Plant (Phospho) Proteomics.",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Roosjen M, Weijers D.",
+    "doi": "10.1007/978-1-0716-5603-7_20",
+    "pmid": "42814366",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42814366/",
+    "abstract": "Mass spectrometry-based proteomics allows the unbiased identification and quantification of proteins and phosphopeptides in biological materials. The nature of walled plant cells requires specific protocols for effective and efficient protein isolation, and, in general, the plant sciences can benefit from more accessible, optimized proteomics workflows. Advances in MS instrumentation now allow the measurement of large numbers of samples, shifting constraints in proteomics toward the accurate, high-throughput preparation of samples. Here, we describe a high-throughput (phospho)proteomics protocol that enables processing of samples using different filter types in a 96-well format.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 식물의 단백질 및 단백질磷酸化의 무향식 식별과 정량화를 가능하게 하는 마이크로스cope 기반 단백질 프로테oins의 높은 효율성과 고속성의 새로운 프로토콜을 소개한다. 이 프로토콜은 다양한 필터 유형을 사용하여 96well 형식의 샘플을 처리할 수 있다.",
+      "methods": "저자들은 다양한 필터 유형을 사용하여 96well 형식의 샘플을 처리하는 새로운 고속 단백질 프로테oins 프로토콜을 소개한다. 이 프로토콜은 식물의 단백질을 효과적으로 추출하고 정량화하는 데 필요한 특정 프로토콜을 설명한다.",
+      "quantitative_results": "저자들은 이 새로운 프로토콜이 식물의 단백질 및 단백질磷酸화를 정량화하는 데 사용되었음을 보여준다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았다.",
+      "novelty": "이 논문은 식물의 단백질 및 단백질磷酸화를 고속으로 처리하는 새로운 프로토콜을 제시한다. 이는 일반적으로 식물 과학 분야에서 더 쉽게 접근하고 최적화된 단백질 프로테oins 프로세스를 제공하는 데 도움이 될 수 있다.",
+      "limitations": "저자는 이 프로토콜이 식물의 단백질 및 단백질磷酸화를 정량화하는 데 사용되었음을 보여준다. 그러나 이 연구에서 보고된 수치와 대조군 비교는 제공되지 않았다. 이 연구에서 확인할 수 없는 사항은 이 연구의 한계로 간주된다.",
+      "future_research": "이 연구의 후속 연구는 이 새로운 프로토콜의 효율성과 정확성을 확인하고, 다양한 식물 종류와 환경에서의 적용성을 평가하는 것이 필요하다고 추천한다."
+    }
+  },
+  {
+    "id": "doi:10.1002/pro.70931",
+    "title": "Correction to \"ProteoAnalyst: Connecting biological context and peptide-level evidence in quantitative proteomics and phosphoproteomics\".",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "",
+    "doi": "10.1002/pro.70931",
+    "pmid": "43244633",
+    "pmcid": "PMC13916127",
+    "url": "https://europepmc.org/articles/PMC13916127",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5755-3_16",
+    "title": "Shotgun Proteomics Workflow for Comparative Analysis of Wine Yeasts.",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Carrera M, Calo-Mata P, Barros-Velázquez J, Pazos M, Borrajo P, Bañuelos MA, Morata A.",
+    "doi": "10.1007/978-1-0716-5755-3_16",
+    "pmid": "43102557",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102557/",
+    "abstract": "Shotgun proteomics has become a powerful strategy for the large-scale characterization of proteins associated with industrially relevant phenotypes in wine yeasts. In this manuscript, we describe a comprehensive label-free quantitative (LFQ) shotgun proteomics workflow for the comparative analysis of yeast strains relevant to winemaking. The protocol includes yeast cultivation, protein extraction, peptide preparation, liquid chromatography-tandem mass spectrometry (LC-MS/MS) analysis using high-resolution Orbitrap instrumentation, and downstream bioinformatics analyses including LFQ quantification, hierarchical clustering, principal component analysis, functional annotation, pathway mapping, and network analysis. This workflow enables the identification of metabolic proteins associated with fermentation performance, redox balance, sulfur metabolism, stress adaptation, and aroma biosynthesis. The protocol provides practical recommendations for reproducible protein extraction from yeast cells, optimization of LC-MS/MS acquisition parameters, and interpretation of proteomics datasets in the context of industrial fermentation studies. The methodology can be adapted to different wine and industrial yeast species for comparative proteomics and systems biology applications.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 와인酵母의 산업적 관련 phenotype을 대상으로 한 shotgun proteomics 전략을 소개하고, 이를 활용한 비교 분석 방법을 설명한다. 이를 통해 와인 제조 과정에서 중요한 metabolic proteins을 식별하고, 이를 통해 와인 제조 과정에서의 효율성과 생물학적 특성을 이해하는데 도움을 준다.",
+      "methods": "이 연구에서는 와인酵母의 세포를 기반으로 한 shotgun proteomics 분석을 수행한다. 이를 위해 와인酵母 세포의 배양, 프리肽의 준비, LC-MS/MS 분석, 그리고 프로tein의 분류, 기능적 설명, 지도 분석, 네트워크 분석 등이 포함된다. 이 방법은 와인과 산업용 와인酵母의 종류에 대한 비교 proteomics 및 시스템 생물학 연구에 적합하다.",
+      "quantitative_results": "이 연구에서는 와인酵母 세포의 metabolic proteins을 식별하고, 이를 통해 와인 제조 과정에서의 fermentation performance, redox balance, sulfur metabolism, stress adaptation, 그리고 aroma biosynthesis 등 다양한 특성을 이해하는데 도움을 준다.",
+      "novelty": "이 연구는 와인酵母의 shotgun proteomics 분석을 위한 체계적인 workflow을 제공하며, 이를 통해 와인酵母의 다양한 특성을 이해하는데 도움을 준다. 이 workflow은 기존 연구와 비교하여 와인酵母의 세포에서 프로tein을 추출하는 방법, LC-MS/MS 분석의 조건, 그리고 proteomics 데이터의 해석 방법을 제공한다.",
+      "limitations": "이 연구에서는 와인酵母의 세포에서 프로tein을 추출하는 방법, LC-MS/MS 분석의 조건, 그리고 proteomics 데이터의 해석 방법을 제공한다. 그러나, 와인酵母의 세포에서 프로tein을 추출하는 방법, LC-MS/MS 분석의 조건, 그리고 proteomics 데이터의 해석 방법에 대한 추가적인 연구가 필요하다고 추론한다.",
+      "future_research": "이 연구는 와인酵母의 shotgun proteomics 분석을 위한 체계적인 workflow을 제공한다. 이를 통해 와인酵母의 다양한 특성을 이해하는데 도움을 준다. 그러나, 이 workflow을 다른 와인과 산업용 와인酵母의 종류에 적용하는 연구가 필요하다고 제안한다."
+    }
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5547-4_13",
+    "title": "Quantitative Analysis of CRISPR Encoding Plasmid DNA-Nanocarrier Interactions by Gel Electrophoresis and Densitometry.",
+    "topic": "Nucleic acids",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Vasti C, Valenti LE, Giacomelli CE.",
+    "doi": "10.1007/978-1-0716-5547-4_13",
+    "pmid": "42771316",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42771316/",
+    "abstract": "Nanoparticle-based carriers are key systems for the transport and delivery of nucleic acids in gene therapy, RNA therapeutics, and genome editing applications. The development of efficient delivery systems for CRISPR-Cas technologies requires reliable methods to evaluate nanocarrier-nucleic acid interactions, binding efficiency, and loading capacity. Agarose gel electrophoresis is commonly used to study these interactions through gel retardation assays, but results are often interpreted qualitatively based on visual inspection of DNA band migration. In this chapter, we present a quantitative approach that combines agarose gel electrophoresis with densitometric analysis of plasmid DNA (pDNA) bands to evaluate the interaction between pDNA and inorganic nanocarriers. The method relies on quantifying the fraction of free pDNA that migrates through the gel, while nanocarrier-pDNA systems remain near the loading wells. Band intensities are analyzed using ImageJ software to determine the amount of free pDNA and to estimate binding efficiency through depletion analysis. This protocol provides a simple and accessible strategy to quantify the loading of pDNA encoding CRISPR components, guide RNA constructs, or other nucleic acid cargos, facilitating the development and optimization of nanoparticle-based delivery systems for genome editing applications.",
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 연구는 CRISPR-Cas 기술의 효율적인 전달 시스템 개발을 위한 신뢰할 수 있는 방법을 개발하고자 합니다. 이를 위해, 아그라오 세로 전기 분리 시스템과 디스넷트로메이션 분석을 결합하여 플라스미드 DNA와 인organic 나이코커리어 간의 상호작용을 정량적으로 평가하는 새로운 방법을 제시합니다.",
+      "methods": "이 연구에서는 아그라오 세로 전기 분리 시스템을 사용하여 플라스미드 DNA의 자유 상태를 분리하고, 나이코커리어와 플라스미드 DNA의 상호작용을 평가합니다. 플라스미드 DNA의 밴드 강도를 사용하여 플라스미드 DNA의 자유 상태와 나이코커리어와 플라스미드 DNA의 상호작용 효율을 추정합니다. 이 방법은 플라스미드 DNA를 포함한 CRISPR 구성 요소, 가이아 RNA 구조물, 또는 다른 나이트로메이드 콜라지의 로딩을 정량적으로 측정하고, 유전자 업데이트 시스템의 개발과 최적화를 돕습니다.",
+      "quantitative_results": "이 연구에서는 플라스미드 DNA의 자유 상태를 정량적으로 측정하고, 나이코커리어와 플라스미드 DNA의 상호작용을 평가하는 방법을 개발했습니다. 이 방법은 플라스미드 DNA를 포함한 CRISPR 구성 요소, 가이아 RNA 구조물, 또는 다른 나이트로메이드 콜라지의 로딩을 정량적으로 측정하고, 유전자 업데이트 시스템의 개발과 최적화를 돕습니다.",
+      "novelty": "이 연구는 플라스미드 DNA와 인organic 나이코커리어 간의 상호작용을 정량적으로 측정하는 새로운 방법을 제시합니다. 이 방법은 플라스미드 DNA를 포함한 CRISPR 구성 요소, 가이아 RNA 구조물, 또는 다른 나이트로메이드 콜라지의 로딩을 정량적으로 측정하고, 유전자 업데이트 시스템의 개발과 최적화를 돕습니다.",
+      "limitations": "이 연구에서는 플라스미드 DNA의 자유 상태를 정량적으로 측정하고, 나이코커리어와 플라스미드 DNA의 상호작용을 평가하는 방법을 개발했습니다. 이 방법은 플라스미드 DNA를 포함한 CRISPR 구성 요소, 가이아 RNA 구조물, 또는 다른 나이트로메이드 콜라지의 로딩을 정량적으로 측정하고, 유전자 업데이트 시스템의 개발과 최적화를 돕습니다. 이 연구는 플라스미드 DNA의 자유 상태를 정량적으로 측정하고, 나이코커리어와 플라스미드 DNA의 상호작용을 평가하는 방법을 개발했습니다.",
+      "future_research": "이 연구는 후속 연구를 통해 플라스미드 DNA와 인organic 나이코커리어 간의 상호작용을 정량적으로 측정하는 방법을 더 정교하게 개선하고, 플라스미드 DNA를 포함한 CRISPR 구성 요소, 가이아 RNA 구조물, 또는 다른 나이트로메이드 콜라지의 로딩을 정량적으로 측정하고, 유전자 업데이트 시스템의 개발과 최적화를 돕습니다."
+    }
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5547-4_15",
+    "title": "Oligo-Modified Poly(β-Amino Ester)-Mediated mRNA Delivery: A Protocol for Gene Editing Applications.",
+    "topic": "Nucleic acids",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Martí-Melero L, Martín SP, Gómez SB, Guerra-Rebollo M.",
+    "doi": "10.1007/978-1-0716-5547-4_15",
+    "pmid": "42771318",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42771318/",
+    "abstract": "Oligopeptide-modified poly(β-amino ester)s (OM-pBAEs) are polymer-based delivery systems that enable the encapsulation and intracellular transport of nucleic acids, including messenger RNA (mRNA) and mixtures of mRNA with DNA. OM-pBAEs form cationic nanoparticles (NPs) through electrostatic interactions with nucleic acids, protecting them from degradation and enhancing cellular uptake. Terminal oligopeptides composed of lysine, arginine, or histidine enhance polyplex stability, nucleic acid binding, and endosomal escape. This chapter describes a protocol for preparing OM-pBAE nanoparticles, including polymer synthesis, peptide modification, controlled mixing with nucleic acids to form polyplexes, precipitation in RNase-free water, stabilization with excipients, and optional freeze-drying for long-term storage. Nanoparticle formation occurs at a constant temperature of 25°C, with incubation to ensure reproducible self-assembly. Nanoparticles are characterized by using dynamic light scattering (DLS) to determine particle size, polydispersity, and surface charge, while nucleic acid encapsulation efficiency is assessed to evaluate loading capacity. This protocol provides a versatile, nonviral platform for efficient nucleic acid delivery, supporting applications such as gene-editing experiments.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1111/jvh.70283",
+    "title": "Role of Hepatitis B Virus Surface Antigen in the Dysfunctional Immune Response of Macrophages/Monocytes, Dendritic Cells, and NK Cells in Chronic Hepatitis B Infection.",
+    "topic": "Immunity",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Pondé RAA.",
+    "doi": "10.1111/jvh.70283",
+    "pmid": "43202833",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43202833/",
+    "abstract": "HBV infection can result in two distinct outcomes: immune recovery or chronic infection. The outcome is determined by the interaction between the virus and the host immune system. A robust and well-coordinated immune response, involving both innate and adaptive components, promotes immune recovery (viral clearance), whereas an impaired response-characterized by ineffective innate immunity and poor coordination with adaptive immunity-favours progression to chronic infection. Immune recovery is serologically defined by the absence of detectable HBsAg, indicating effective control of viral replication, along with the presence of anti-HBs antibodies. In contrast, chronic infection is characterized by the persistent presence of HBsAg in circulation and is associated with an ineffective immune response that fails to control viral replication. The interplay between the host immune response and the virus plays a central role in the immunopathogenesis of HBV infection. Notably, HBV has the unique ability to induce dysfunctional responses in both innate and adaptive immune cells, thereby impairing their capacity to control viral replication effectively. Evidence suggests that much of this immune dysfunction is not caused directly by the virus itself, but rather by the immunomodulatory properties of circulating HBsAg in chronically infected individuals. This antigen alters immune cell function and disrupts immunological activity, ultimately promoting viral persistence. This manuscript aims to examine the role of HBsAg as a key factor in impairing the function of innate immune cells, including monocytes/macrophages, dendritic cells, and natural killer cells, in chronically infected individuals, as well as to address additional determinants and mechanisms underlying viral persistence in chronic HBV infection.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1007/978-1-0716-5715-7_22",
+    "title": "Rayleigh-Breakup Aerosols for Targeted Nasal Delivery of LNP-mRNAs.",
+    "topic": "Drug delivery",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Li HY, Forbes B.",
+    "doi": "10.1007/978-1-0716-5715-7_22",
+    "pmid": "43170887",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170887/",
+    "abstract": "The vaccine delivery to the nasal cavity has proved to be an effective approach for initiating local and systemic immunization. Intranasal delivery of messenger ribonucleic acid (mRNA) vaccines is gaining significant traction, offering a noninvasive alternative to traditional systemic administration. Unfortunately, the lipid nanoparticle (LNP)-based nonviral vectors are fragile and cannot endure the harsh shear stress associated with traditional and widely used vibrating mesh nebulizers for aerosolization. To overcome this, a milder alternative was developed based on Rayleigh instability-a fluid dynamics process by which a liquid jet transitions into a uniform aerosol. The Rayleigh breakup technology allows for the precise adjustment of the droplet size to meet the requirements for drug delivery to targeted regions of the respiratory tract. This mild process for aerosolization protects LNP-mRNAs and preserves their critical physicochemical properties such as their particle size, polydispersibility index (PDI), zeta potential, and RNA encapsulation efficiency (EE). Rayleigh breakup aerosols generated by nasal atomizer adapter generate particle with aerodynamic diameter greater than 10 µm, which are predominately impacted into leveled regions of turbinate in in vitro testing via using the newly-developed model of Alberta Idealized Nasal Inlet (AINI). All these data strongly suggest Rayleigh breakup aerosols have great potential for targeted nasal delivery of LNP-mRNAs.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.64898/2026.12.29.777144",
+    "title": "Generative protein design from diffusing Ramachandran basins with RamaSign",
+    "topic": "Protein",
+    "date": "2026-12-31",
+    "journal": "",
+    "authors": "Jang YJ, Pan Y, Kornmann B.",
+    "doi": "10.64898/2026.12.29.777144",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.29.777144",
+    "abstract": "Understanding how nature produces proteins with specific functions, often shaped by sparse yet evolutionarily coupled residues, is pivotal for advancing generative and predictive machine intelligence in biology. Despite this, designing proteins with desired functions remains a significant challenge. Here, we present RamaSign, a statistical‑potential-aware generative model that learns from diffusion across Ramachandran basins to address this challenge. RamaSign was designed to tailor protein design by integrating physics‑based statistical potentials and by prioritizing functionally relevant residues, thereby enabling the creation of natural-like proteins. Leveraging RamaSign, we generated human telomerase reverse‑transcriptase analogs that retain the native fold with high structural fidelity despite possessing low sequence identity to the wild‑type enzyme. Our approach provides insights into how physics-informed priors can guide the creation of novel proteins, opening new avenues for protein engineering across biology, chemistry, biomedicine, and beyond.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13919834",
+    "title": "PhosView: an integrated and interactive tool for quantitative proteomics and phosphoproteomics analysis",
+    "topic": "Protein",
+    "date": "2026-12-31",
+    "journal": "",
+    "authors": "Roger K, Ceccacci S, Puig Lombardi M, Guerrera I.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13919834",
+    "url": "https://europepmc.org/articles/PMC13919834",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1002/anie-26-28783",
+    "title": "Programming Lipid Nanoparticle Mechanics and Responsiveness for Combined Chemo-Gene Therapy of Oral Squamous Cell Carcinoma.",
+    "topic": "Drug delivery",
+    "date": "2026-12-31",
+    "journal": "",
+    "authors": "Yuan Z, Zhang C, Wu G, Xu Z, Gu J, Huang Q, Shao W, Wang Y, Quan X, Yu L, Zhu X, Dong R, Liu B.",
+    "doi": "10.1002/anie-26-28783",
+    "pmid": "43262286",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262286/",
+    "abstract": "Conventional ionizable lipids are conformationally flexible, which can limit lipid nanoparticle (LNP) internalization, while insufficient intracellular degradability can restrict cargo release. Here we report a rigid, glutathione (GSH)-responsive ionizable lipid (S-S-r lipid) that integrates an aromatic backbone with a reducible disulfide linkage to coordinate LNP mechanics and intracellular degradation. The rigid backbone increases nanoparticle stiffness and promotes cellular internalization, whereas GSH-triggered disulfide cleavage facilitates intracellular LNP disassembly and cargo release. S-S-r-LNP co-delivering doxorubicin and Survivin siRNA enhanced intracellular delivery, overcame chemoresistance and suppressed tumor progression in subcutaneous xenografts and a 4-nitroquinoline N-oxide-induced model of oral squamous cell carcinoma. Proteomic analyses supported enhanced cellular uptake, GSH-dependent redox regulation and activation of apoptotic pathways, and systemic safety assessments showed favorable biocompatibility. These findings establish the coordinated engineering of nanoparticle mechanics and intracellular degradability as a strategy for improving LNP-mediated drug delivery and provide a molecular design principle for multifunctional lipid nanocarriers.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.64898/2026.12.29.26371716",
     "title": "A Coding SNP in TM6SF2 Generates a miR-432-5p Target Site Linking RNA Instability to MASH Pathogenesis",
     "topic": "Nucleic acids",
@@ -11,6 +211,20 @@
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.29.26371716",
     "abstract": "Metabolic dysfunction-associated steatohepatitis (MASH) and its associated fibrotic liver scarring and neoplastic risk have a much higher prevalence in patients with specific single nucleotide polymorphisms (SNPs) 1-3. TM6SF2 (transmembrane 6 superfamily member 2) rs58542926 was discovered via GWAS as strongly associated with hepatic steatosis, fibrosis, inflammation, and cancer while inversely associated with serum cholesterol and triglycerides 1. Overexpression constructs using tumor lines suggested that rs58542926 resulted in TM6SF2 protein instability without affecting mRNA expression. We made MASH patient iPSCs (induced pluripotent stem cells) and differentiated them to iHeps 4. Quantification of endogenous RNA in patient-derived heterozygous rs58542926 iHeps showed reduced levels, prompting investigation of RNA instability. rs58542926 converts a G:U wobble at position 4 of the miR-432-5p seed into a Watson-Crick pair, upgrading a non-functional near-match in TM6SF2 exon 6 into a canonical 8mer site. ASO (antisense oligonucleotide) studies quenching miR-432-5p rescued the RNA stability of the variant, restoring its function. We hypothesize that miR-432-5p and TM6SF2 rs58542926 represent a molecular axis connecting risk factors for steatosis, inflammation, fibrosis, and carcinoma.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.biopha.2026.120153",
+    "title": "Exosome-Nanoparticle hybrid systems for imaging, theranostics, and exosome tracking: Recent advances and future perspectives.",
+    "topic": "Drug delivery",
+    "date": "2026-12-30",
+    "journal": "",
+    "authors": "Soltanmohammadi F, Mahmoudi Gharehbaba A, Montazersaheb S, Javadzadeh Y.",
+    "doi": "10.1016/j.biopha.2026.120153",
+    "pmid": "43258513",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258513/",
+    "abstract": "Exosomes have emerged as promising endogenous nanocarriers owing to their intrinsic biocompatibility, low immunogenicity, and natural ability to mediate intercellular communication. Despite their considerable potential in diagnostics and therapeutics, their clinical translation remains limited by challenges associated with real-time tracking, biodistribution analysis, and the preservation of their biological properties during labeling. The integration of exosomes with engineered nanoparticles has recently given rise to hybrid nanoplatforms that combine the biological advantages of exosomes with the unique physicochemical and imaging capabilities of synthetic nanomaterials. These exosome-nanoparticle hybrid systems enable multimodal imaging, enhanced detection sensitivity, improved biodistribution studies, and the development of multifunctional theranostic platforms. This review provides a comprehensive overview of the design principles and engineering strategies employed in the fabrication of exosome-nanoparticle hybrid systems. We discuss the incorporation of diverse nanomaterials, including plasmonic metal nanoparticles, magnetic nanoparticles, silica nanoparticles, quantum dots, and liposomal nanostructures, highlighting their respective roles in fluorescence imaging, magnetic resonance imaging, computed tomography, photoacoustic imaging (PAI), and multimodal imaging. Furthermore, we summarize recent advances in the application of these hybrid systems for disease diagnosis, exosome detection, in vivo tracking, and biodistribution assessment. Particular emphasis is placed on their emerging theranostic potential, where imaging is integrated with therapeutic modalities such as targeted drug delivery and photothermal therapy (PTT). Finally, we discuss current challenges, including scalable manufacturing, standardization, long-term biosafety, and clinical translation, while outlining future perspectives for the development of next-generation exosome-based hybrid nanotechnologies. By bridging biological vesicles with engineered nanomaterials, exosome-nanoparticle hybrid systems represent a promising frontier for precision imaging, personalized therapy, and advanced nanomedicine.",
     "summary": "초록 기반 요약"
   },
   {
@@ -166,6 +380,34 @@
     }
   },
   {
+    "id": "doi:10.1016/j.foodchem.2026.152884",
+    "title": "Mechanisms underlying the effects of high hydrostatic pressure pretreatment on the proteolytic capacity of dry-cured meat revealed by astral-based DIA proteomics.",
+    "topic": "Protein",
+    "date": "2026-12-29",
+    "journal": "",
+    "authors": "Ma J, Li X, Zhang X, Liu J, Yang X, Long F.",
+    "doi": "10.1016/j.foodchem.2026.152884",
+    "pmid": "43258233",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258233/",
+    "abstract": "The quality of dry-cured meat mainly depends on proteolysis and metabolic regulation, while the molecular mechanism by which high hydrostatic pressure (HHP) modulates proteolysis remains unclear. This study investigated the effects of HHP pretreatment on protein structure, proteolysis, and proteomic profiles of dry-cured meat. The results showed that HHP facilitated myofibrillar protein degradation and enhanced calpain and cathepsin B, L, and D activity during fermentation. HHP pretreatment triggered protein unfolding, as evidenced by changes in free sulfhydryl content, surface hydrophobicity, carbonyl content, and particle size. Meanwhile, free amino acids such as alanine, arginine, and lysine accumulated in HHP-pretreated dry-cured meat model. Astral-based DIA proteomics identified differentially abundant proteins including F-actin-capping protein and septin-5, and the differentially abundant proteins were mainly enriched in metabolic and unsaturated fatty acid biosynthesis pathways. Overall, HHP reshaped proteolytic and metabolic processes in dry-cured meat, providing theoretical support for its industrial application in fermented meat products.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.64898/2026.12.23.776558",
+    "title": "Construction of dual-modified oligonucleotide libraries for selecting aptamers with enhanced robustness and target recognition properties",
+    "topic": "Nucleic acids",
+    "date": "2026-12-29",
+    "journal": "",
+    "authors": "Nitatouge K, Ishida K, Hoshino H, Senga Y, Oka M, Ohoka N, Demizu Y, Inoue T, Obika S, Kasahara Y.",
+    "doi": "10.64898/2026.12.23.776558",
+    "pmid": "",
+    "pmcid": "",
+    "url": "https://doi.org/10.64898/2026.12.23.776558",
+    "abstract": "Aptamers are nucleic acid-based molecules with diverse therapeutic and drug delivery applications. Their practical use requires high biological stability and strong target affinity. To achieve this, we synthesized a novel nucleoside triphosphate, 2′-OMe-U trp TP, which carries a 2′- O -methyl (2′-OMe) modification on the ribose moiety and an indole modification on the nucleobase. This facilitated the construction of a library that was fully modified with 2′-OMe for enhanced stability and partially modified with indole groups to expand binding targets. The enzymatic synthesis of this dual-modified oligonucleotide library containing 2′-OMe-U trp was systematically optimized evaluating the effects of reaction temperature and Mn 2+ concentration, thus ensuring efficient and high-fidelity extension. Using Systematic Evolution of Ligands by EXponential Enrichment, we compared the performance of a dual-modified oligonucleotide library with that of a conventional 2′-OMe-modified oligonucleotide library. The dual-modified oligonucleotide library yielded several aptamers with superior binding activities, demonstrating its potential for generating highly functional molecules. These results underscore the advantages of dual-modified oligonucleotide libraries in overcoming the limitations of traditional aptamers and highlight their value in the development of advanced therapeutics.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.1016/j.ijbiomac.2026.155772",
     "title": "Rational engineering of a human ferritin-based Proprotein Convertase Subtilisin/Kexin type 9 antagonist: Decoupling colloidal stability, receptor uptake and target affinity.",
     "topic": "Protein",
@@ -210,6 +452,20 @@
     }
   },
   {
+    "id": "doi:10.1016/j.jconrel.2026.115669",
+    "title": "Delivery strategies for nucleic acid therapeutics in Friedreich's ataxia: From viral vectors to engineered nanoparticles.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-28",
+    "journal": "",
+    "authors": "Fan Q, Chen J, Kwa F, Dottori M, Caruso F, Cortez-Jugo C.",
+    "doi": "10.1016/j.jconrel.2026.115669",
+    "pmid": "43250908",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43250908/",
+    "abstract": "Friedreich's ataxia (FRDA) is a progressive, neurological, genetic disease caused by GAA repeat expansions in the frataxin (FXN gene), leading to reduced expression of the mitochondrial protein frataxin. Current therapeutic strategies primarily rely on small molecule- and protein-based interventions, which alleviate disease symptoms but do not effectively address the underlying cause of the disease. Nucleic acid-based therapeutics represent a promising class of modalities with the ability to directly modulate frataxin expression or correct the genetic defect. These include frataxin gene addition, mRNA therapy, and gene editing, which represent strategies to restore frataxin expression through distinct molecular mechanisms. These biotechnological advancements in nucleic acid therapies are increasingly reliant on effective delivery systems to overcome biological barriers, enrich delivery to affected organs, and enhance therapeutic efficacy, presenting a challenge in materials science, formulation, and delivery. This review highlights the roles of nanoscale viral and nonviral delivery platforms, as well as nucleic acid chemical modification, in advancing the development of nucleic acid-based therapeutics for FRDA. Existing challenges and opportunities related to target cell delivery, safety, and achieving functional rescue (which also apply to other genetic neurological diseases) are discussed. Cross-disciplinary collaboration and partnership between academia, industry, clinicians, and patient advocacy groups will be essential for accelerating the development of nucleic acid therapeutics for FRDA.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.64898/2026.12.17.771069",
     "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
     "topic": "Protein",
@@ -230,6 +486,20 @@
       "limitations": "저자는 'ProteomeFlow'의 한계를 명시하지 않았으며, 이 소프트웨어의 성능을 확인하기 위한 추가 연구가 필요합니다. 이 소프트웨어는 단백질 분석 데이터의 처리를 돕는 데 도움이 될 수 있지만, 모든 단백질 분석 데이터에 대한 완벽한 지원은 제공되지 않을 수 있습니다.",
       "future_research": "후속 연구는 'ProteomeFlow'의 성능을 향상시키고, 다양한 단백질 분석 데이터셋에서의 활용성을 확장하는 데 초점을 맞추어야 합니다. 또한, 이 소프트웨어가 단백질 분석 데이터의 공유와 재현성을 향상시키는 방법을 더 연구해야 합니다."
     }
+  },
+  {
+    "id": "doi:10.1002/2211-5463.70389",
+    "title": "Long noncoding RNA Neat1 regulates cell death fate by switching between necrosis and apoptosis.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-27",
+    "journal": "",
+    "authors": "Miyoshi T, Ogino Y, Uchiumi F, Kim HS, Sato A.",
+    "doi": "10.1002/2211-5463.70389",
+    "pmid": "43244351",
+    "pmcid": "PMC13915926",
+    "url": "https://europepmc.org/articles/PMC13915926",
+    "abstract": "Necrosis and apoptosis are two major modes of cell death; however, the regulatory mechanisms governing the switch between them remain unclear. This study aimed to identify the role of Neat1, a long noncoding RNA (lncRNA), in regulating cell death. We used mouse mammary tumor FM3A clones, including necrosis-fated F28-7 cells and apoptosis-fated F28-7-A cells. Our previous studies identified specific miRNAs as key regulators of cell death modes, and because lncRNAs are known to regulate miRNAs, we searched for and functionally analyzed lncRNAs involved in cell death regulation. Based on our previous microarray data, Neat1 was identified as being more highly expressed during necrosis in F28-7 cells than apoptosis in F28-7-A cells, which was confirmed by real-time PCR analysis. Analysis using antisense oligonucleotide-mediated knockdown of Neat1 demonstrated a switch in cell death fate from necrosis to apoptosis in F28-7 cells. These findings identify Neat1 as a novel regulator of cell death that controls the switch between apoptosis and necrosis.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13897169",
@@ -706,6 +976,20 @@
     }
   },
   {
+    "id": "doi:10.3389/fcell.2026.2044108",
+    "title": "Tumor cell ferroptosis and antitumor immunity: regulatory mechanisms and immunotherapeutic strategies.",
+    "topic": "Immunity",
+    "date": "2026-12-16",
+    "journal": "",
+    "authors": "Ning J, Zheng Y, Tang F, Qiao L.",
+    "doi": "10.3389/fcell.2026.2044108",
+    "pmid": "43260122",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260122/",
+    "abstract": "Ferroptosis is an iron-dependent form of regulated cell death driven by lethal phospholipid peroxidation. In tumor cells, susceptibility to ferroptosis is determined by the balance between pro-ferroptotic factors, including oxidizable phospholipids and redox-active iron, and protective systems such as the cystine/glutamate antiporter system xc - -glutathione-glutathione peroxidase 4 axis and the ferroptosis suppressor protein 1-coenzyme Q10 pathway. Increasing evidence indicates that antitumor immunity can shift this balance. Interferon-gamma released by activated cluster of differentiation 8-positive T cells can restrict cystine uptake and promote lipid peroxidation, thereby sensitizing tumor cells to ferroptosis. Conversely, ferroptotic tumor cells release danger-associated molecules, oxidized lipids, and other signals that can reshape antigen presentation, immune-cell function, and the tumor microenvironment. Ferroptosis within immune cells can also alter their survival and effector activity. Thus, ferroptosis may either enhance immune-mediated tumor elimination or impair antitumor immunity, depending on the cell type, stage of cell death, and local microenvironment. Tumor cells may further evade immune-induced ferroptosis by strengthening antioxidant defenses, remodeling phospholipid composition, and exploiting metabolic support from surrounding cells, potentially contributing to resistance to immunotherapy. This Review summarizes the bidirectional regulation between tumor cell ferroptosis and antitumor immunity and discusses therapeutic strategies to selectively sensitize tumor cells to ferroptosis, preserve antitumor immune-cell function, and integrate ferroptosis modulation with immunotherapy.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13864443",
     "title": "Spatial immune proteomics of residual triple-negative breast cancer after neoadjuvant chemotherapy: an exploratory biomarker study of 68 cases",
     "topic": "Protein",
@@ -878,6 +1162,20 @@
       "limitations": "이 논문은 콜로나트의 특성과 암 치료에 대한 효과적인 전달 시스템을 개발하는 데 사용되었다. 이는 콜로나트의 특성과 암 치료에 대한 효과적인 전달 시스템을 개발하는 데 사용되었다. 이 논문은 콜로나트의 특성과 암 치료에 대한 효과적인 전달 시스템을 개발하는 데 사용되었다.",
       "future_research": "후속 연구는 콜로나트를 이용한 암 치료제 전달 시스템의 반응성 콜로나트를 개발하는 데 사용되었다. 이는 콜로나트의 특성과 암 치료에 대한 효과적인 전달 시스템을 개발하는 데 사용되었다."
     }
+  },
+  {
+    "id": "doi:10.1177/21593337261514684",
+    "title": "Breaking Barriers, Building Connections: Highlights from the 2026 Oligo Meeting in Denver.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-15",
+    "journal": "",
+    "authors": "Allen SJ, Harris-Mostert E, Alterman JF, Goyenvalle A.",
+    "doi": "10.1177/21593337261514684",
+    "pmid": "43194308",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194308/",
+    "abstract": "The 22nd Annual Meeting of the Oligonucleotide Therapeutics Society (OTS), held in Denver, Colorado, on October 11-14, 2026, brought together nearly 1,000 participants from academia, industry, and patient communities to discuss the latest advances in oligonucleotide therapeutics. The scientific program covered innovations in oligonucleotide chemistry, mechanisms of action, delivery technologies, preclinical and clinical development, and nucleic acid editing. Particular emphasis was placed on emerging strategies to overcome delivery barriers, including approaches for crossing the blood-brain barrier, alongside advances in individualized therapeutics and their clinical translation. Dedicated educational and early-career sessions, inspiring award lectures, and patient perspectives further highlighted the collaborative and patient-centered nature of the field. This meeting report summarizes selected scientific highlights and emerging directions from OTS 2026, illustrating the continued progress and expanding therapeutic potential of oligonucleotide-based medicines.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "PMC:PMC13864161",
@@ -1178,7 +1476,7 @@
     "authors": "Yang Z, Shipman WD, Vasudevan A.",
     "doi": "10.3389/fimmu.2026.2071128",
     "pmid": "43246447",
-    "pmcid": "",
+    "pmcid": "PMC13911475",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43246447/",
     "abstract": "",
     "summary": "초록 기반 요약"
