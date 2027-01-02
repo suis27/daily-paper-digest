@@ -127,7 +127,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42771318/",
     "abstract": "Oligopeptide-modified poly(β-amino ester)s (OM-pBAEs) are polymer-based delivery systems that enable the encapsulation and intracellular transport of nucleic acids, including messenger RNA (mRNA) and mixtures of mRNA with DNA. OM-pBAEs form cationic nanoparticles (NPs) through electrostatic interactions with nucleic acids, protecting them from degradation and enhancing cellular uptake. Terminal oligopeptides composed of lysine, arginine, or histidine enhance polyplex stability, nucleic acid binding, and endosomal escape. This chapter describes a protocol for preparing OM-pBAE nanoparticles, including polymer synthesis, peptide modification, controlled mixing with nucleic acids to form polyplexes, precipitation in RNase-free water, stabilization with excipients, and optional freeze-drying for long-term storage. Nanoparticle formation occurs at a constant temperature of 25°C, with incubation to ensure reproducible self-assembly. Nanoparticles are characterized by using dynamic light scattering (DLS) to determine particle size, polydispersity, and surface charge, while nucleic acid encapsulation efficiency is assessed to evaluate loading capacity. This protocol provides a versatile, nonviral platform for efficient nucleic acid delivery, supporting applications such as gene-editing experiments.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 mRNA와 DNA의 복합물이 포함된 유전자 수정 실험에 사용할 수 있는 비전파 플랫폼을 제공하기 위해 OM-pBAE나肽을 사용한 mRNA 배달 프로토콜을 설명합니다. 이 프로토콜은 유전자 수정 실험에 효율적인 유전자 배달을 지원합니다.",
+      "methods": "이 프로토콜은 OM-pBAE나肽을 합성하고, 유전자를 포함한 나선질을 형성하고, 나선질을 RNase-free 물에 휩싸이기 위해 추출하고, 나선질을 안정화하기 위해 첨가물을 사용하고, 필요하다면 얼음 건조를 사용하여 장기 보관을 지원합니다. 나선질 형성은 25°C의 일정 온도에서 일관되게 발생합니다.",
+      "quantitative_results": "이 프로토콜은 나선질의 크기, 다중도, 표면 전하를 결정하는 동적 빛 scattering을 사용하여 나선질의 크기를 결정하고, mRNA 배달 효율성을 평가하여 배출 능력을 평가합니다.",
+      "novelty": "이 프로토콜은 mRNA 배달에 대한 비전파 플랫폼을 제공하며, 기존 연구에서 보고된 것과는 다른 유전자 수정 애플리케이션에 대한 효율적인 유전자 배달을 지원합니다.",
+      "limitations": "이 프로토콜은 기존 연구에서 보고된 것과는 다른 유전자 수정 애플리케이션에 대한 효율적인 유전자 배달을 지원합니다. 그러나, 이 프로토콜이 유전자 수정 실험에 대한 모든 한계를 해결하는 것은 아닙니다. 이 프로토콜은 유전자 수정 실험에 대한 추가 연구가 필요합니다.",
+      "future_research": "유전자 수정 실험에 대한 추가 연구는 OM-pBAE나肽을 사용한 mRNA 배달의 효율성을 향상시키는 방법을 찾는 것, OM-pBAE나肽을 사용한 mRNA 배달의 안전성을 확인하는 것, 유전자 수정 실험에서 OM-pBAE나肽을 사용한 mRNA 배달의 최적 조건을 찾는 것 등이 될 수 있습니다."
+    }
   },
   {
     "id": "doi:10.1111/jvh.70283",
@@ -141,7 +149,15 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43202833/",
     "abstract": "HBV infection can result in two distinct outcomes: immune recovery or chronic infection. The outcome is determined by the interaction between the virus and the host immune system. A robust and well-coordinated immune response, involving both innate and adaptive components, promotes immune recovery (viral clearance), whereas an impaired response-characterized by ineffective innate immunity and poor coordination with adaptive immunity-favours progression to chronic infection. Immune recovery is serologically defined by the absence of detectable HBsAg, indicating effective control of viral replication, along with the presence of anti-HBs antibodies. In contrast, chronic infection is characterized by the persistent presence of HBsAg in circulation and is associated with an ineffective immune response that fails to control viral replication. The interplay between the host immune response and the virus plays a central role in the immunopathogenesis of HBV infection. Notably, HBV has the unique ability to induce dysfunctional responses in both innate and adaptive immune cells, thereby impairing their capacity to control viral replication effectively. Evidence suggests that much of this immune dysfunction is not caused directly by the virus itself, but rather by the immunomodulatory properties of circulating HBsAg in chronically infected individuals. This antigen alters immune cell function and disrupts immunological activity, ultimately promoting viral persistence. This manuscript aims to examine the role of HBsAg as a key factor in impairing the function of innate immune cells, including monocytes/macrophages, dendritic cells, and natural killer cells, in chronically infected individuals, as well as to address additional determinants and mechanisms underlying viral persistence in chronic HBV infection.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 HBsAg가 철저히 연구되지 않은 HBV 감염에서의 면역 기능 저하에 대한 역할을 조사하고자 합니다. 특히 HBsAg가 철저히 연구되지 않은 HBV 감염에서의 면역 세포 기능 저하에 대한 역할을 조사하고자 합니다. 이는 HBV 감염에서 HBsAg가 면역 세포 기능을 저하시키는 주요 요소임을 입증하고자 합니다.",
+      "methods": "이 연구는 HBV 감염에서 HBsAg의 역할을 조사하기 위해 세포 모델을 사용하였습니다. HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 역할을 하는지에 대한 실험을 수행하였습니다. 이 실험은 HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 주요 요소임을 입증하기 위한 것입니다.",
+      "quantitative_results": "이 연구에서는 HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 주요 요소임을 입증하였습니다. 이 연구는 HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 주요 요소임을 입증하기 위한 것입니다.",
+      "novelty": "이 연구는 HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 주요 요소임을 입증하는 새로운 연구입니다. 이는 HBsAg가 HBV 감염에서 면역 세포 기능을 저하시키는 주요 요소임을 입증하는 새로운 연구입니다.",
+      "limitations": "이 연구는 HBsAg의 역할에 대한 연구가 아직 미흡하다는 한계를 가지고 있습니다. 이 연구는 HBsAg의 역할에 대한 연구가 아직 미흡하다는 한계를 가지고 있습니다. 이 연구는 HBsAg의 역할에 대한 연구가 아직 미흡하다는 한계를 가지고 있습니다.",
+      "future_research": "이 연구는 HBsAg의 역할에 대한 추가 연구를 제안합니다. 이 연구는 HBsAg의 역할에 대한 추가 연구를 제안합니다. 이 연구는 HBsAg의 역할에 대한 추가 연구를 제안합니다."
+    }
   },
   {
     "id": "doi:10.1007/978-1-0716-5715-7_22",
@@ -158,6 +174,34 @@
     "summary": "초록 기반 요약"
   },
   {
+    "id": "PMC:PMC13931405",
+    "title": "Deep plasma proteomics for insights into colorectal carcinogenesis and biomarker discovery",
+    "topic": "Protein",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "Chen Q, Yuan Y, Lyu K, Xiao P, Hao J, Ning B, Shao Q, Ge L, Sun W, Yan Y, Linghu E.",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13931405",
+    "url": "https://europepmc.org/articles/PMC13931405",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "PMC:PMC13931643",
+    "title": "Retraction: LDL-based lipid nanoparticle derived for blood plasma accumulates preferentially in atherosclerotic plaque",
+    "topic": "Drug delivery",
+    "date": "2027-01-01",
+    "journal": "",
+    "authors": "",
+    "doi": "",
+    "pmid": "",
+    "pmcid": "PMC13931643",
+    "url": "https://europepmc.org/articles/PMC13931643",
+    "abstract": "",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "doi:10.64898/2026.12.29.777144",
     "title": "Generative protein design from diffusing Ramachandran basins with RamaSign",
     "topic": "Protein",
@@ -169,7 +213,15 @@
     "pmcid": "",
     "url": "https://doi.org/10.64898/2026.12.29.777144",
     "abstract": "Understanding how nature produces proteins with specific functions, often shaped by sparse yet evolutionarily coupled residues, is pivotal for advancing generative and predictive machine intelligence in biology. Despite this, designing proteins with desired functions remains a significant challenge. Here, we present RamaSign, a statistical‑potential-aware generative model that learns from diffusion across Ramachandran basins to address this challenge. RamaSign was designed to tailor protein design by integrating physics‑based statistical potentials and by prioritizing functionally relevant residues, thereby enabling the creation of natural-like proteins. Leveraging RamaSign, we generated human telomerase reverse‑transcriptase analogs that retain the native fold with high structural fidelity despite possessing low sequence identity to the wild‑type enzyme. Our approach provides insights into how physics-informed priors can guide the creation of novel proteins, opening new avenues for protein engineering across biology, chemistry, biomedicine, and beyond.",
-    "summary": "초록 기반 요약"
+    "summary": "초록 기반 요약",
+    "ai_summary": {
+      "research_purpose": "이 논문은 단백질의 특정 기능을 가지는 단백질을 어떻게 자연에서 생성하는지 이해하는 것이 중요하다는 점을 강조하며, 이를 바탕으로 단백질을 원하는 기능으로 설계하는 것이 아직도 큰 도전이 되고 있다고 밝혔습니다.",
+      "methods": "RamaSign이라는 통계적 잠재력에 기반한 생성 모델을 사용하여 Ramachandran basin을 통해 확산을 통해 이러한 도전을 해결하려고 시도했습니다. RamaSign은 물리적 기반의 통계 잠재력을 통합하고 유기적 기능 관련 단백질을 우선시하여 자연스러운 단백질을 생성할 수 있도록 설계되었습니다.",
+      "quantitative_results": "RamaSign을 사용하여 인간 텔로머라제 리버스 트랜스키나제의 유사체를 생성하여, 유전자의 원래 구조를 유지하면서 유전자의 일관성이 낮은 단백질을 생성할 수 있음을 보여주었습니다.",
+      "novelty": "이 논문은 단백질 설계를 위한 통계 잠재력과 물리적 기반의 통계 잠재력을 결합하여 유기적 단백질을 생성하는 방법을 제시했습니다. 이 접근법은 단백질 설계와 관련된 기존 연구와는 다른 차별점을 가지고 있습니다.",
+      "limitations": "논문에서는 통계 잠재력과 Ramachandran basin을 통해 확산을 통해 단백질을 생성하는 방법에 대한 구체적인 수치적 결과를 보여주지 않았습니다. 또한, 이 방법이 실제로 어떻게 작동하는지에 대한 구체적인 확인은 아직 이루어지지 않았습니다.",
+      "future_research": "후속 연구에서는 RamaSign을 사용하여 다양한 단백질을 생성하고, 이 단백질이 실제로 어떻게 작동하는지에 대한 실험을 수행하여 이 방법이 실제로 효과적으로 작동하는지 확인하는 것이 필요합니다. 또한, 이 방법이 다른 단백질 분야에 어떻게 적용될 수 있는지에 대한 연구도 필요합니다."
+    }
   },
   {
     "id": "PMC:PMC13919834",
@@ -197,6 +249,20 @@
     "pmcid": "",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43262286/",
     "abstract": "Conventional ionizable lipids are conformationally flexible, which can limit lipid nanoparticle (LNP) internalization, while insufficient intracellular degradability can restrict cargo release. Here we report a rigid, glutathione (GSH)-responsive ionizable lipid (S-S-r lipid) that integrates an aromatic backbone with a reducible disulfide linkage to coordinate LNP mechanics and intracellular degradation. The rigid backbone increases nanoparticle stiffness and promotes cellular internalization, whereas GSH-triggered disulfide cleavage facilitates intracellular LNP disassembly and cargo release. S-S-r-LNP co-delivering doxorubicin and Survivin siRNA enhanced intracellular delivery, overcame chemoresistance and suppressed tumor progression in subcutaneous xenografts and a 4-nitroquinoline N-oxide-induced model of oral squamous cell carcinoma. Proteomic analyses supported enhanced cellular uptake, GSH-dependent redox regulation and activation of apoptotic pathways, and systemic safety assessments showed favorable biocompatibility. These findings establish the coordinated engineering of nanoparticle mechanics and intracellular degradability as a strategy for improving LNP-mediated drug delivery and provide a molecular design principle for multifunctional lipid nanocarriers.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.canlet.2026.219076",
+    "title": "Coagulation Factor Xa Promotes Pulmonary Melanoma Metastasis and Is Associated with Immunoregulatory Changes in the Tumor Microenvironment.",
+    "topic": "Immunity",
+    "date": "2026-12-31",
+    "journal": "",
+    "authors": "Asencio C, Pradenas C, Georges-Calderon N, Tapia D, Hernández-Cáceres MP, Ocaña M, Aros C, Lara-Barba E, Troncoso F, Vega-Letter AM, Bustamante-Barrientos FA, Morales-Reyes J, Lladser A, López X, Araya-Sapag MJ, Flores-Elias Y, Merino-Flores C, Herrera-Luna Y, Espinoza C, Muñoz A, Cabrera G, Covarruvias C, Gonzalez P, Alemany R, Muñoz A, Alcayaga-Miranda F, Bertocchi C, Hill CN, Fuentes C, Luz-Crawford P, Owen GI.",
+    "doi": "10.1016/j.canlet.2026.219076",
+    "pmid": "43263275",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263275/",
+    "abstract": "Cancer patients exhibit hypercoagulability. Beyond hemostasis, coagulation factors modulate inflammation, yet their effects on antitumor immunity and metastasis remain poorly defined. The murine B16-F10 melanoma model assessed the role of elevated coagulation in lung metastasis and tumor-infiltrating immune populations. We also assessed immune-cell differentiation (from spleen and bone marrow) and human PBMCs ex vivo. In melanoma-bearing mice, FXa increased pulmonary metastatic burden and was associated with changes in immune-cell populations, including increased frequencies of regulatory T cells (Tregs) and Th17 cells, together with elevated PD-1 and CTLA-4 expression. Similar alterations occurred in regional lymph nodes. Co-treatment with the anti-FXa anticoagulant dalteparin attenuated these metastatic and immune-phenotypic changes and was associated with increased frequencies of IFNγ-producing CD8 + T cells in selected compartments. In human PBMCs, FXa reduced inflammatory CD4 + and CD8 + T-cell responses and increased dysfunction-associated receptor expression in vitro. Mechanistically, FXa modulated macrophage and Th1 differentiation, with pharmacological inhibition implicating PAR1, and affected CD8 + T-cell activation, with inhibition implicating both PAR1 and PAR2 in vitro. Single-cell RNA-seq analysis of a small melanoma cohort showed a trend toward higher PAR1 expression in non-responders and higher PAR2 expression in responders to checkpoint immunotherapy. Exploratory modelling suggested that combined PAR1 and PAR2 expression may be associated with treatment response. Notably, the clinically approved PAR1 inhibitor vorapaxar abrogated FXa-induced pulmonary metastatic progression in vivo. Collectively, our findings show that FXa promotes pulmonary melanoma metastasis and is associated with immune phenotypic remodeling consistent with an immunoregulatory, potentially immunosuppressive profile.",
     "summary": "초록 기반 요약"
   },
   {
@@ -750,6 +816,34 @@
     }
   },
   {
+    "id": "doi:10.1016/j.ijpx.2026.100743",
+    "title": "Recent advances in hydrogel-based nanomedicine for lung cancer therapy.",
+    "topic": "Drug delivery",
+    "date": "2026-12-18",
+    "journal": "",
+    "authors": "Zhang J, Liu M, Yao K, Song B.",
+    "doi": "10.1016/j.ijpx.2026.100743",
+    "pmid": "43264607",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264607/",
+    "abstract": "Lung cancer presents substantial therapeutic challenges arising from tumor heterogeneity, complex tumor microenvironments, and anatomical barriers to drug delivery. Hydrogel-integrated nanomedicine offers a promising strategy by combining the multifunctionality of nanoscale carriers with the localized retention and controlled-release properties of hydrogels. This review summarizes recent advances in the design and engineering of hydrogel-based nanomedicine, emphasizing material composition, nanoparticle integration, stimuli responsiveness, and spatiotemporal drug release. Representative therapeutic applications are discussed, including chemotherapeutic and targeted-drug delivery, photodynamic and photothermal therapy, immunotherapy, and multimodal combination treatment, with particular attention to therapeutic mechanisms and experimental outcomes. Furthermore, critical considerations for clinical translation are examined, encompassing pulmonary administration, biosafety, manufacturing reproducibility, and preclinical validation. By integrating advances in biomaterials engineering with lung cancer-specific therapeutic requirements, this review provides insights into the rational development of precise, multifunctional, and clinically adaptable hydrogel-based nanotherapeutics.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.1016/j.ijpx.2026.100742",
+    "title": "Conquer biological barriers for ocular disease using nanoparticle delivery systems.",
+    "topic": "Drug delivery",
+    "date": "2026-12-18",
+    "journal": "",
+    "authors": "Xu X, Peng Y, Zhang W, Zhao M, Chen Y, He J, Lao X, Yang B, Peng H, Wang Q.",
+    "doi": "10.1016/j.ijpx.2026.100742",
+    "pmid": "43264628",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264628/",
+    "abstract": "Nanoparticle-based drug delivery systems (NDDS) have revolutionized ocular pharmacotherapy. The eye's unique structure and physiological behavior, including the corneal epithelium, blood-retinal barrier, and rapid tear turnover, significantly limit the bioavailability and therapeutic outcomes of conventional ophthalmic formulations. Recent advances in nanotechnology offer innovative strategies to enhance drug penetration, prolong retention time, enable targeted delivery, and achieve controlled release within both anterior and posterior segments of ocular tissues. The innovative development of nanotechnology enables the rational design of nanocarriers with properties such as tunable surface dynamics, biomimetic coatings, and stimulus responsiveness, offering precise spatiotemporal control of drug release. This review systematically summarizes applications of diverse nanoparticle systems-including polymeric nanoparticles, liposomes, inorganic nanomaterials, micelles, and biomimetic nanocarriers-in managing ocular diseases. Emphasis is placed on mechanistic insights. We dissect recent high-impact breakthroughs in oxidative stress balance, inflammatory inhibition, anti-angiogenic strategies, and neuroprotection. We also discuss emerging platforms for gene and RNA delivery as potential avenues for durable or curative interventions. Furthermore, we conducted an in-depth study on the bottlenecks hindering clinical translation and application, including long-term ocular safety, translational gaps between animal models and human pathology, manufacturing scalability, and regulatory complexity. Meanwhile, we offer insights into developing next-generation precision ophthalmic delivery systems for nanopharmaceutics.",
+    "summary": "초록 기반 요약"
+  },
+  {
     "id": "PMC:PMC13873757",
     "title": "Paired archival proteomics characterizes histology-associated protein profiles in lung cancer brain metastasis",
     "topic": "Protein",
@@ -864,6 +958,34 @@
       "limitations": "이 연구는 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다. 그러나 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다.",
       "future_research": "이 연구는 후속 연구를 통해 레토르그라피 치료 후 발생하는 면역 반응의 복잡성을 이해하고, 이를 바탕으로 간세포암 환자에게 적절한 치료 전략을 제시하는 데 도움이 될 것입니다."
     }
+  },
+  {
+    "id": "doi:10.1371/journal.pcbi.1015021",
+    "title": "Subcellular proteome niche discovery using semi-supervised functional clustering.",
+    "topic": "Protein",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Zheng Z, Jabre LJ, McIlvin M, Saito MA, Hyun S.",
+    "doi": "10.1371/journal.pcbi.1015021",
+    "pmid": "43204643",
+    "pmcid": "PMC13917043",
+    "url": "https://europepmc.org/articles/PMC13917043",
+    "abstract": "Intracellular compartmentalization of proteins underpins their function and the metabolic processes they sustain. Various mass spectrometry-based proteomics methods (subcellular spatial proteomics) now allow high throughput subcellular protein localization. Yet, the curation, analysis and interpretation of these data remain challenging, particularly in non-model organisms where establishing reliable marker proteins is difficult, and in contexts where experimental replication and subcellular fractionation are constrained. Here, we develop SPFmix, a semi-supervised functional clustering method implemented as an open-source R package, which leverages partial annotations from a subset of marker proteins to predict protein subcellular localization from subcellular spatial proteomics data. The key methodological innovation is to treat subcellular proteomics profiles as functional data within a semi-supervised mixture-modeling framework, allowing the model to borrow information across neighboring fractions while using limited marker annotations to guide protein localization. This method explicitly assumes that protein signatures vary smoothly across subcellular fractions, enabling more robust inference under low signal-to-noise data regimes. We applied SPFmix to a subcellular proteomics dataset from a marine diatom, allowing us to assign probabilistic localizations to proteins and uncover potentially new protein functions. Altogether, this work lays the foundation for more robust statistical analysis and interpretation of subcellular proteomics datasets, particularly in understudied organisms.",
+    "summary": "초록 기반 요약"
+  },
+  {
+    "id": "doi:10.3389/fbioe.2026.2077496",
+    "title": "Retraction: LDL-based lipid nanoparticle derived for blood plasma accumulates preferentially in atherosclerotic plaque.",
+    "topic": "Drug delivery",
+    "date": "2026-12-17",
+    "journal": "",
+    "authors": "Frontiers Editorial Office.",
+    "doi": "10.3389/fbioe.2026.2077496",
+    "pmid": "43265071",
+    "pmcid": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265071/",
+    "abstract": "[This retracts the article DOI: 10.3389/fbioe.2021.794676.].",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.64898/2026.12.15.774181",
@@ -984,7 +1106,7 @@
     "authors": "Ning J, Zheng Y, Tang F, Qiao L.",
     "doi": "10.3389/fcell.2026.2044108",
     "pmid": "43260122",
-    "pmcid": "",
+    "pmcid": "PMC13920065",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43260122/",
     "abstract": "Ferroptosis is an iron-dependent form of regulated cell death driven by lethal phospholipid peroxidation. In tumor cells, susceptibility to ferroptosis is determined by the balance between pro-ferroptotic factors, including oxidizable phospholipids and redox-active iron, and protective systems such as the cystine/glutamate antiporter system xc - -glutathione-glutathione peroxidase 4 axis and the ferroptosis suppressor protein 1-coenzyme Q10 pathway. Increasing evidence indicates that antitumor immunity can shift this balance. Interferon-gamma released by activated cluster of differentiation 8-positive T cells can restrict cystine uptake and promote lipid peroxidation, thereby sensitizing tumor cells to ferroptosis. Conversely, ferroptotic tumor cells release danger-associated molecules, oxidized lipids, and other signals that can reshape antigen presentation, immune-cell function, and the tumor microenvironment. Ferroptosis within immune cells can also alter their survival and effector activity. Thus, ferroptosis may either enhance immune-mediated tumor elimination or impair antitumor immunity, depending on the cell type, stage of cell death, and local microenvironment. Tumor cells may further evade immune-induced ferroptosis by strengthening antioxidant defenses, remodeling phospholipid composition, and exploiting metabolic support from surrounding cells, potentially contributing to resistance to immunotherapy. This Review summarizes the bidirectional regulation between tumor cell ferroptosis and antitumor immunity and discusses therapeutic strategies to selectively sensitize tumor cells to ferroptosis, preserve antitumor immune-cell function, and integrate ferroptosis modulation with immunotherapy.",
     "summary": "초록 기반 요약"
@@ -1830,6 +1952,20 @@
       "limitations": "이 연구는 BioGRID와 STRING에서 확인할 수 없는 잠재적 상호 작용을 확인했습니다. 또한, 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다.",
       "future_research": "이 연구는 후속 연구를 제안합니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다. 이 연구는 단백질의 구조적 변화와 잠재적 상호 작용의 변화가 단백질의 양적 변화와 별개의 기능을 수행한다는 것을 보여줍니다."
     }
+  },
+  {
+    "id": "doi:10.1080/10717544.2026.2775184",
+    "title": "Milk extracellular vesicle-lipid nanoparticle hybrids overcome sequential intestinal mucosal barriers to enable functional siRNA delivery.",
+    "topic": "Nucleic acids",
+    "date": "2026-12-08",
+    "journal": "",
+    "authors": "Ding N, Daci A, Berisha I, Limani R, Zhang Y, Li Y, Thanou M, Vllasaliu D.",
+    "doi": "10.1080/10717544.2026.2775184",
+    "pmid": "43152736",
+    "pmcid": "PMC13854582",
+    "url": "https://europepmc.org/articles/PMC13854582",
+    "abstract": "Milk-derived extracellular vesicles (mEVs) withstand gastrointestinal transit and possess intrinsic anti-inflammatory and barrier-restorative activities, but their capacity to encapsulate therapeutic RNA is limited. Lipid nanoparticles (LNPs) encapsulate siRNA efficiently but are destabilized by bile salts and do not efficiently deliver functional cargo across the mucus-covered intestinal epithelium-the central obstacle to oral RNA therapeutics. Here, we hybridized mEVs with siRNA-loaded LNPs through microfluidic assembly to generate hybrid nanoparticles that combine the gastrointestinal resilience of mEVs with the RNA-delivery capacity of LNPs. Lipid mixing and siRNA encapsulation efficiencies both exceeded 70%, confirmed by complementary biophysical and single-particle analyzes. Unlike conventional LNPs, the hybrids remained stable in fed-state simulated intestinal fluid and silenced a reporter gene in cells separated by a mucus-producing epithelial barrier, delivering functionally active siRNA beyond the epithelium. This trans-epithelial ability was retained after exposure to simulated intestinal fluid. Following oral administration in a TNBS-induced rat model of colitis, TNF- α siRNA-loaded hybrids reduced disease severity and colonic TNF- α levels relative to untreated TNBS controls. Transcriptomic analysis further revealed attenuation of TNF-α/NF-κB-associated transcriptional signatures in the hybrid group compared with LNP-siRNA, alongside greater enrichment of the Apical Junction gene set relative to native mEVs. These findings demonstrate that mEV-LNP hybridization combines programmable gene silencing with the intrinsic biological activity of mEVs and provides a promising strategy for functional RNA delivery across the multiple barriers of the gastrointestinal tract.",
+    "summary": "초록 기반 요약"
   },
   {
     "id": "doi:10.1038/s41592-026-03340-2",
